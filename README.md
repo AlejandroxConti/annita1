@@ -16,6 +16,13 @@ Live replay of a recorded run: `https://AlejandroxConti.github.io/annita1/consol
 4. Water/land classifier: int8 CNN trained on EuroSAT (Sentinel-2), TFLite Micro with CMSIS-NN
 5. Science Value Score (SVS): quality, event likelihood and transmission cost combined into a single decision
 
+**Version note.** `firmware/m7-integration` now runs a cloud filter instead of steps 4 and 5: an int8 CNN trained on
+CloudSEN12 estimates the cloud fraction of each 64x64 frame, and a frame is discarded when the model output is `q >= 48`
+(estimate >= 0.6875); below that gate everything is transmitted (rule B). Quality and features are still computed and
+printed, but they no longer decide. `firmware/m7-processing` keeps the water/land classifier and the SVS described above.
+Data, training, quantization, frozen test protocol and results of the cloud filter are in
+[`cloud-pipeline/`](cloud-pipeline/README.md).
+
 The camera is an ESP32-S3 with an OV5640. It is a stand-in sensor; nothing in the pipeline depends on it.
 
 ## Repository layout
@@ -26,6 +33,7 @@ firmware/m7-integration/      Cortex-M7 app: starts the M4, reads its frames fro
 firmware/m4-acquisition/       Cortex-M4 app: UART frame receiver
 esp32/camera-firmware/         Arduino sketch: capture, JPEG, framed UART output
 docs/                          Write-up, diagrams, replay page
+cloud-pipeline/                Cloud filter: scripts, frozen models and logs (sha256), test protocol and results
 ```
 
 ## Camera link
@@ -112,6 +120,9 @@ west flash -d build
 
 ## Measured results
 
+The table below describes the earlier water/land build (EuroSAT). Results of the cloud filter are in
+[`cloud-pipeline/README.md`](cloud-pipeline/README.md).
+
 | | |
 |---|---|
 | JPEG on the ESP32 | 307,200 B raw to about 3.5 kB, ~135 ms per frame |
@@ -125,13 +136,28 @@ The 80-frame and 415-frame rows, the ESP32 JPEG figures and the stage timings co
 
 ## Status
 
+- Cloud filter (`firmware/m7-integration`): int8 model from CloudSEN12 (recipe B, seed 2), threshold `q >= 48` chosen on
+  validation. Single evaluation on the frozen test set (n = 975): AUC 0.9255, recall 0.672, FPR 0.040. On the board, a
+  21-image batch matched the PC prediction in `q` for 19 of 21 images (the other two differ by 2, same decision), and a
+  run of the 535 validation frames processed all of them with every error counter at 0.
 - `firmware/m7-integration` + `firmware/m4-acquisition` run as one loop: the M4 owns LPUART5 and validates frames (XOR checksum, ping-pong buffers), the M7 copies them from shared memory with a sequence re-check and runs the pipeline. A ~14 minute run processed 333 of 333 frames with all error counters at 0.
 - That run used a nearly static scene, so every frame was discarded. It validates the transport, not the SVS.
-- The compress branch was exercised with a blue object in front of the camera (water probability 0.98-0.99). That is a functional demonstration, not an evaluation of the classifier: it may be reacting to color. A labeled test set is still needed.
+- In the earlier water/land build, the compress branch was exercised with a blue object in front of the camera (water probability 0.98-0.99). That is a functional demonstration, not an evaluation of the classifier: it may be reacting to color. A labeled test set is still needed.
 - `firmware/m7-processing` runs the same pipeline standalone, receiving on its own LPUART5 (118 consecutive frames, 0 checksum failures).
 - Fixed: the M7 parser summed the payload bytes while the ESP32 and the M4 use XOR, so it rejected almost every frame.
 - Open: root cause of the M4 cache incoherence (see above), and a protocol v2 (CRC16, sequence number, payload type).
-- Ideas for later: extra SVS terms (battery, contact window), more classes such as clouds, other payload types, fault injection and an external watchdog.
+- Ideas for later: extra SVS terms (battery, contact window), more classes, other payload types, fault injection and an external watchdog.
+
+## License
+
+The original code in this repository is released under the Apache License 2.0 (see `LICENSE`). Exceptions:
+
+- TJpgDec (`tjpgd.c`, `tjpgd.h`, `tjpgdcnf.h`) is by ChaN and keeps its own license header.
+- `esp32/camera-firmware` is adapted from a vendor LVGL/Arduino_GFX camera example. The original terms of that example
+  apply to the parts derived from it; this repository's license does not cover them. `lv_conf.h` is the LVGL configuration
+  template, and LVGL is distributed under its own license.
+- The cloud model and the files in `cloud-pipeline/` were trained on CloudSEN12-high (CC BY-NC 4.0, Aybar et al. 2022).
+  The dataset is not redistributed here; check its license before any commercial use of the model.
 
 ## Notes
 

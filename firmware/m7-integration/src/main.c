@@ -606,12 +606,16 @@ static void run_feature_extraction(uint16_t w, uint16_t h)
 
 #define MAX_PAYLOAD_FOR_COST 8192
 
+/* Cloud gate: discard when the cloud-fraction estimate is >= 11/16, i.e. model
+ * output q >= 48 (int8, scale 1/256, zero point -128). 11/16 is exact in float. */
+#define CLOUD_GATE_PROB 0.6875f
+
 static void run_svs_decision_engine(float quality_score,
 				    float prob_water,
 				    uint16_t jpeg_len)
 {
 	float event_score =
-		prob_water * 100.0f;
+		(1.0f - prob_water) * 100.0f;
 
 	float cost_score =
 		((float)jpeg_len /
@@ -632,6 +636,15 @@ static void run_svs_decision_engine(float quality_score,
 	}
 
 	if (svs > 100.0f) {
+		svs = 100.0f;
+	}
+
+	if (prob_water >= CLOUD_GATE_PROB) {
+		printk("CLOUD GATE: estimate >= 0.6875 -> DISCARD\n");
+		svs = 0.0f;
+	} else {
+		/* Rule B: below the cloud gate everything is transmitted. Quality and
+		 * cost are still printed but do not decide (not validated for clouds). */
 		svs = 100.0f;
 	}
 
@@ -741,6 +754,11 @@ static void decode_jpeg(const struct device *pxp_dev,
 
 	JDEC jd;
 
+	/* jd_prepare() saves jd.swap before clearing the struct and restores it
+	 * afterwards, so an uninitialized value would survive. 0 = no byte swap,
+	 * which is what the validated pipeline and the PC emulator assume. */
+	jd.swap = 0;
+
 	jpeg_src_t src = {
 		.data = data,
 		.size = len,
@@ -824,6 +842,7 @@ static void decode_jpeg(const struct device *pxp_dev,
 		out_w,
 		out_h);
 
+	/* Legacy name: this now holds the cloud-fraction estimate from the model. */
 	float prob_water = 0.0f;
 
 	int64_t t0_tinyml =
@@ -841,11 +860,11 @@ static void decode_jpeg(const struct device *pxp_dev,
 
 	if (ret_tinyml == 0) {
 		const char *class_name =
-			(prob_water > 0.5f) ?
-			"WATER" :
-			"LAND";
+			(prob_water >= CLOUD_GATE_PROB) ?
+			"CLOUDY" :
+			"CLEAR";
 
-		printk("TinyML OK: water_probability=%d.%03u "
+		printk("TinyML OK: cloud_estimate=%d.%03u "
 		       "-> %s in %lld ms\n",
 
 		       (int)prob_water,
@@ -860,6 +879,7 @@ static void decode_jpeg(const struct device *pxp_dev,
 	} else {
 		printk("ERROR: TinyML classification failed: %d\n",
 		       ret_tinyml);
+		return;
 	}
 
 	run_svs_decision_engine(

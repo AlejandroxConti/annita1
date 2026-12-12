@@ -1,0 +1,13 @@
+PROTOCOLO DE EVALUACION EN TEST (congelado el 2026-12-01, antes de evaluar test)
+Modelos int8: cloud_B_s0_int8.tflite sha256 455b6194ddd47f0871c1f6962d0d5a7adbf37937c9d8b8a2d62a7998b0907996
+              cloud_B_s1_int8.tflite sha256 616cd907aa23bbeabca0d5ba08c56eb4514316a06c22b1ad3a7f3b7c6ba039ff
+              cloud_B_s2_int8.tflite sha256 9111fa888fd7fff53fe1e5b8ef38f70052913b524da76c4b2a64ff30ec59f6a5 (desplegado)
+Etiqueta: positivo = fraccion de nube (clases 1+2, recorte 1:510) >= 0.7
+Entrada: JPEG q90 -> tjpgd -> RGB565 -> giro 180 -> int8 (pixel - 128)
+Umbral de cada semilla: menor q con FPR <= 0.05 en val por el camino de la placa. Semilla 2: q >= 48 (p >= 0.688).
+Test se evalua UNA sola vez, con las 3 semillas y esos umbrales. Se reporta AUC (T=0.7), recall, FPR y conteos;
+media y desvio de las 3 semillas, y por separado la semilla 2.
+PREDICCIONES (mias, sin haber mirado test):
+ P1: AUC int8 de la semilla 2 en test entre 0.87 y 0.93; media de las 3 semillas entre 0.87 y 0.92.
+ P2: semilla 2 con q>=48 en test: FPR entre 0.02 y 0.09 y recall entre 0.50 y 0.80.
+ P3: la AUC media de las 3 semillas en test es menor que la de val (0.9155).

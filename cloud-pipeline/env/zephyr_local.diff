@@ -1,0 +1,13 @@
+diff --git a/samples/hello_world/src/main.c b/samples/hello_world/src/main.c
+index c550ab461cb..3a0e9a1b8be 100644
+--- a/samples/hello_world/src/main.c
++++ b/samples/hello_world/src/main.c
+@@ -8,7 +8,7 @@
+ 
+ int main(void)
+ {
+-	printf("Hello World! %s\n", CONFIG_BOARD_TARGET);
++	printf("TE AMO MUCHO HIJITA, y NENA es horriiiiible! %s\n", CONFIG_BOARD_TARGET);
+ 
+ 	return 0;
+ }
