@@ -1,0 +1,27 @@
+/home/ale/miniconda3/envs/vffe-tf/lib/python3.12/site-packages/keras/src/trainers/epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+A0 0 {'ep': 52.0, 'loss': 0.5062, 'auc7_ideal': 0.9106, 'auc7_placa': 0.8933}
+/home/ale/miniconda3/envs/vffe-tf/lib/python3.12/site-packages/keras/src/trainers/epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+WARNING:tensorflow:5 out of the last 11 calls to <function TensorFlowTrainer.make_predict_function.<locals>.one_step_on_data_distributed at 0x7595ca5e1580> triggered tf.function retracing. Tracing is expensive and the excessive number of tracings could be due to (1) creating @tf.function repeatedly in a loop, (2) passing tensors with different shapes, (3) passing Python objects instead of tensors. For (1), please define your @tf.function outside of the loop. For (2), @tf.function has reduce_retracing=True option that can avoid unnecessary retracing. For (3), please refer to https://www.tensorflow.org/guide/function#controlling_retracing and https://www.tensorflow.org/api_docs/python/tf/function for  more details.
+WARNING:tensorflow:5 out of the last 11 calls to <function TensorFlowTrainer.make_predict_function.<locals>.one_step_on_data_distributed at 0x7595ca5e1580> triggered tf.function retracing. Tracing is expensive and the excessive number of tracings could be due to (1) creating @tf.function repeatedly in a loop, (2) passing tensors with different shapes, (3) passing Python objects instead of tensors. For (1), please define your @tf.function outside of the loop. For (2), @tf.function has reduce_retracing=True option that can avoid unnecessary retracing. For (3), please refer to https://www.tensorflow.org/guide/function#controlling_retracing and https://www.tensorflow.org/api_docs/python/tf/function for  more details.
+A0 1 {'ep': 59.0, 'loss': 0.4736, 'auc7_ideal': 0.9322, 'auc7_placa': 0.9358}
+/home/ale/miniconda3/envs/vffe-tf/lib/python3.12/site-packages/keras/src/trainers/epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+A0 2 {'ep': 58.0, 'loss': 0.4848, 'auc7_ideal': 0.9245, 'auc7_placa': 0.9273}
+
+A0: media +- desvio (3 semillas)
+  loss 0.4882+-0.0165
+  auc7_ideal 0.9224+-0.0109
+  auc7_placa 0.9188+-0.0225
+  AUC(ideal) - AUC(placa) medio = +0.0037
+  B (exp_bp) AUC placa medio    = 0.9154
+
+A0: AUC(ideal) - AUC(placa), brecha de despliegue | bootstrap por ROI (mediana, IC95%)
+  T=0.7  +0.0034 [-0.0071, +0.0152]  P(>0)=0.740  n=2000
+  T=0.5  +0.0094 [+0.0007, +0.0181]  P(>0)=0.985  n=2000
+
+B - A0, AUC por el camino de la placa | bootstrap por ROI (mediana, IC95%)
+  T=0.7  -0.0035 [-0.0107, +0.0031]  P(>0)=0.151  n=2000
+  T=0.5  -0.0028 [-0.0102, +0.0045]  P(>0)=0.224  n=2000
+sha256 preds: c75d408ef9f58e03b4eabd708749594de50c4dd35fe5d645817c081358c5919d

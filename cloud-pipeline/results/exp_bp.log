@@ -1,0 +1,32 @@
+datos: train (8490, 64, 64, 3) val (535, 64, 64, 3) | entrada placa: min/max 0.0 0.9882352948188782
+/home/ale/miniconda3/envs/vffe-tf/lib/python3.12/site-packages/keras/src/trainers/epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+A 0 {'ep': 10.0, 'loss': 0.543, 'auc7_placa': 0.893, 'auc5_placa': 0.8778, 'mae_placa': 0.1641, 'auc7_ideal': 0.8924}
+/home/ale/miniconda3/envs/vffe-tf/lib/python3.12/site-packages/keras/src/trainers/epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+WARNING:tensorflow:5 out of the last 11 calls to <function TensorFlowTrainer.make_predict_function.<locals>.one_step_on_data_distributed at 0x790c065a93a0> triggered tf.function retracing. Tracing is expensive and the excessive number of tracings could be due to (1) creating @tf.function repeatedly in a loop, (2) passing tensors with different shapes, (3) passing Python objects instead of tensors. For (1), please define your @tf.function outside of the loop. For (2), @tf.function has reduce_retracing=True option that can avoid unnecessary retracing. For (3), please refer to https://www.tensorflow.org/guide/function#controlling_retracing and https://www.tensorflow.org/api_docs/python/tf/function for  more details.
+WARNING:tensorflow:5 out of the last 11 calls to <function TensorFlowTrainer.make_predict_function.<locals>.one_step_on_data_distributed at 0x790c065a93a0> triggered tf.function retracing. Tracing is expensive and the excessive number of tracings could be due to (1) creating @tf.function repeatedly in a loop, (2) passing tensors with different shapes, (3) passing Python objects instead of tensors. For (1), please define your @tf.function outside of the loop. For (2), @tf.function has reduce_retracing=True option that can avoid unnecessary retracing. For (3), please refer to https://www.tensorflow.org/guide/function#controlling_retracing and https://www.tensorflow.org/api_docs/python/tf/function for  more details.
+A 1 {'ep': 45.0, 'loss': 0.4904, 'auc7_placa': 0.9307, 'auc5_placa': 0.9313, 'mae_placa': 0.1252, 'auc7_ideal': 0.9138}
+/home/ale/miniconda3/envs/vffe-tf/lib/python3.12/site-packages/keras/src/trainers/epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+A 2 {'ep': 47.0, 'loss': 0.5025, 'auc7_placa': 0.9193, 'auc5_placa': 0.9212, 'mae_placa': 0.1308, 'auc7_ideal': 0.9117}
+/home/ale/miniconda3/envs/vffe-tf/lib/python3.12/site-packages/keras/src/trainers/epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+B 0 {'ep': 31.0, 'loss': 0.5125, 'auc7_placa': 0.9042, 'auc5_placa': 0.9029, 'mae_placa': 0.1406, 'auc7_ideal': 0.8876}
+/home/ale/miniconda3/envs/vffe-tf/lib/python3.12/site-packages/keras/src/trainers/epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+B 1 {'ep': 54.0, 'loss': 0.5046, 'auc7_placa': 0.9192, 'auc5_placa': 0.917, 'mae_placa': 0.1359, 'auc7_ideal': 0.9103}
+/home/ale/miniconda3/envs/vffe-tf/lib/python3.12/site-packages/keras/src/trainers/epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+B 2 {'ep': 77.0, 'loss': 0.4906, 'auc7_placa': 0.9228, 'auc5_placa': 0.9256, 'mae_placa': 0.12, 'auc7_ideal': 0.9152}
+
+media +- desvio (3 semillas)
+A  loss 0.5120+-0.0276  auc7_placa 0.9143+-0.0194  auc5_placa 0.9101+-0.0285  mae_placa 0.1400+-0.0210  auc7_ideal 0.9059+-0.0118  
+B  loss 0.5026+-0.0111  auc7_placa 0.9154+-0.0098  auc5_placa 0.9152+-0.0115  mae_placa 0.1321+-0.0108  auc7_ideal 0.9044+-0.0147  
+A: AUC(ideal) - AUC(placa) medio = -0.0084
+B: AUC(ideal) - AUC(placa) medio = -0.0110
+
+B - A, AUC por el camino de la placa en val, bootstrap por ROI (mediana, IC95%)
+  T=0.7  +0.0009 [-0.0070, +0.0088]  P(>0)=0.595  n=2000
+  T=0.5  +0.0049 [-0.0034, +0.0135]  P(>0)=0.882  n=2000
+sha256 preds: 0bb70576bf4652aabe6dda1a81f131fb6a4a255685350e99d79a0a68d04db66d

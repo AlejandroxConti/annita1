@@ -1,0 +1,90 @@
+== fecha
+Sun Dec  6 03:02:54 PM -03 2026
+== sistema
+Linux annixpace 7.0.0-44-generic #44-Ubuntu SMP PREEMPT_DYNAMIC Fri Nov  6 02:38:04 UTC 2026 x86_64 GNU/Linux
+== python vffe-tf
+Python 3.12.14
+absl-py==2.5.0
+anyio==4.16.0
+astunparse==1.6.3
+certifi==2026.7.22
+charset-normalizer==3.5.1
+click==8.5.1
+cloudpickle==3.1.2
+filelock==4.3.2
+flatbuffers==25.12.19
+fsspec==2026.9.0
+gast==0.7.0
+google-pasta==0.2.0
+grpcio==1.83.1
+h11==0.16.0
+h5py==3.14.0
+hf-xet==1.8.0
+httpcore2==2.16.2
+httpx2==2.16.2
+huggingface_hub==2.5.0
+idna==3.19
+joblib==1.6.0
+keras==3.15.1
+libclang==18.1.1
+markdown-it-py==4.2.0
+mdurl==0.1.2
+ml_dtypes==0.6.0
+namex==0.1.0
+narwhals==2.26.0
+numpy==2.5.3
+opt_einsum==3.4.0
+optree==0.20.0
+packaging==26.3
+pillow==12.3.0
+protobuf==7.36.1
+Pygments==2.21.0
+pyserial==3.5
+PyYAML==6.0.4
+requests==2.34.2
+rich==15.0.0
+scikit-learn==1.9.1
+scipy==1.18.1
+setuptools==83.0.0
+six==1.17.0
+tensorflow_cpu==2.21.0
+termcolor==3.3.0
+threadpoolctl==3.6.0
+tqdm==4.70.1
+truststore==0.10.5
+typing_extensions==4.16.0
+urllib3==2.7.0
+wheel==0.47.0
+wrapt==2.4.1
+== west
+West version: v1.5.0
+== toolchain
+arm-zephyr-eabi-gcc (Zephyr SDK 0.17.0) 12.2.0
+== LinkServer
+Examples
+LICENSE
+LinkFlash
+LinkServer
+MCU-LINK_installer
+== west list
+manifest     zephyr-phytec-application    HEAD                                     N/A
+zephyr       zephyr                       v4.1.0-phy2                              https://github.com/phytec/zephyr-phytec
+tflite-micro optional/modules/lib/tflite-micro 8d404de73acf7687831e16d88e86e4f73cfddf8e https://github.com/zephyrproject-rtos/tflite-micro
+cmsis        modules/hal/cmsis            d1b8b20b6278615b00e136374540eb1c00dcabe7 https://github.com/zephyrproject-rtos/cmsis
+cmsis-dsp    modules/lib/cmsis-dsp        d80a49b2bb186317dc1db4ac88da49c0ab77e6e7 https://github.com/zephyrproject-rtos/cmsis-dsp
+cmsis-nn     modules/lib/cmsis-nn         e9328d612ea3ea7d0d210d3ac16ea8667c01abdd https://github.com/zephyrproject-rtos/cmsis-nn
+fatfs        modules/fs/fatfs             16245c7c41d2b79e74984f49b5202551786b8a9b https://github.com/zephyrproject-rtos/fatfs
+hal_nxp      modules/hal/nxp              6d316e701d4388001d12b65dbae3a8e5f434a5c2 https://github.com/zephyrproject-rtos/hal_nxp
+libmetal     modules/hal/libmetal         3e8781aae9d7285203118c05bc01d4eb0ca565a7 https://github.com/zephyrproject-rtos/libmetal
+lvgl         modules/lib/gui/lvgl         1ed1ddd881c3784049a92bb9fe37c38c6c74d998 https://github.com/zephyrproject-rtos/lvgl
+open-amp     modules/lib/open-amp         52bb1783521c62c019451cee9b05b8eda9d7425f https://github.com/zephyrproject-rtos/open-amp
+== zephyr
+v4.1.0-phy2
+== tflite-micro
+8d404de7 third_party_static: exported
+== cmsis-nn
+e9328d6 manifest: zephyr module file
+== annita1
+  integration-wip 016d6cd [origin/integration-wip] README: clean-workspace build verified (binaries identical)
+  main            2892b83 [origin/main] Merge integration-wip: validated M4->M7 integration
+* model-deploy-v2 29a859b M7 integration: classifier trained on the inputs the board sees
