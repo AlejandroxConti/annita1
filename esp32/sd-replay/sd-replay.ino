@@ -5,7 +5,7 @@
  * Replaces the camera: reads JPEG files listed in /list.txt on the SD card
  * and sends them over the same framed UART link the camera sketch uses:
  *
- *   0xAA 0x55 [len_lo] [len_hi] [JPEG bytes] [XOR of the JPEG bytes]
+ *   AA 55 | VER | TYPE | SEQ(2) | LEN(2) | HCRC8 | JPEG bytes | CRC16(2)   (protocol v2, see annita_link.h)
  *
  * The M4 and M7 firmware see no difference. No camera, no display, no touch:
  * the SPI bus (GPIO 38/39/40) is used only by the SD card.
@@ -35,6 +35,9 @@
 #define MAX_JPEG_BYTES   8000   // M4 limit (SHM_JPEG_MAX)
 #define FRAME_PERIOD_MS  2000   // 115200 baud needs ~0.7 s for 8 kB: do not go below ~1000
 #define START_DELAY_MS   10000  // let the M7 boot and release the M4 first
+#include "annita_link.h"
+static uint16_t link_seq = 0;
+
 #define LIST_PATH        "/list.txt"
 #define REPEAT_PASSES    1      // 0 = loop forever
 
@@ -75,20 +78,24 @@ static bool send_file(const String &path)
     return false;
   }
 
-  uint8_t checksum = 0;
-  for (size_t i = 0; i < n; i++) checksum ^= buf[i];
-
-  LinkSerial.write(0xAA);
-  LinkSerial.write(0x55);
-  LinkSerial.write((uint8_t)(n & 0xFF));
-  LinkSerial.write((uint8_t)((n >> 8) & 0xFF));
-  LinkSerial.write(buf, n);
-  LinkSerial.write(checksum);
+  uint8_t *frame = (uint8_t *)ps_malloc(n + LINK_OVERHEAD);
+  if (!frame) frame = (uint8_t *)malloc(n + LINK_OVERHEAD);
+  if (!frame) {
+    Serial.println("SKIP (no memory for frame)");
+    free(buf);
+    skipped++;
+    return false;
+  }
+  uint16_t sent_seq = link_seq++;
+  size_t fn = link_encode(frame, LINK_TYPE_JPEG, sent_seq, buf, (uint16_t)n);
+  uint16_t crc16 = (uint16_t)(frame[fn - 2] | ((uint16_t)frame[fn - 1] << 8));
+  LinkSerial.write(frame, fn);
   LinkSerial.flush();
+  free(frame);
 
   frame_no++;
-  Serial.printf("Frame sent: #%u %s %u bytes JPEG, checksum 0x%02x\n",
-                (unsigned)frame_no, path.c_str(), (unsigned)n, checksum);
+  Serial.printf("Frame sent: #%u %s %u bytes JPEG, seq %u, crc16 0x%04x\n",
+                (unsigned)frame_no, path.c_str(), (unsigned)n, (unsigned)sent_seq, (unsigned)crc16);
   free(buf);
   return true;
 }
