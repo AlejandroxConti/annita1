@@ -35,6 +35,27 @@ La placa coincide en `q` en 19 de 21; en t011 (48 vs 50) y t018 (82 vs 84) difie
 `run_val535.log` es la corrida de los 535 frames de val por la placa (sin errores, 0 fallas de enlace).
 Las `t*.jpg` no se incluyen: se regeneran con `scripts/cloud_batch_v5.py`.
 
+## Linea base de recursos (placa, 535 frames de val)
+Firmware `cloud_v5` con contadores de ciclos (`scripts/patch_prof.py`, copia `cloud_v5_prof`), compilado con `-Os`
+(`CONFIG_SIZE_OPTIMIZATIONS=y`). Contador de SysTick a 996 MHz (el reloj coincide con el de la PC: mediana de 2,0000 s entre
+650 latidos de 2 s). Los `printk` de cada etapa quedan fuera. Los 535 frames dieron `q`, largo y accion identicos a
+`frozen_v5/run_val535.log`. Registro: `results/run_val535_prof.log`; resumen: `scripts/prof_stats.py`.
+
+| Etapa | Mediana | Max |
+|---|---|---|
+| Decodificacion JPEG | 868 us | 1207 us |
+| Giro PXP (hardware) | 116 us | 227 us |
+| Giro PXP (con espera `k_msleep(1)`) | 1146 us | 1308 us |
+| IQA (no decide) | 1797 us | 1933 us |
+| Caracteristicas (no deciden) | 289 us | 340 us |
+| TinyML: entrada | 75 us | 112 us |
+| TinyML: invoke | 3617 us | 3889 us |
+
+CPU activa por frame con el PXP en hardware: mediana 6,8 ms (max 7,3 ms), unos 0,34 % de un periodo de 2 s. Memoria: arena de
+TFLite Micro 22 996 de 57 344 B. Firmware validado (`build_cloud_v5`): text 161 544 B + data 39 930 B (201 474 B en flash)
+y bss 889 535 B; los contadores de la copia de perfilado suman 332 B de text y 32 B de bss.
+Falta la energia por frame (requiere amperimetro).
+
 ## ADVERTENCIA: rutas fijas
 Los scripts tienen escrito `D = ~/vffe-sdtest/cloud64` (y `~/vffe-cloud` para el dataset).
 Ejecutarlos tal cual **sobrescribe** `.keras`, `.tflite` y `board_*.npz`. Se conservan como se corrieron,
