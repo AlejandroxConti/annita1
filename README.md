@@ -148,6 +148,17 @@ The 80-frame and 415-frame rows, the ESP32 JPEG figures and the stage timings co
 - Open: root cause of the M4 cache incoherence (see above), and a protocol v2 (CRC16, sequence number, payload type).
 - Ideas for later: extra SVS terms (battery, contact window), more classes, other payload types, fault injection and an external watchdog.
 
+## License
+
+The original code in this repository is released under the Apache License 2.0 (see `LICENSE`). Exceptions:
+
+- TJpgDec (`tjpgd.c`, `tjpgd.h`, `tjpgdcnf.h`) is by ChaN and keeps its own license header.
+- `esp32/camera-firmware` is adapted from a vendor LVGL/Arduino_GFX camera example. The original terms of that example
+  apply to the parts derived from it; this repository's license does not cover them. `lv_conf.h` is the LVGL configuration
+  template, and LVGL is distributed under its own license.
+- The cloud model and the files in `cloud-pipeline/` were trained on CloudSEN12-high (CC BY-NC 4.0, Aybar et al. 2022).
+  The dataset is not redistributed here; check its license before any commercial use of the model.
+
 ## Notes
 
 `esp32/camera-firmware` is adapted from a vendor LVGL camera example; the framed UART output and JPEG path are additions. TJpgDec is by ChaN and keeps its own license header.
