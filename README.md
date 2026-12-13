@@ -34,42 +34,23 @@ firmware/m4-acquisition/       Cortex-M4 app: UART frame receiver
 esp32/camera-firmware/         Arduino sketch: capture, JPEG, framed UART output
 docs/                          Write-up, diagrams, replay page
 cloud-pipeline/                Cloud filter: scripts, frozen models and logs (sha256), test protocol and results
+firmware/link-v2/              Link protocol v2: single-header parser/encoder, host fault-injection tests
 ```
 
 ## Camera link
 
-The ESP32 sends a JPEG roughly every 2 s over UART, 115200 8N1:
+The ESP32 sends a JPEG roughly every 2 s over UART, 115200 8N1, in a framed protocol (v2) with a header CRC,
+a payload CRC16 and a sequence number:
 
 ```
-0xAA 0x55 [len_lo] [len_hi] [JPEG bytes] [XOR of the JPEG bytes]
+AA 55 | VER | TYPE | SEQ(2) | LEN(2) | HCRC8 | PAYLOAD | CRC16(2)
 ```
 
-The M4 parses the stream with a small state machine and only publishes a frame to shared memory once the checksum matches:
-
-```c
-switch (state) {
-case ST_WAIT_AA: if (c == 0xAA) state = ST_WAIT_55; break;
-case ST_WAIT_55: state = (c == 0x55) ? ST_LEN_LO : ST_WAIT_AA; break;
-case ST_LEN_LO:  frame_len = c; state = ST_LEN_HI; break;
-case ST_LEN_HI:
-	frame_len |= (uint16_t)c << 8;
-	if (frame_len == 0 || frame_len > JPEG_MAX) {
-		state = ST_WAIT_AA;
-	} else {
-		idx = 0; checksum = 0; state = ST_PAYLOAD;
-	}
-	break;
-case ST_PAYLOAD:
-	shm_jpeg[idx++] = c;
-	checksum ^= c;
-	if (idx >= frame_len) state = ST_CHECKSUM;
-	break;
-case ST_CHECKSUM:
-	if (c == checksum) publish_frame(frame_len);
-	state = ST_WAIT_AA;
-	break;
-}
-```
+The parser lives in `firmware/link-v2/annita_link.h`, a single header shared by the M4, the ESP32 sketches and the
+host tests. The M4 publishes a frame to shared memory only after both CRCs match, abandons a frame if the line is
+silent for 100 ms, and counts rejected headers, bad CRCs, timeouts and missing or duplicate sequence numbers. Details,
+the host fault-injection comparison against the old XOR8 protocol and the board regression are in
+[`firmware/link-v2/README.md`](firmware/link-v2/README.md). Protocol v1 (XOR8) is at tag `cloud-filter-v5`.
 
 ## Starting the M4 from the M7
 
@@ -140,12 +121,15 @@ The 80-frame and 415-frame rows, the ESP32 JPEG figures and the stage timings co
   validation. Single evaluation on the frozen test set (n = 975): AUC 0.9255, recall 0.672, FPR 0.040. On the board, a
   21-image batch matched the PC prediction in `q` for 19 of 21 images (the other two differ by 2, same decision), and a
   run of the 535 validation frames processed all of them with every error counter at 0.
-- `firmware/m7-integration` + `firmware/m4-acquisition` run as one loop: the M4 owns LPUART5 and validates frames (XOR checksum, ping-pong buffers), the M7 copies them from shared memory with a sequence re-check and runs the pipeline. A ~14 minute run processed 333 of 333 frames with all error counters at 0.
+- Link protocol v2 (`firmware/link-v2`): the same 535 frames through the new M4 parser give identical `q`, length and
+  action; `rx` matches the expected byte count and every error counter stays at 0. Host fault injection (20 000 trials
+  per case) shows no corrupt frame accepted. Fault injection on the real link is still to do.
+- `firmware/m7-integration` + `firmware/m4-acquisition` run as one loop: the M4 owns LPUART5 and validates frames (header CRC8 + payload CRC16, ping-pong buffers), the M7 copies them from shared memory with a sequence re-check and runs the pipeline. A ~14 minute run processed 333 of 333 frames with all error counters at 0 (that run used protocol v1).
 - That run used a nearly static scene, so every frame was discarded. It validates the transport, not the SVS.
 - In the earlier water/land build, the compress branch was exercised with a blue object in front of the camera (water probability 0.98-0.99). That is a functional demonstration, not an evaluation of the classifier: it may be reacting to color. A labeled test set is still needed.
 - `firmware/m7-processing` runs the same pipeline standalone, receiving on its own LPUART5 (118 consecutive frames, 0 checksum failures).
 - Fixed: the M7 parser summed the payload bytes while the ESP32 and the M4 use XOR, so it rejected almost every frame.
-- Open: root cause of the M4 cache incoherence (see above), and a protocol v2 (CRC16, sequence number, payload type).
+- Open: root cause of the M4 cache incoherence (see above), and fault injection on the real link (protocol v2 itself is done, see `firmware/link-v2/README.md`).
 - Ideas for later: extra SVS terms (battery, contact window), more classes, other payload types, fault injection and an external watchdog.
 
 ## License
