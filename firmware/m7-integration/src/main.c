@@ -906,6 +906,7 @@ static void decode_jpeg(const struct device *pxp_dev,
 #define SHM_SEQ    (SHM_BASE + 0x0C)
 #define SHM_IDX    (SHM_BASE + 0x10)
 #define SHM_CNT    (SHM_BASE + 0x14)   /* rx, or, fe, badcs, badlen, resync */
+#define SHM_LNK    (SHM_BASE + 0x40)   /* link v2: badhdr badver badtype timeout seqgap seqdup seqreset maxgap_us last_seq */
 #define SHM_BUF0   (SHM_BASE + 0x100)
 #define SHM_BUFSZ  0x2000u
 
@@ -917,8 +918,8 @@ static void boot_m4_core(void)
 {
 	/* Clear the shared region first so stale data is never read. */
 
-	memset((void *)SHM_BASE, 0, 0x40);
-	sys_cache_data_flush_and_invd_range((void *)SHM_BASE, 0x40);
+	memset((void *)SHM_BASE, 0, 0x80);
+	sys_cache_data_flush_and_invd_range((void *)SHM_BASE, 0x80);
 	memcpy((void *)M4_BOOT_ADDRESS, g_m4_image, g_m4_image_len);
 	sys_cache_data_flush_range((void *)M4_BOOT_ADDRESS, g_m4_image_len);
 	barrier_dsync_fence_full();
@@ -991,7 +992,7 @@ static void heartbeat(void)
 	}
 	last_hb = k_uptime_get();
 
-	sys_cache_data_invd_range((void *)SHM_BASE, 0x40);
+	sys_cache_data_invd_range((void *)SHM_BASE, 0x80);
 	printk("HB: m4[rx=%u or=%u fe=%u badcs=%u badlen=%u resync=%u seq=%u] "
 	       "m7[ok=%u skipped=%u torn=%u busy=%u badlen=%u] magic=0x%08x\n",
 	       (unsigned)R32(SHM_CNT + 0), (unsigned)R32(SHM_CNT + 4),
@@ -1000,6 +1001,11 @@ static void heartbeat(void)
 	       (unsigned)R32(SHM_SEQ),
 	       (unsigned)rd_ok, (unsigned)rd_skipped, (unsigned)rd_torn,
 	       (unsigned)rd_busy, (unsigned)rd_badlen, (unsigned)R32(SHM_MAGIC));
+	printk("HB2: link[badhdr=%u badver=%u badtype=%u timeout=%u seqgap=%u seqdup=%u seqreset=%u "
+	       "maxgap_us=%u lastseq=%u]\n",
+	       (unsigned)R32(SHM_LNK + 0), (unsigned)R32(SHM_LNK + 4), (unsigned)R32(SHM_LNK + 8),
+	       (unsigned)R32(SHM_LNK + 12), (unsigned)R32(SHM_LNK + 16), (unsigned)R32(SHM_LNK + 20),
+	       (unsigned)R32(SHM_LNK + 24), (unsigned)R32(SHM_LNK + 28), (unsigned)R32(SHM_LNK + 32));
 }
 
 /* -------------------------------------------------------------------------- */

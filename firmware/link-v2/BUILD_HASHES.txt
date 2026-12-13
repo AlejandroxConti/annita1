@@ -1,0 +1,3 @@
+32a75fe56dd8d57e1c210d71d564c8c3f3e864cabfedb07292fbe130e848e5e7  build_cloud_v5_link2/zephyr/zephyr.elf
+c47c4ed81d1fc8d43b2eab15d5e7024f55910d6f31dbb1116f426166ddea97bc  build_cloud_v5_link2/zephyr/zephyr.bin
+890d5c1ec5df2639c024bfd41e9c6a7894dac9f4c6c0d3ea9d070e6ba1166100  build_m4_v2/zephyr/zephyr.bin

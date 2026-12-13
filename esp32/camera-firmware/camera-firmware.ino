@@ -7,7 +7,9 @@
 #include <Arduino_GFX_Library.h>
 #include "bsp_cst816.h"
 
+#include "annita_link.h"
 HardwareSerial LinkSerial(1);
+static uint16_t link_seq = 0;
 /*To use the built-in examples and demos of LVGL uncomment the includes below respectively.
  *You also need to copy `lvgl/examples` to `lvgl/src/examples`. Similarly for the demos `lvgl/demos` to `lvgl/src/demos`.
  Note that the `lv_examples` library is for LVGL v7 and you shouldn't install it for this version (since LVGL v8)
@@ -214,15 +216,17 @@ static void task(void *param) {
         uint8_t *jpg_buf = NULL;
         size_t jpg_len = 0;
         if (frame2jpg(pic, 12, &jpg_buf, &jpg_len) && jpg_len <= 8000) {
-          uint8_t checksum = 0;
-          for (size_t i = 0; i < jpg_len; i++) { checksum ^= jpg_buf[i]; }
-          LinkSerial.write(0xAA);
-          LinkSerial.write(0x55);
-          LinkSerial.write((uint8_t)(jpg_len & 0xFF));
-          LinkSerial.write((uint8_t)((jpg_len >> 8) & 0xFF));
-          LinkSerial.write(jpg_buf, jpg_len);
-          LinkSerial.write(checksum);
-          Serial.printf("Frame sent: %u bytes JPEG, checksum 0x%02x\n", (unsigned)jpg_len, checksum);
+          uint8_t *link_frame = (uint8_t *)malloc(jpg_len + LINK_OVERHEAD);
+          if (link_frame) {
+            uint16_t sent_seq = link_seq++;
+            size_t fn = link_encode(link_frame, LINK_TYPE_JPEG, sent_seq, jpg_buf, (uint16_t)jpg_len);
+            LinkSerial.write(link_frame, fn);
+            Serial.printf("Frame sent: %u bytes JPEG, seq %u, crc16 0x%04x\n", (unsigned)jpg_len, (unsigned)sent_seq,
+                          (unsigned)(uint16_t)(link_frame[fn - 2] | ((uint16_t)link_frame[fn - 1] << 8)));
+            free(link_frame);
+          } else {
+            Serial.println("SKIP (no memory for link frame)");
+          }
           free(jpg_buf);
         }
         last_send = millis();
