@@ -1,0 +1,1962 @@
+[15:34:17.682588] TinyML: ready
+[15:34:18.242112] M4 released from reset (UART owned by M4)
+[15:34:19.666031] HB: m4[rx=0 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=0] m7[ok=0 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:34:19.681827] HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=0 lastseq=0]
+[15:34:21.666129] HB: m4[rx=0 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=0] m7[ok=0 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:34:21.681878] HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=0 lastseq=0]
+[15:34:23.666002] HB: m4[rx=0 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=0] m7[ok=0 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:34:23.681814] HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=0 lastseq=0]
+[15:34:25.666119] HB: m4[rx=0 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=0] m7[ok=0 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:34:25.681877] HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=0 lastseq=0]
+[15:34:27.681612] HB: m4[rx=0 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=0] m7[ok=0 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:34:27.681792] HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=0 lastseq=0]
+[15:34:29.681496] HB: m4[rx=0 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=0] m7[ok=0 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:34:29.681637] HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=0 lastseq=0]
+[15:34:31.681442] HB: m4[rx=0 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=0] m7[ok=0 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:34:31.681593] HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=0 lastseq=0]
+[15:34:33.681371] HB: m4[rx=0 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=0] m7[ok=0 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:34:33.681642] HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=0 lastseq=0]
+[15:34:35.681396] HB: m4[rx=0 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=0] m7[ok=0 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:34:35.681531] HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=0 lastseq=0]
+[15:34:37.681294] HB: m4[rx=0 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=0] m7[ok=0 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:34:37.681426] HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=0 lastseq=0]
+[15:34:37.825339] JPEG frame received: 1164 bytes
+[15:34:37.825484] JPEG decoded OK #1: 64x64 in 1 ms
+[15:34:37.825507] PXP rotate180 OK: 64x64 in 1 ms
+[15:34:37.841356] IQA OK: sharpness=35.30 contrast=3.25 mean=40.01 quality=5.53 in 1 ms
+[15:34:37.841491] FEATURES OK: R=64 G=40 B=29 edges=0.13% blue_dom=-34 in 0 ms
+[15:34:37.857358] TinyML OK: cloud_estimate=0.078 -> CLEAR in 4 ms
+[15:34:37.857495] SVS OK: quality=5.53 event=92.18 cost=14.20 SVS=100.00 -> PROCESS/TRANSMIT
+[15:34:37.857534] ACTION: TRANSMIT TO GROUND STATION (1164 bytes)
+[15:34:39.681274] HB: m4[rx=1406 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=1] m7[ok=1 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:34:39.681410] HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=0]
+[15:34:39.953259] JPEG frame received: 1349 bytes
+[15:34:39.969260] JPEG decoded OK #2: 64x64 in 1 ms
+[15:34:39.969404] PXP rotate180 OK: 64x64 in 1 ms
+[15:34:39.969443] IQA OK: sharpness=62.60 contrast=14.30 mean=58.79 quality=13.23 in 2 ms
+[15:34:39.985251] FEATURES OK: R=73 G=58 B=53 edges=11.21% blue_dom=-19 in 1 ms
+[15:34:39.985385] TinyML OK: cloud_estimate=0.726 -> CLOUDY in 4 ms
+[15:34:40.001349] CLOUD GATE: estimate >= 0.6875 -> DISCARD
+[15:34:40.001607] SVS OK: quality=13.23 event=27.34 cost=16.46 SVS=0.00 -> DISCARD
+[15:34:40.001654] ACTION: DISCARDED (0 bytes transmitted, 1349 bytes saved)
+[15:34:41.681160] HB: m4[rx=2766 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=2] m7[ok=2 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:34:41.681298] HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=1]
+[15:34:42.113201] JPEG frame received: 1558 bytes
+[15:34:42.129195] JPEG decoded OK #3: 64x64 in 1 ms
+[15:34:42.129334] PXP rotate180 OK: 64x64 in 1 ms
+[15:34:42.129372] IQA OK: sharpness=117.43 contrast=10.48 mean=38.33 quality=18.28 in 2 ms
+[15:34:42.145193] FEATURES OK: R=45 G=38 B=36 edges=20.34% blue_dom=-9 in 0 ms
+[15:34:42.145329] TinyML OK: cloud_estimate=0.378 -> CLEAR in 4 ms
+[15:34:42.161172] SVS OK: quality=18.28 event=62.10 cost=19.01 SVS=100.00 -> PROCESS/TRANSMIT
+[15:34:42.161351] ACTION: TRANSMIT TO GROUND STATION (1558 bytes)
+[15:34:43.681160] HB: m4[rx=4335 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=3] m7[ok=3 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:34:43.681417] HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=2]
+[15:34:44.257133] JPEG frame received: 1357 bytes
+[15:34:44.257262] JPEG decoded OK #4: 64x64 in 1 ms
+[15:34:44.257292] PXP rotate180 OK: 64x64 in 1 ms
+[15:34:44.273120] IQA OK: sharpness=68.39 contrast=5.93 mean=39.06 quality=10.58 in 2 ms
+[15:34:44.273252] FEATURES OK: R=60 G=39 B=31 edges=3.64% blue_dom=-29 in 0 ms
+[15:34:44.289129] TinyML OK: cloud_estimate=0.144 -> CLEAR in 4 ms
+[15:34:44.289270] SVS OK: quality=10.58 event=85.54 cost=16.56 SVS=100.00 -> PROCESS/TRANSMIT
+[15:34:44.289311] ACTION: TRANSMIT TO GROUND STATION (1357 bytes)
+[15:34:45.681173] HB: m4[rx=5703 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=4] m7[ok=4 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:34:45.681310] HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=3]
+[15:34:47.681131] HB: m4[rx=7003 or=0 fe=0 badcs=1 badlen=0 resync=0 seq=4] m7[ok=4 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:34:47.681284] HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=3]
+[15:34:48.497133] JPEG frame received: 929 bytes
+[15:34:48.497266] JPEG decoded OK #5: 64x64 in 1 ms
+[15:34:48.497308] PXP rotate180 OK: 64x64 in 1 ms
+[15:34:48.497339] IQA OK: sharpness=13.21 contrast=1.68 mean=40.52 quality=2.25 in 1 ms
+[15:34:48.513088] FEATURES OK: R=46 G=40 B=37 edges=0.05% blue_dom=-8 in 1 ms
+[15:34:48.513222] TinyML OK: cloud_estimate=0.312 -> CLEAR in 3 ms
+[15:34:48.529152] SVS OK: quality=2.25 event=68.75 cost=11.34 SVS=100.00 -> PROCESS/TRANSMIT
+[15:34:48.529279] ACTION: TRANSMIT TO GROUND STATION (929 bytes)
+[15:34:49.681067] HB: m4[rx=7943 or=0 fe=0 badcs=1 badlen=0 resync=0 seq=5] m7[ok=5 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:34:49.681193] HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=1 seqdup=0 seqreset=0 maxgap_us=86 lastseq=5]
+[15:34:50.641046] JPEG frame received: 1510 bytes
+[15:34:50.641200] JPEG decoded OK #6: 64x64 in 1 ms
+[15:34:50.657077] PXP rotate180 OK: 64x64 in 1 ms
+[15:34:50.657224] IQA OK: sharpness=249.28 contrast=31.50 mean=48.46 quality=42.51 in 2 ms
+[15:34:50.657258] FEATURES OK: R=52 G=48 B=45 edges=26.50% blue_dom=-7 in 0 ms
+[15:34:50.673073] TinyML OK: cloud_estimate=0.359 -> CLEAR in 3 ms
+[15:34:50.673218] SVS OK: quality=42.51 event=64.06 cost=18.43 SVS=100.00 -> PROCESS/TRANSMIT
+[15:34:50.689027] ACTION: TRANSMIT TO GROUND STATION (1510 bytes)
+[15:34:51.680955] HB: m4[rx=9464 or=0 fe=0 badcs=1 badlen=0 resync=0 seq=6] m7[ok=6 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:34:51.681092] HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=1 seqdup=0 seqreset=0 maxgap_us=86 lastseq=6]
+[15:34:52.768993] JPEG frame received: 1146 bytes
+[15:34:52.769131] JPEG decoded OK #7: 64x64 in 1 ms
+[15:34:52.769164] PXP rotate180 OK: 64x64 in 1 ms
+[15:34:52.785004] IQA OK: sharpness=30.04 contrast=9.12 mean=55.44 quality=7.25 in 2 ms
+[15:34:52.785146] FEATURES OK: R=58 G=55 B=52 edges=0.23% blue_dom=-6 in 0 ms
+[15:34:52.785182] TinyML OK: cloud_estimate=0.765 -> CLOUDY in 4 ms
+[15:34:52.800992] CLOUD GATE: estimate >= 0.6875 -> DISCARD
+[15:34:52.801127] SVS OK: quality=7.25 event=23.43 cost=13.98 SVS=0.00 -> DISCARD
+[15:34:52.801166] ACTION: DISCARDED (0 bytes transmitted, 1146 bytes saved)
+[15:34:53.680998] HB: m4[rx=10621 or=0 fe=0 badcs=1 badlen=0 resync=0 seq=7] m7[ok=7 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:34:53.681135] HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=1 seqdup=0 seqreset=0 maxgap_us=86 lastseq=7]
+[15:34:54.944929] JPEG frame received: 1813 bytes
+[15:34:54.945077] JPEG decoded OK #8: 64x64 in 1 ms
+[15:34:54.945114] PXP rotate180 OK: 64x64 in 1 ms
+[15:34:54.961029] IQA OK: sharpness=379.70 contrast=19.48 mean=51.34 quality=53.35 in 2 ms
+[15:34:54.961148] FEATURES OK: R=53 G=51 B=49 edges=41.67% blue_dom=-4 in 1 ms
+[15:34:54.976934] TinyML OK: cloud_estimate=0.312 -> CLEAR in 3 ms
+[15:34:54.977067] SVS OK: quality=53.35 event=68.75 cost=22.13 SVS=100.00 -> PROCESS/TRANSMIT
+[15:34:54.977102] ACTION: TRANSMIT TO GROUND STATION (1813 bytes)
+[15:34:55.680942] HB: m4[rx=12445 or=0 fe=0 badcs=1 badlen=0 resync=0 seq=8] m7[ok=8 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:34:55.681081] HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=1 seqdup=0 seqreset=0 maxgap_us=86 lastseq=8]
+[15:34:57.680857] HB: m4[rx=13694 or=0 fe=0 badcs=2 badlen=0 resync=0 seq=8] m7[ok=8 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:34:57.681010] HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=1 seqdup=0 seqreset=0 maxgap_us=86 lastseq=8]
+[15:34:59.248780] JPEG frame received: 1676 bytes
+[15:34:59.248991] JPEG decoded OK #9: 64x64 in 1 ms
+[15:34:59.249025] PXP rotate180 OK: 64x64 in 1 ms
+[15:34:59.264785] IQA OK: sharpness=199.13 contrast=13.63 mean=89.16 quality=29.35 in 2 ms
+[15:34:59.264975] FEATURES OK: R=96 G=89 B=84 edges=28.40% blue_dom=-12 in 0 ms
+[15:34:59.280783] TinyML OK: cloud_estimate=0.664 -> CLEAR in 4 ms
+[15:34:59.280944] SVS OK: quality=29.35 event=33.59 cost=20.45 SVS=100.00 -> PROCESS/TRANSMIT
+[15:34:59.280968] ACTION: TRANSMIT TO GROUND STATION (1676 bytes)
+[15:34:59.680795] HB: m4[rx=15381 or=0 fe=0 badcs=2 badlen=0 resync=0 seq=9] m7[ok=9 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:34:59.680969] HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=2 seqdup=0 seqreset=0 maxgap_us=86 lastseq=10]
+[15:35:01.376803] JPEG frame received: 1283 bytes
+[15:35:01.376982] JPEG decoded OK #10: 64x64 in 1 ms
+[15:35:01.392729] PXP rotate180 OK: 64x64 in 1 ms
+[15:35:01.392874] IQA OK: sharpness=43.93 contrast=10.97 mean=64.85 quality=9.66 in 1 ms
+[15:35:01.408748] FEATURES OK: R=65 G=64 B=63 edges=2.75% blue_dom=-2 in 1 ms
+[15:35:01.408921] TinyML OK: cloud_estimate=0.789 -> CLOUDY in 4 ms
+[15:35:01.408957] CLOUD GATE: estimate >= 0.6875 -> DISCARD
+[15:35:01.424738] SVS OK: quality=9.66 event=21.09 cost=15.66 SVS=0.00 -> DISCARD
+[15:35:01.424897] ACTION: DISCARDED (0 bytes transmitted, 1283 bytes saved)
+[15:35:01.681088] HB: m4[rx=16675 or=0 fe=0 badcs=2 badlen=0 resync=0 seq=10] m7[ok=10 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:35:01.681357] HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=2 seqdup=0 seqreset=0 maxgap_us=86 lastseq=11]
+[15:35:03.585225] JPEG frame received: 2101 bytes
+[15:35:03.600792] JPEG decoded OK #11: 64x64 in 1 ms
+[15:35:03.600993] PXP rotate180 OK: 64x64 in 2 ms
+[15:35:03.601042] IQA OK: sharpness=603.89 contrast=35.42 mean=93.22 quality=74.17 in 2 ms
+[15:35:03.616929] FEATURES OK: R=95 G=93 B=100 edges=68.60% blue_dom=4 in 0 ms
+[15:35:03.617156] TinyML OK: cloud_estimate=0.855 -> CLOUDY in 4 ms
+[15:35:03.617269] CLOUD GATE: estimate >= 0.6875 -> DISCARD
+[15:35:03.632956] SVS OK: quality=74.17 event=14.45 cost=25.64 SVS=0.00 -> DISCARD
+[15:35:03.633197] ACTION: DISCARDED (0 bytes transmitted, 2101 bytes saved)
+[15:35:03.680811] HB: m4[rx=18787 or=0 fe=0 badcs=2 badlen=0 resync=0 seq=11] m7[ok=11 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:35:03.697143] HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=2 seqdup=0 seqreset=0 maxgap_us=86 lastseq=12]
+[15:35:05.680760] HB: m4[rx=18787 or=0 fe=0 badcs=2 badlen=0 resync=0 seq=11] m7[ok=11 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:35:05.696669] HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=2 seqdup=0 seqreset=0 maxgap_us=86 lastseq=12]
+[15:35:05.728775] JPEG frame received: 1280 bytes
+[15:35:05.729035] JPEG decoded OK #12: 64x64 in 1 ms
+[15:35:05.729072] PXP rotate180 OK: 64x64 in 1 ms
+[15:35:05.744926] IQA OK: sharpness=79.22 contrast=7.74 mean=68.60 quality=12.60 in 2 ms
+[15:35:05.745080] FEATURES OK: R=73 G=68 B=68 edges=5.77% blue_dom=-5 in 0 ms
+[15:35:05.760857] TinyML OK: cloud_estimate=0.675 -> CLEAR in 4 ms
+[15:35:05.761015] SVS OK: quality=12.60 event=32.42 cost=15.62 SVS=100.00 -> PROCESS/TRANSMIT
+[15:35:05.761156] ACTION: TRANSMIT TO GROUND STATION (1280 bytes)
+[15:35:07.680797] HB: m4[rx=20078 or=0 fe=0 badcs=2 badlen=0 resync=0 seq=12] m7[ok=12 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:35:07.696958] HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=2 seqdup=0 seqreset=0 maxgap_us=86 lastseq=13]
+[15:35:09.680674] HB: m4[rx=21854 or=0 fe=0 badcs=2 badlen=0 resync=0 seq=12] m7[ok=12 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:35:09.696732] HB2: link[badhdr=0 badver=0 badtype=0 timeout=1 seqgap=2 seqdup=0 seqreset=0 maxgap_us=86 lastseq=13]
+[15:35:10.032756] JPEG frame received: 1236 bytes
+[15:35:10.033040] JPEG decoded OK #13: 64x64 in 1 ms
+[15:35:10.048770] PXP rotate180 OK: 64x64 in 1 ms
+[15:35:10.049025] IQA OK: sharpness=47.11 contrast=4.36 mean=31.55 quality=7.40 in 1 ms
+[15:35:10.049164] FEATURES OK: R=41 G=31 B=24 edges=1.27% blue_dom=-16 in 1 ms
+[15:35:10.064731] TinyML OK: cloud_estimate=0.035 -> CLEAR in 4 ms
+[15:35:10.064968] SVS OK: quality=7.40 event=96.48 cost=15.08 SVS=100.00 -> PROCESS/TRANSMIT
+[15:35:10.080780] ACTION: TRANSMIT TO GROUND STATION (1236 bytes)
+[15:35:11.680507] HB: m4[rx=23101 or=0 fe=0 badcs=2 badlen=0 resync=0 seq=13] m7[ok=13 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:35:11.696512] HB2: link[badhdr=0 badver=0 badtype=0 timeout=1 seqgap=3 seqdup=0 seqreset=0 maxgap_us=86 lastseq=15]
+[15:35:12.160536] JPEG frame received: 1225 bytes
+[15:35:12.160707] JPEG decoded OK #14: 64x64 in 1 ms
+[15:35:12.176536] PXP rotate180 OK: 64x64 in 1 ms
+[15:35:12.176733] IQA OK: sharpness=43.44 contrast=4.00 mean=35.02 quality=6.81 in 1 ms
+[15:35:12.192501] FEATURES OK: R=42 G=35 B=30 edges=0.72% blue_dom=-11 in 1 ms
+[15:35:12.192678] TinyML OK: cloud_estimate=0.082 -> CLEAR in 4 ms
+[15:35:12.192712] SVS OK: quality=6.81 event=91.79 cost=14.95 SVS=100.00 -> PROCESS/TRANSMIT
+[15:35:12.208499] ACTION: TRANSMIT TO GROUND STATION (1225 bytes)
+[15:35:13.680596] HB: m4[rx=24337 or=0 fe=0 badcs=2 badlen=0 resync=0 seq=14] m7[ok=14 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:35:13.696840] HB2: link[badhdr=0 badver=0 badtype=0 timeout=1 seqgap=3 seqdup=0 seqreset=0 maxgap_us=86 lastseq=16]
+[15:35:14.288448] JPEG frame received: 1153 bytes
+[15:35:14.288551] JPEG decoded OK #15: 64x64 in 1 ms
+[15:35:14.304394] PXP rotate180 OK: 64x64 in 1 ms
+[15:35:14.304462] IQA OK: sharpness=32.06 contrast=4.65 mean=36.09 quality=5.71 in 2 ms
+[15:35:14.320386] FEATURES OK: R=39 G=36 B=33 edges=0.33% blue_dom=-6 in 0 ms
+[15:35:14.320494] TinyML OK: cloud_estimate=0.296 -> CLEAR in 3 ms
+[15:35:14.320529] SVS OK: quality=5.71 event=70.31 cost=14.07 SVS=100.00 -> PROCESS/TRANSMIT
+[15:35:14.336412] ACTION: TRANSMIT TO GROUND STATION (1153 bytes)
+[15:35:15.680851] HB: m4[rx=25501 or=0 fe=0 badcs=2 badlen=0 resync=0 seq=15] m7[ok=15 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:35:15.696729] HB2: link[badhdr=0 badver=0 badtype=0 timeout=1 seqgap=3 seqdup=0 seqreset=0 maxgap_us=86 lastseq=17]
+[15:35:16.416843] JPEG frame received: 1182 bytes
+[15:35:16.432825] JPEG decoded OK #16: 64x64 in 0 ms
+[15:35:16.433082] PXP rotate180 OK: 64x64 in 1 ms
+[15:35:16.433243] IQA OK: sharpness=35.74 contrast=4.61 mean=34.13 quality=6.13 in 2 ms
+[15:35:16.448789] FEATURES OK: R=40 G=34 B=29 edges=0.15% blue_dom=-10 in 0 ms
+[15:35:16.449103] TinyML OK: cloud_estimate=0.343 -> CLEAR in 4 ms
+[15:35:16.464616] SVS OK: quality=6.13 event=65.62 cost=14.42 SVS=100.00 -> PROCESS/TRANSMIT
+[15:35:16.464797] ACTION: TRANSMIT TO GROUND STATION (1182 bytes)
+[15:35:17.680703] HB: m4[rx=26694 or=0 fe=0 badcs=2 badlen=0 resync=0 seq=16] m7[ok=16 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:35:17.696465] HB2: link[badhdr=0 badver=0 badtype=0 timeout=1 seqgap=3 seqdup=0 seqreset=0 maxgap_us=86 lastseq=18]
+[15:35:19.680398] HB: m4[rx=28170 or=0 fe=0 badcs=3 badlen=0 resync=0 seq=16] m7[ok=16 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:35:19.696372] HB2: link[badhdr=0 badver=0 badtype=0 timeout=1 seqgap=3 seqdup=0 seqreset=0 maxgap_us=86 lastseq=18]
+[15:35:20.784508] JPEG frame received: 2002 bytes
+[15:35:20.784656] JPEG decoded OK #17: 64x64 in 1 ms
+[15:35:20.784723] PXP rotate180 OK: 64x64 in 1 ms
+[15:35:20.800498] IQA OK: sharpness=571.39 contrast=44.79 mean=77.72 quality=77.91 in 2 ms
+[15:35:20.800649] FEATURES OK: R=76 G=77 B=79 edges=62.51% blue_dom=2 in 0 ms
+[15:35:20.817089] TinyML OK: cloud_estimate=0.789 -> CLOUDY in 4 ms
+[15:35:20.817191] CLOUD GATE: estimate >= 0.6875 -> DISCARD
+[15:35:20.817226] SVS OK: quality=77.91 event=21.09 cost=24.43 SVS=0.00 -> DISCARD
+[15:35:20.832368] ACTION: DISCARDED (0 bytes transmitted, 2002 bytes saved)
+[15:35:21.680414] HB: m4[rx=30184 or=0 fe=0 badcs=3 badlen=0 resync=0 seq=17] m7[ok=17 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:35:21.696440] HB2: link[badhdr=0 badver=0 badtype=0 timeout=1 seqgap=4 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+[15:35:23.024444] JPEG frame received: 2517 bytes
+[15:35:23.040297] JPEG decoded OK #18: 64x64 in 1 ms
+[15:35:23.040463] PXP rotate180 OK: 64x64 in 1 ms
+[15:35:23.040501] IQA OK: sharpness=3681.95 contrast=59.27 mean=82.07 quality=83.71 in 1 ms
+[15:35:23.056277] FEATURES OK: R=77 G=82 B=85 edges=67.66% blue_dom=7 in 0 ms
+[15:35:23.056409] TinyML OK: cloud_estimate=0.105 -> CLEAR in 4 ms
+[15:35:23.072283] SVS OK: quality=83.71 event=89.45 cost=30.72 SVS=100.00 -> PROCESS/TRANSMIT
+[15:35:23.072417] ACTION: TRANSMIT TO GROUND STATION (2517 bytes)
+[15:35:23.680353] HB: m4[rx=32712 or=0 fe=0 badcs=3 badlen=0 resync=0 seq=18] m7[ok=18 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:35:23.696511] HB2: link[badhdr=0 badver=0 badtype=0 timeout=1 seqgap=4 seqdup=0 seqreset=0 maxgap_us=86 lastseq=21]
+[15:35:25.248317] JPEG frame received: 2234 bytes
+[15:35:25.264273] JPEG decoded OK #19: 64x64 in 1 ms
+[15:35:25.264443] PXP rotate180 OK: 64x64 in 1 ms
+[15:35:25.264476] IQA OK: sharpness=1763.91 contrast=56.50 mean=87.72 quality=82.60 in 2 ms
+[15:35:25.280247] FEATURES OK: R=85 G=87 B=90 edges=66.98% blue_dom=5 in 0 ms
+[15:35:25.280477] TinyML OK: cloud_estimate=0.367 -> CLEAR in 4 ms
+[15:35:25.296254] SVS OK: quality=82.60 event=63.28 cost=27.27 SVS=100.00 -> PROCESS/TRANSMIT
+[15:35:25.296441] ACTION: TRANSMIT TO GROUND STATION (2234 bytes)
+[15:35:25.680269] HB: m4[rx=34957 or=0 fe=0 badcs=3 badlen=0 resync=0 seq=19] m7[ok=19 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:35:25.696270] HB2: link[badhdr=0 badver=0 badtype=0 timeout=1 seqgap=4 seqdup=0 seqreset=0 maxgap_us=86 lastseq=22]
+[15:35:27.424386] JPEG frame received: 1569 bytes
+[15:35:27.424641] JPEG decoded OK #20: 64x64 in 1 ms
+[15:35:27.424735] PXP rotate180 OK: 64x64 in 1 ms
+[15:35:27.440467] IQA OK: sharpness=646.90 contrast=24.30 mean=61.51 quality=69.72 in 2 ms
+[15:35:27.440792] FEATURES OK: R=57 G=61 B=62 edges=22.39% blue_dom=4 in 0 ms
+[15:35:27.441009] TinyML OK: cloud_estimate=0.531 -> CLEAR in 4 ms
+[15:35:27.456398] SVS OK: quality=69.72 event=46.87 cost=19.15 SVS=100.00 -> PROCESS/TRANSMIT
+[15:35:27.456582] ACTION: TRANSMIT TO GROUND STATION (1569 bytes)
+[15:35:27.472476] SUMMARY: 20 frames (discarded=5 compressed=0 transmitted=15) bytes_transmitted=22403 bytes_saved=7881
+[15:35:27.680324] HB: m4[rx=36537 or=0 fe=0 badcs=3 badlen=0 resync=0 seq=20] m7[ok=20 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:35:27.696360] HB2: link[badhdr=0 badver=0 badtype=0 timeout=1 seqgap=4 seqdup=0 seqreset=0 maxgap_us=86 lastseq=23]
+[15:35:29.680227] HB: m4[rx=37356 or=0 fe=0 badcs=3 badlen=0 resync=0 seq=20] m7[ok=20 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:35:29.696085] HB2: link[badhdr=0 badver=0 badtype=0 timeout=2 seqgap=4 seqdup=0 seqreset=0 maxgap_us=86 lastseq=23]
+[15:35:31.680362] JPEG frame received: 1465 bytes
+[15:35:31.680578] JPEG decoded OK #21: 64x64 in 1 ms
+[15:35:31.680691] PXP rotate180 OK: 64x64 in 1 ms
+[15:35:31.696432] IQA OK: sharpness=133.91 contrast=6.23 mean=37.27 quality=18.56 in 2 ms
+[15:35:31.696680] FEATURES OK: R=36 G=37 B=34 edges=13.47% blue_dom=-1 in 0 ms
+[15:35:31.712351] TinyML OK: cloud_estimate=0.031 -> CLEAR in 4 ms
+[15:35:31.712639] SVS OK: quality=18.56 event=96.87 cost=17.88 SVS=100.00 -> PROCESS/TRANSMIT
+[15:35:31.712763] ACTION: TRANSMIT TO GROUND STATION (1465 bytes)
+[15:35:31.728384] HB: m4[rx=38832 or=0 fe=0 badcs=3 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:35:31.728663] HB2: link[badhdr=0 badver=0 badtype=0 timeout=2 seqgap=5 seqdup=0 seqreset=0 maxgap_us=86 lastseq=25]
+[15:35:33.728134] HB: m4[rx=38832 or=0 fe=0 badcs=3 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:35:33.728352] HB2: link[badhdr=0 badver=0 badtype=0 timeout=2 seqgap=5 seqdup=0 seqreset=0 maxgap_us=86 lastseq=25]
+[15:35:33.824084] JPEG frame received: 1317 bytes
+[15:35:33.824302] JPEG decoded OK #22: 64x64 in 0 ms
+[15:35:33.824341] PXP rotate180 OK: 64x64 in 1 ms
+[15:35:33.840321] IQA OK: sharpness=72.65 contrast=9.83 mean=42.63 quality=12.65 in 2 ms
+[15:35:33.840551] FEATURES OK: R=41 G=42 B=40 edges=2.78% blue_dom=-1 in 0 ms
+[15:35:33.856256] TinyML OK: cloud_estimate=0.437 -> CLEAR in 3 ms
+[15:35:33.856454] SVS OK: quality=12.65 event=56.25 cost=16.07 SVS=100.00 -> PROCESS/TRANSMIT
+[15:35:33.856531] ACTION: TRANSMIT TO GROUND STATION (1317 bytes)
+[15:35:35.727990] HB: m4[rx=40160 or=0 fe=0 badcs=3 badlen=0 resync=0 seq=22] m7[ok=22 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:35:35.728167] HB2: link[badhdr=0 badver=0 badtype=0 timeout=2 seqgap=5 seqdup=0 seqreset=0 maxgap_us=86 lastseq=26]
+[15:35:36.000053] JPEG frame received: 1722 bytes
+[15:35:36.000275] JPEG decoded OK #23: 64x64 in 1 ms
+[15:35:36.016025] PXP rotate180 OK: 64x64 in 1 ms
+[15:35:36.016235] IQA OK: sharpness=244.20 contrast=15.00 mean=55.49 quality=35.30 in 2 ms
+[15:35:36.016271] FEATURES OK: R=55 G=55 B=52 edges=40.58% blue_dom=-3 in 0 ms
+[15:35:36.032050] TinyML OK: cloud_estimate=0.386 -> CLEAR in 3 ms
+[15:35:36.032264] SVS OK: quality=35.30 event=61.32 cost=21.02 SVS=100.00 -> PROCESS/TRANSMIT
+[15:35:36.048238] ACTION: TRANSMIT TO GROUND STATION (1722 bytes)
+[15:35:37.727930] HB: m4[rx=41893 or=0 fe=0 badcs=3 badlen=0 resync=0 seq=23] m7[ok=23 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:35:37.728111] HB2: link[badhdr=0 badver=0 badtype=0 timeout=2 seqgap=5 seqdup=0 seqreset=0 maxgap_us=86 lastseq=27]
+[15:35:38.175963] JPEG frame received: 1637 bytes
+[15:35:38.176134] JPEG decoded OK #24: 64x64 in 1 ms
+[15:35:38.191958] PXP rotate180 OK: 64x64 in 1 ms
+[15:35:38.192115] IQA OK: sharpness=170.08 contrast=10.80 mean=30.79 quality=24.73 in 2 ms
+[15:35:38.192150] FEATURES OK: R=28 G=30 B=30 edges=32.28% blue_dom=2 in 1 ms
+[15:35:38.207929] TinyML OK: cloud_estimate=0.250 -> CLEAR in 4 ms
+[15:35:38.208094] SVS OK: quality=24.73 event=75.00 cost=19.98 SVS=100.00 -> PROCESS/TRANSMIT
+[15:35:38.223942] ACTION: TRANSMIT TO GROUND STATION (1637 bytes)
+[15:35:39.727893] HB: m4[rx=43541 or=0 fe=0 badcs=3 badlen=0 resync=0 seq=24] m7[ok=24 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:35:39.744516] HB2: link[badhdr=0 badver=0 badtype=0 timeout=2 seqgap=5 seqdup=0 seqreset=0 maxgap_us=86 lastseq=28]
+[15:35:40.304364] JPEG frame received: 1108 bytes
+[15:35:40.304627] JPEG decoded OK #25: 64x64 in 0 ms
+[15:35:40.304758] PXP rotate180 OK: 64x64 in 2 ms
+[15:35:40.319952] IQA OK: sharpness=31.86 contrast=5.25 mean=50.41 quality=5.92 in 2 ms
+[15:35:40.320178] FEATURES OK: R=50 G=50 B=48 edges=0.39% blue_dom=-1 in 0 ms
+[15:35:40.336028] TinyML OK: cloud_estimate=0.675 -> CLEAR in 3 ms
+[15:35:40.336245] SVS OK: quality=5.92 event=32.42 cost=13.52 SVS=100.00 -> PROCESS/TRANSMIT
+[15:35:40.336286] ACTION: TRANSMIT TO GROUND STATION (1108 bytes)
+[15:35:41.728204] HB: m4[rx=44668 or=0 fe=0 badcs=3 badlen=0 resync=0 seq=25] m7[ok=25 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:35:41.744184] HB2: link[badhdr=2 badver=0 badtype=0 timeout=2 seqgap=5 seqdup=0 seqreset=0 maxgap_us=86 lastseq=29]
+[15:35:42.400086] JPEG frame received: 790 bytes
+[15:35:42.400329] JPEG decoded OK #26: 64x64 in 1 ms
+[15:35:42.416040] PXP rotate180 OK: 64x64 in 1 ms
+[15:35:42.416241] IQA OK: sharpness=9.27 contrast=2.03 mean=30.13 quality=1.92 in 2 ms
+[15:35:42.416397] FEATURES OK: R=30 G=30 B=28 edges=0.00% blue_dom=-2 in 0 ms
+[15:35:42.432097] TinyML OK: cloud_estimate=0.460 -> CLEAR in 4 ms
+[15:35:42.432428] SVS OK: quality=1.92 event=53.90 cost=9.64 SVS=100.00 -> PROCESS/TRANSMIT
+[15:35:42.448116] ACTION: TRANSMIT TO GROUND STATION (790 bytes)
+[15:35:43.728163] HB: m4[rx=45469 or=0 fe=0 badcs=3 badlen=0 resync=0 seq=26] m7[ok=26 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:35:43.744206] HB2: link[badhdr=2 badver=0 badtype=0 timeout=2 seqgap=5 seqdup=0 seqreset=0 maxgap_us=86 lastseq=30]
+[15:35:44.560106] JPEG frame received: 1452 bytes
+[15:35:44.560411] JPEG decoded OK #27: 64x64 in 1 ms
+[15:35:44.560531] PXP rotate180 OK: 64x64 in 1 ms
+[15:35:44.576115] IQA OK: sharpness=64.31 contrast=23.98 mean=79.56 quality=17.31 in 2 ms
+[15:35:44.576339] FEATURES OK: R=83 G=79 B=77 edges=20.75% blue_dom=-6 in 0 ms
+[15:35:44.592129] TinyML OK: cloud_estimate=0.832 -> CLOUDY in 4 ms
+[15:35:44.592364] CLOUD GATE: estimate >= 0.6875 -> DISCARD
+[15:35:44.592452] SVS OK: quality=17.31 event=16.79 cost=17.72 SVS=0.00 -> DISCARD
+[15:35:44.607873] ACTION: DISCARDED (0 bytes transmitted, 1452 bytes saved)
+[15:35:45.728836] HB: m4[rx=46932 or=0 fe=0 badcs=3 badlen=0 resync=0 seq=27] m7[ok=27 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:35:45.743820] HB2: link[badhdr=2 badver=0 badtype=0 timeout=2 seqgap=5 seqdup=0 seqreset=0 maxgap_us=86 lastseq=31]
+[15:35:46.704107] JPEG frame received: 1235 bytes
+[15:35:46.704412] JPEG decoded OK #28: 64x64 in 0 ms
+[15:35:46.704533] PXP rotate180 OK: 64x64 in 1 ms
+[15:35:46.720017] IQA OK: sharpness=46.69 contrast=8.95 mean=42.37 quality=9.18 in 2 ms
+[15:35:46.720274] FEATURES OK: R=45 G=42 B=38 edges=3.27% blue_dom=-7 in 0 ms
+[15:35:46.720412] TinyML OK: cloud_estimate=0.640 -> CLEAR in 4 ms
+[15:35:46.735958] SVS OK: quality=9.18 event=35.93 cost=15.07 SVS=100.00 -> PROCESS/TRANSMIT
+[15:35:46.736140] ACTION: TRANSMIT TO GROUND STATION (1235 bytes)
+[15:35:47.727734] HB: m4[rx=48178 or=0 fe=0 badcs=3 badlen=0 resync=0 seq=28] m7[ok=28 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:35:47.743723] HB2: link[badhdr=2 badver=0 badtype=0 timeout=2 seqgap=5 seqdup=0 seqreset=0 maxgap_us=86 lastseq=32]
+[15:35:48.847801] JPEG frame received: 1389 bytes
+[15:35:48.863763] JPEG decoded OK #29: 64x64 in 0 ms
+[15:35:48.863987] PXP rotate180 OK: 64x64 in 2 ms
+[15:35:48.864027] IQA OK: sharpness=91.48 contrast=8.88 mean=42.48 quality=14.53 in 2 ms
+[15:35:48.880403] FEATURES OK: R=46 G=42 B=38 edges=13.57% blue_dom=-8 in 1 ms
+[15:35:48.880531] TinyML OK: cloud_estimate=0.324 -> CLEAR in 3 ms
+[15:35:48.895723] SVS OK: quality=14.53 event=67.57 cost=16.95 SVS=100.00 -> PROCESS/TRANSMIT
+[15:35:48.895941] ACTION: TRANSMIT TO GROUND STATION (1389 bytes)
+[15:35:49.728171] HB: m4[rx=49578 or=0 fe=0 badcs=3 badlen=0 resync=0 seq=29] m7[ok=29 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:35:49.743622] HB2: link[badhdr=2 badver=0 badtype=0 timeout=2 seqgap=5 seqdup=0 seqreset=0 maxgap_us=86 lastseq=33]
+[15:35:51.728002] HB: m4[rx=51232 or=0 fe=0 badcs=4 badlen=0 resync=0 seq=29] m7[ok=29 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:35:51.744034] HB2: link[badhdr=2 badver=0 badtype=0 timeout=2 seqgap=5 seqdup=0 seqreset=0 maxgap_us=86 lastseq=33]
+[15:35:53.231872] JPEG frame received: 1947 bytes
+[15:35:53.232195] JPEG decoded OK #30: 64x64 in 1 ms
+[15:35:53.247827] PXP rotate180 OK: 64x64 in 1 ms
+[15:35:53.248129] IQA OK: sharpness=768.37 contrast=37.85 mean=52.28 quality=75.14 in 2 ms
+[15:35:53.263947] FEATURES OK: R=50 G=52 B=52 edges=49.19% blue_dom=1 in 0 ms
+[15:35:53.264220] TinyML OK: cloud_estimate=0.437 -> CLEAR in 4 ms
+[15:35:53.264345] SVS OK: quality=75.14 event=56.25 cost=23.76 SVS=100.00 -> PROCESS/TRANSMIT
+[15:35:53.279807] ACTION: TRANSMIT TO GROUND STATION (1947 bytes)
+[15:35:53.727809] HB: m4[rx=53190 or=0 fe=0 badcs=4 badlen=0 resync=0 seq=30] m7[ok=30 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:35:53.743950] HB2: link[badhdr=2 badver=0 badtype=0 timeout=2 seqgap=6 seqdup=0 seqreset=0 maxgap_us=86 lastseq=35]
+[15:35:55.392010] JPEG frame received: 1477 bytes
+[15:35:55.407761] JPEG decoded OK #31: 64x64 in 1 ms
+[15:35:55.408049] PXP rotate180 OK: 64x64 in 1 ms
+[15:35:55.408172] IQA OK: sharpness=192.16 contrast=12.06 mean=28.24 quality=27.88 in 2 ms
+[15:35:55.423722] FEATURES OK: R=25 G=28 B=26 edges=17.19% blue_dom=0 in 0 ms
+[15:35:55.423853] TinyML OK: cloud_estimate=0.066 -> CLEAR in 4 ms
+[15:35:55.439717] SVS OK: quality=27.88 event=93.35 cost=18.02 SVS=100.00 -> PROCESS/TRANSMIT
+[15:35:55.439855] ACTION: TRANSMIT TO GROUND STATION (1477 bytes)
+[15:35:55.727770] HB: m4[rx=54678 or=0 fe=0 badcs=4 badlen=0 resync=0 seq=31] m7[ok=31 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:35:55.743716] HB2: link[badhdr=2 badver=0 badtype=0 timeout=2 seqgap=6 seqdup=0 seqreset=0 maxgap_us=86 lastseq=36]
+[15:35:57.535495] JPEG frame received: 1108 bytes
+[15:35:57.535668] JPEG decoded OK #32: 64x64 in 1 ms
+[15:35:57.535703] PXP rotate180 OK: 64x64 in 1 ms
+[15:35:57.551475] IQA OK: sharpness=34.70 contrast=3.08 mean=18.14 quality=5.40 in 2 ms
+[15:35:57.551644] FEATURES OK: R=15 G=18 B=19 edges=0.07% blue_dom=3 in 0 ms
+[15:35:57.551689] TinyML OK: cloud_estimate=0.054 -> CLEAR in 4 ms
+[15:35:57.567557] SVS OK: quality=5.40 event=94.53 cost=13.52 SVS=100.00 -> PROCESS/TRANSMIT
+[15:35:57.567706] ACTION: TRANSMIT TO GROUND STATION (1108 bytes)
+[15:35:57.727528] HB: m4[rx=55797 or=0 fe=0 badcs=4 badlen=0 resync=0 seq=32] m7[ok=32 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:35:57.743540] HB2: link[badhdr=2 badver=0 badtype=0 timeout=2 seqgap=6 seqdup=0 seqreset=0 maxgap_us=86 lastseq=37]
+[15:35:59.727448] JPEG frame received: 1842 bytes
+[15:35:59.727631] JPEG decoded OK #33: 64x64 in 1 ms
+[15:35:59.727665] PXP rotate180 OK: 64x64 in 1 ms
+[15:35:59.743580] IQA OK: sharpness=611.45 contrast=68.55 mean=71.43 quality=87.42 in 1 ms
+[15:35:59.743760] FEATURES OK: R=71 G=71 B=76 edges=48.02% blue_dom=5 in 0 ms
+[15:35:59.759438] TinyML OK: cloud_estimate=0.476 -> CLEAR in 4 ms
+[15:35:59.759609] SVS OK: quality=87.42 event=52.34 cost=22.48 SVS=100.00 -> PROCESS/TRANSMIT
+[15:35:59.759645] ACTION: TRANSMIT TO GROUND STATION (1842 bytes)
+[15:35:59.775408] HB: m4[rx=57650 or=0 fe=0 badcs=4 badlen=0 resync=0 seq=33] m7[ok=33 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:35:59.775574] HB2: link[badhdr=2 badver=0 badtype=0 timeout=2 seqgap=6 seqdup=0 seqreset=0 maxgap_us=86 lastseq=38]
+[15:36:01.775739] HB: m4[rx=57650 or=0 fe=0 badcs=4 badlen=0 resync=0 seq=33] m7[ok=33 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:36:01.776071] HB2: link[badhdr=2 badver=0 badtype=0 timeout=2 seqgap=6 seqdup=0 seqreset=0 maxgap_us=86 lastseq=38]
+[15:36:03.775398] HB: m4[rx=59401 or=0 fe=0 badcs=5 badlen=0 resync=0 seq=33] m7[ok=33 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:36:03.791494] HB2: link[badhdr=2 badver=0 badtype=0 timeout=2 seqgap=6 seqdup=0 seqreset=0 maxgap_us=86 lastseq=38]
+[15:36:04.111480] JPEG frame received: 1933 bytes
+[15:36:04.111738] JPEG decoded OK #34: 64x64 in 1 ms
+[15:36:04.127472] PXP rotate180 OK: 64x64 in 2 ms
+[15:36:04.127752] IQA OK: sharpness=628.62 contrast=27.21 mean=86.64 quality=70.88 in 2 ms
+[15:36:04.127788] FEATURES OK: R=86 G=86 B=94 edges=52.67% blue_dom=7 in 1 ms
+[15:36:04.143433] TinyML OK: cloud_estimate=0.726 -> CLOUDY in 3 ms
+[15:36:04.143611] CLOUD GATE: estimate >= 0.6875 -> DISCARD
+[15:36:04.159634] SVS OK: quality=70.88 event=27.34 cost=23.59 SVS=0.00 -> DISCARD
+[15:36:04.159824] ACTION: DISCARDED (0 bytes transmitted, 1933 bytes saved)
+[15:36:05.775800] HB: m4[rx=61345 or=0 fe=0 badcs=5 badlen=0 resync=0 seq=34] m7[ok=34 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:36:05.791459] HB2: link[badhdr=2 badver=0 badtype=0 timeout=2 seqgap=7 seqdup=0 seqreset=0 maxgap_us=86 lastseq=40]
+[15:36:06.335689] JPEG frame received: 2192 bytes
+[15:36:06.351410] JPEG decoded OK #35: 64x64 in 1 ms
+[15:36:06.351615] PXP rotate180 OK: 64x64 in 1 ms
+[15:36:06.351639] IQA OK: sharpness=836.79 contrast=63.41 mean=131.77 quality=85.36 in 2 ms
+[15:36:06.367405] FEATURES OK: R=134 G=131 B=136 edges=72.99% blue_dom=1 in 1 ms
+[15:36:06.367650] TinyML OK: cloud_estimate=0.882 -> CLOUDY in 4 ms
+[15:36:06.383497] CLOUD GATE: estimate >= 0.6875 -> DISCARD
+[15:36:06.383670] SVS OK: quality=85.36 event=11.71 cost=26.75 SVS=0.00 -> DISCARD
+[15:36:06.383709] ACTION: DISCARDED (0 bytes transmitted, 2192 bytes saved)
+[15:36:07.775436] HB: m4[rx=63548 or=0 fe=0 badcs=5 badlen=0 resync=0 seq=35] m7[ok=35 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:36:07.791314] HB2: link[badhdr=2 badver=0 badtype=0 timeout=2 seqgap=7 seqdup=0 seqreset=0 maxgap_us=86 lastseq=41]
+[15:36:08.527415] JPEG frame received: 1738 bytes
+[15:36:08.543398] JPEG decoded OK #36: 64x64 in 0 ms
+[15:36:08.543614] PXP rotate180 OK: 64x64 in 1 ms
+[15:36:08.543703] IQA OK: sharpness=281.99 contrast=24.13 mean=42.63 quality=43.49 in 2 ms
+[15:36:08.559515] FEATURES OK: R=39 G=42 B=45 edges=41.54% blue_dom=6 in 0 ms
+[15:36:08.559785] TinyML OK: cloud_estimate=0.554 -> CLEAR in 4 ms
+[15:36:08.575996] SVS OK: quality=43.49 event=44.53 cost=21.21 SVS=100.00 -> PROCESS/TRANSMIT
+[15:36:08.576204] ACTION: TRANSMIT TO GROUND STATION (1738 bytes)
+[15:36:09.779012] HB: m4[rx=65297 or=0 fe=0 badcs=5 badlen=0 resync=0 seq=36] m7[ok=36 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:36:09.791304] HB2: link[badhdr=2 badver=0 badtype=0 timeout=2 seqgap=7 seqdup=0 seqreset=0 maxgap_us=86 lastseq=42]
+[15:36:10.687476] JPEG frame received: 1333 bytes
+[15:36:10.687785] JPEG decoded OK #37: 64x64 in 1 ms
+[15:36:10.687963] PXP rotate180 OK: 64x64 in 1 ms
+[15:36:10.703474] IQA OK: sharpness=56.06 contrast=6.87 mean=25.93 quality=9.47 in 2 ms
+[15:36:10.703652] FEATURES OK: R=21 G=25 B=29 edges=7.57% blue_dom=7 in 0 ms
+[15:36:10.719543] TinyML OK: cloud_estimate=0.453 -> CLEAR in 4 ms
+[15:36:10.719739] SVS OK: quality=9.47 event=54.68 cost=16.27 SVS=100.00 -> PROCESS/TRANSMIT
+[15:36:10.719827] ACTION: TRANSMIT TO GROUND STATION (1333 bytes)
+[15:36:11.775565] HB: m4[rx=66641 or=0 fe=0 badcs=5 badlen=0 resync=0 seq=37] m7[ok=37 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:36:11.791316] HB2: link[badhdr=2 badver=0 badtype=0 timeout=2 seqgap=7 seqdup=0 seqreset=0 maxgap_us=86 lastseq=43]
+[15:36:13.776177] HB: m4[rx=68439 or=0 fe=0 badcs=5 badlen=0 resync=0 seq=37] m7[ok=37 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:36:13.791337] HB2: link[badhdr=2 badver=0 badtype=0 timeout=3 seqgap=7 seqdup=0 seqreset=0 maxgap_us=86 lastseq=43]
+[15:36:15.023277] JPEG frame received: 1223 bytes
+[15:36:15.023511] JPEG decoded OK #38: 64x64 in 0 ms
+[15:36:15.023597] PXP rotate180 OK: 64x64 in 2 ms
+[15:36:15.039407] IQA OK: sharpness=45.06 contrast=4.25 mean=51.89 quality=7.10 in 2 ms
+[15:36:15.039631] FEATURES OK: R=62 G=51 B=42 edges=1.58% blue_dom=-20 in 1 ms
+[15:36:15.055256] TinyML OK: cloud_estimate=0.074 -> CLEAR in 3 ms
+[15:36:15.055441] SVS OK: quality=7.10 event=92.57 cost=14.92 SVS=100.00 -> PROCESS/TRANSMIT
+[15:36:15.055519] ACTION: TRANSMIT TO GROUND STATION (1223 bytes)
+[15:36:15.775578] HB: m4[rx=69673 or=0 fe=0 badcs=5 badlen=0 resync=0 seq=38] m7[ok=38 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:36:15.791531] HB2: link[badhdr=2 badver=0 badtype=0 timeout=3 seqgap=8 seqdup=0 seqreset=0 maxgap_us=86 lastseq=45]
+[15:36:17.167285] JPEG frame received: 1177 bytes
+[15:36:17.167417] JPEG decoded OK #39: 64x64 in 1 ms
+[15:36:17.167451] PXP rotate180 OK: 64x64 in 1 ms
+[15:36:17.183110] IQA OK: sharpness=35.70 contrast=3.44 mean=50.76 quality=5.66 in 1 ms
+[15:36:17.183636] FEATURES OK: R=62 G=50 B=40 edges=0.33% blue_dom=-21 in 1 ms
+[15:36:17.199276] TinyML OK: cloud_estimate=0.066 -> CLEAR in 4 ms
+[15:36:17.199435] SVS OK: quality=5.66 event=93.35 cost=14.36 SVS=100.00 -> PROCESS/TRANSMIT
+[15:36:17.199471] ACTION: TRANSMIT TO GROUND STATION (1177 bytes)
+[15:36:17.775174] HB: m4[rx=70861 or=0 fe=0 badcs=5 badlen=0 resync=0 seq=39] m7[ok=39 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:36:17.791142] HB2: link[badhdr=2 badver=0 badtype=0 timeout=3 seqgap=8 seqdup=0 seqreset=0 maxgap_us=86 lastseq=46]
+[15:36:19.391224] JPEG frame received: 2092 bytes
+[15:36:19.391520] JPEG decoded OK #40: 64x64 in 1 ms
+[15:36:19.391642] PXP rotate180 OK: 64x64 in 1 ms
+[15:36:19.407197] IQA OK: sharpness=627.96 contrast=33.39 mean=68.93 quality=73.35 in 2 ms
+[15:36:19.407322] FEATURES OK: R=75 G=68 B=64 edges=64.95% blue_dom=-11 in 0 ms
+[15:36:19.407388] TinyML OK: cloud_estimate=0.492 -> CLEAR in 4 ms
+[15:36:19.423273] SVS OK: quality=73.35 event=50.78 cost=25.53 SVS=100.00 -> PROCESS/TRANSMIT
+[15:36:19.423550] ACTION: TRANSMIT TO GROUND STATION (2092 bytes)
+[15:36:19.439299] SUMMARY: 40 frames (discarded=8 compressed=0 transmitted=32) bytes_transmitted=47003 bytes_saved=13458
+[15:36:19.775049] HB: m4[rx=72964 or=0 fe=0 badcs=5 badlen=0 resync=0 seq=40] m7[ok=40 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:36:19.791069] HB2: link[badhdr=2 badver=0 badtype=0 timeout=3 seqgap=8 seqdup=0 seqreset=0 maxgap_us=86 lastseq=47]
+[15:36:21.519235] JPEG frame received: 1118 bytes
+[15:36:21.519458] JPEG decoded OK #41: 64x64 in 1 ms
+[15:36:21.535438] PXP rotate180 OK: 64x64 in 1 ms
+[15:36:21.535745] IQA OK: sharpness=28.66 contrast=4.72 mean=59.59 quality=5.33 in 2 ms
+[15:36:21.535881] FEATURES OK: R=71 G=59 B=49 edges=0.00% blue_dom=-21 in 0 ms
+[15:36:21.551284] TinyML OK: cloud_estimate=0.285 -> CLEAR in 4 ms
+[15:36:21.551551] SVS OK: quality=5.33 event=71.48 cost=13.64 SVS=100.00 -> PROCESS/TRANSMIT
+[15:36:21.567184] ACTION: TRANSMIT TO GROUND STATION (1118 bytes)
+[15:36:21.775305] HB: m4[rx=74093 or=0 fe=0 badcs=5 badlen=0 resync=0 seq=41] m7[ok=41 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:36:21.791260] HB2: link[badhdr=2 badver=0 badtype=0 timeout=3 seqgap=8 seqdup=0 seqreset=0 maxgap_us=86 lastseq=48]
+[15:36:23.774994] HB: m4[rx=75231 or=0 fe=0 badcs=6 badlen=0 resync=0 seq=41] m7[ok=41 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:36:23.790895] HB2: link[badhdr=2 badver=0 badtype=0 timeout=3 seqgap=8 seqdup=0 seqreset=0 maxgap_us=86 lastseq=48]
+[15:36:25.775124] HB: m4[rx=75231 or=0 fe=0 badcs=6 badlen=0 resync=0 seq=41] m7[ok=41 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:36:25.790948] HB2: link[badhdr=2 badver=0 badtype=0 timeout=3 seqgap=8 seqdup=0 seqreset=0 maxgap_us=86 lastseq=48]
+[15:36:25.871306] JPEG frame received: 1937 bytes
+[15:36:25.871613] JPEG decoded OK #42: 64x64 in 1 ms
+[15:36:25.871741] PXP rotate180 OK: 64x64 in 1 ms
+[15:36:25.887223] IQA OK: sharpness=428.33 contrast=37.96 mean=56.93 quality=66.58 in 1 ms
+[15:36:25.887526] FEATURES OK: R=59 G=56 B=55 edges=51.04% blue_dom=-3 in 0 ms
+[15:36:25.903155] TinyML OK: cloud_estimate=0.425 -> CLEAR in 4 ms
+[15:36:25.903371] SVS OK: quality=66.58 event=57.42 cost=23.64 SVS=100.00 -> PROCESS/TRANSMIT
+[15:36:25.903461] ACTION: TRANSMIT TO GROUND STATION (1937 bytes)
+[15:36:27.775050] HB: m4[rx=77180 or=0 fe=0 badcs=6 badlen=0 resync=0 seq=42] m7[ok=42 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:36:27.790812] HB2: link[badhdr=2 badver=0 badtype=0 timeout=3 seqgap=9 seqdup=0 seqreset=0 maxgap_us=86 lastseq=50]
+[15:36:27.998803] JPEG frame received: 1021 bytes
+[15:36:27.999000] JPEG decoded OK #43: 64x64 in 0 ms
+[15:36:27.999028] PXP rotate180 OK: 64x64 in 2 ms
+[15:36:28.014984] IQA OK: sharpness=23.36 contrast=4.50 mean=40.17 quality=4.60 in 2 ms
+[15:36:28.015129] FEATURES OK: R=40 G=40 B=41 edges=0.00% blue_dom=1 in 0 ms
+[15:36:28.033423] TinyML OK: cloud_estimate=0.714 -> CLOUDY in 4 ms
+[15:36:28.033529] CLOUD GATE: estimate >= 0.6875 -> DISCARD
+[15:36:28.033563] SVS OK: quality=4.60 event=28.51 cost=12.46 SVS=0.00 -> DISCARD
+[15:36:28.046819] ACTION: DISCARDED (0 bytes transmitted, 1021 bytes saved)
+[15:36:29.775166] HB: m4[rx=78212 or=0 fe=0 badcs=6 badlen=0 resync=0 seq=43] m7[ok=43 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:36:29.791162] HB2: link[badhdr=2 badver=0 badtype=0 timeout=3 seqgap=9 seqdup=0 seqreset=0 maxgap_us=86 lastseq=51]
+[15:36:30.127098] JPEG frame received: 1085 bytes
+[15:36:30.143158] JPEG decoded OK #44: 64x64 in 1 ms
+[15:36:30.143449] PXP rotate180 OK: 64x64 in 1 ms
+[15:36:30.143574] IQA OK: sharpness=25.45 contrast=5.31 mean=41.65 quality=5.17 in 2 ms
+[15:36:30.159049] FEATURES OK: R=41 G=41 B=43 edges=0.41% blue_dom=2 in 0 ms
+[15:36:30.159269] TinyML OK: cloud_estimate=0.734 -> CLOUDY in 3 ms
+[15:36:30.159412] CLOUD GATE: estimate >= 0.6875 -> DISCARD
+[15:36:30.175032] SVS OK: quality=5.17 event=26.56 cost=13.24 SVS=0.00 -> DISCARD
+[15:36:30.175235] ACTION: DISCARDED (0 bytes transmitted, 1085 bytes saved)
+[15:36:31.775024] HB: m4[rx=79308 or=0 fe=0 badcs=6 badlen=0 resync=0 seq=44] m7[ok=44 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:36:31.791086] HB2: link[badhdr=2 badver=0 badtype=0 timeout=3 seqgap=9 seqdup=0 seqreset=0 maxgap_us=86 lastseq=52]
+[15:36:32.286816] JPEG frame received: 1348 bytes
+[15:36:32.287030] JPEG decoded OK #45: 64x64 in 1 ms
+[15:36:32.302816] PXP rotate180 OK: 64x64 in 1 ms
+[15:36:32.303016] IQA OK: sharpness=75.39 contrast=8.26 mean=37.30 quality=12.35 in 2 ms
+[15:36:32.318809] FEATURES OK: R=40 G=37 B=33 edges=15.27% blue_dom=-6 in 0 ms
+[15:36:32.319020] TinyML OK: cloud_estimate=0.332 -> CLEAR in 4 ms
+[15:36:32.319060] SVS OK: quality=12.35 event=66.79 cost=16.45 SVS=100.00 -> PROCESS/TRANSMIT
+[15:36:32.334867] ACTION: TRANSMIT TO GROUND STATION (1348 bytes)
+[15:36:33.774709] HB: m4[rx=80667 or=0 fe=0 badcs=6 badlen=0 resync=0 seq=45] m7[ok=45 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:36:33.790716] HB2: link[badhdr=2 badver=0 badtype=0 timeout=3 seqgap=9 seqdup=0 seqreset=0 maxgap_us=86 lastseq=53]
+[15:36:35.774970] HB: m4[rx=81138 or=0 fe=0 badcs=6 badlen=0 resync=0 seq=45] m7[ok=45 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:36:35.791211] HB2: link[badhdr=2 badver=0 badtype=0 timeout=4 seqgap=9 seqdup=0 seqreset=0 maxgap_us=86 lastseq=53]
+[15:36:36.510891] JPEG frame received: 1194 bytes
+[15:36:36.526904] JPEG decoded OK #46: 64x64 in 1 ms
+[15:36:36.527180] PXP rotate180 OK: 64x64 in 1 ms
+[15:36:36.527272] IQA OK: sharpness=38.50 contrast=5.74 mean=22.37 quality=6.91 in 2 ms
+[15:36:36.542841] FEATURES OK: R=13 G=22 B=18 edges=4.60% blue_dom=5 in 1 ms
+[15:36:36.543120] TinyML OK: cloud_estimate=0.054 -> CLEAR in 3 ms
+[15:36:36.558799] SVS OK: quality=6.91 event=94.53 cost=14.57 SVS=100.00 -> PROCESS/TRANSMIT
+[15:36:36.559164] ACTION: TRANSMIT TO GROUND STATION (1194 bytes)
+[15:36:37.775128] HB: m4[rx=82343 or=0 fe=0 badcs=6 badlen=0 resync=0 seq=46] m7[ok=46 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:36:37.790893] HB2: link[badhdr=2 badver=0 badtype=0 timeout=4 seqgap=10 seqdup=0 seqreset=0 maxgap_us=86 lastseq=55]
+[15:36:38.670863] JPEG frame received: 1382 bytes
+[15:36:38.686818] JPEG decoded OK #47: 64x64 in 1 ms
+[15:36:38.687110] PXP rotate180 OK: 64x64 in 1 ms
+[15:36:38.687287] IQA OK: sharpness=72.16 contrast=6.02 mean=23.53 quality=11.06 in 1 ms
+[15:36:38.703234] FEATURES OK: R=19 G=23 B=20 edges=7.02% blue_dom=0 in 0 ms
+[15:36:38.703465] TinyML OK: cloud_estimate=0.039 -> CLEAR in 4 ms
+[15:36:38.718816] SVS OK: quality=11.06 event=96.09 cost=16.87 SVS=100.00 -> PROCESS/TRANSMIT
+[15:36:38.719108] ACTION: TRANSMIT TO GROUND STATION (1382 bytes)
+[15:36:39.774699] HB: m4[rx=83736 or=0 fe=0 badcs=6 badlen=0 resync=0 seq=47] m7[ok=47 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:36:39.790924] HB2: link[badhdr=2 badver=0 badtype=0 timeout=4 seqgap=10 seqdup=0 seqreset=0 maxgap_us=86 lastseq=56]
+[15:36:40.830594] JPEG frame received: 1248 bytes
+[15:36:40.830837] JPEG decoded OK #48: 64x64 in 1 ms
+[15:36:40.830933] PXP rotate180 OK: 64x64 in 1 ms
+[15:36:40.846569] IQA OK: sharpness=41.39 contrast=28.02 mean=56.84 quality=16.17 in 1 ms
+[15:36:40.846780] FEATURES OK: R=51 G=56 B=58 edges=10.50% blue_dom=6 in 1 ms
+[15:36:40.862624] TinyML OK: cloud_estimate=0.847 -> CLOUDY in 4 ms
+[15:36:40.862866] CLOUD GATE: estimate >= 0.6875 -> DISCARD
+[15:36:40.862980] SVS OK: quality=16.17 event=15.23 cost=15.23 SVS=0.00 -> DISCARD
+[15:36:40.878595] ACTION: DISCARDED (0 bytes transmitted, 1248 bytes saved)
+[15:36:41.774548] HB: m4[rx=84995 or=0 fe=0 badcs=6 badlen=0 resync=0 seq=48] m7[ok=48 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:36:41.790526] HB2: link[badhdr=2 badver=0 badtype=0 timeout=4 seqgap=10 seqdup=0 seqreset=0 maxgap_us=86 lastseq=57]
+[15:36:43.072133] JPEG frame received: 2341 bytes
+[15:36:43.088033] JPEG decoded OK #49: 64x64 in 1 ms
+[15:36:43.088394] PXP rotate180 OK: 64x64 in 1 ms
+[15:36:43.088503] IQA OK: sharpness=1453.58 contrast=60.41 mean=84.53 quality=84.16 in 2 ms
+[15:36:43.103405] FEATURES OK: R=86 G=84 B=83 edges=65.89% blue_dom=-3 in 1 ms
+[15:36:43.103528] TinyML OK: cloud_estimate=0.386 -> CLEAR in 4 ms
+[15:36:43.119683] SVS OK: quality=84.16 event=61.32 cost=28.57 SVS=100.00 -> PROCESS/TRANSMIT
+[15:36:43.120077] ACTION: TRANSMIT TO GROUND STATION (2341 bytes)
+[15:36:43.774470] HB: m4[rx=87347 or=0 fe=0 badcs=6 badlen=0 resync=0 seq=49] m7[ok=49 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:36:43.790454] HB2: link[badhdr=2 badver=0 badtype=0 timeout=4 seqgap=10 seqdup=0 seqreset=0 maxgap_us=86 lastseq=58]
+[15:36:45.294623] JPEG frame received: 2021 bytes
+[15:36:45.310705] JPEG decoded OK #50: 64x64 in 1 ms
+[15:36:45.310905] PXP rotate180 OK: 64x64 in 1 ms
+[15:36:45.310954] IQA OK: sharpness=878.77 contrast=36.95 mean=41.46 quality=74.78 in 2 ms
+[15:36:45.326499] FEATURES OK: R=37 G=41 B=39 edges=41.59% blue_dom=2 in 0 ms
+[15:36:45.326668] TinyML OK: cloud_estimate=0.277 -> CLEAR in 3 ms
+[15:36:45.342497] SVS OK: quality=74.78 event=72.26 cost=24.67 SVS=100.00 -> PROCESS/TRANSMIT
+[15:36:45.342665] ACTION: TRANSMIT TO GROUND STATION (2021 bytes)
+[15:36:45.774626] HB: m4[rx=89387 or=0 fe=0 badcs=6 badlen=0 resync=0 seq=50] m7[ok=50 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:36:45.790628] HB2: link[badhdr=4 badver=0 badtype=0 timeout=4 seqgap=10 seqdup=0 seqreset=0 maxgap_us=86 lastseq=59]
+[15:36:47.470740] JPEG frame received: 1495 bytes
+[15:36:47.471038] JPEG decoded OK #51: 64x64 in 0 ms
+[15:36:47.486821] PXP rotate180 OK: 64x64 in 2 ms
+[15:36:47.487111] IQA OK: sharpness=178.55 contrast=13.80 mean=25.98 quality=26.94 in 2 ms
+[15:36:47.502606] FEATURES OK: R=20 G=25 B=23 edges=14.17% blue_dom=3 in 1 ms
+[15:36:47.502969] TinyML OK: cloud_estimate=0.132 -> CLEAR in 3 ms
+[15:36:47.503129] SVS OK: quality=26.94 event=86.71 cost=18.24 SVS=100.00 -> PROCESS/TRANSMIT
+[15:36:47.519124] ACTION: TRANSMIT TO GROUND STATION (1495 bytes)
+[15:36:47.774712] HB: m4[rx=90893 or=0 fe=0 badcs=6 badlen=0 resync=0 seq=51] m7[ok=51 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:36:47.790801] HB2: link[badhdr=4 badver=0 badtype=0 timeout=4 seqgap=10 seqdup=0 seqreset=0 maxgap_us=86 lastseq=60]
+[15:36:49.614468] JPEG frame received: 1200 bytes
+[15:36:49.630472] JPEG decoded OK #52: 64x64 in 1 ms
+[15:36:49.630623] PXP rotate180 OK: 64x64 in 1 ms
+[15:36:49.630685] IQA OK: sharpness=56.25 contrast=5.96 mean=22.42 quality=9.13 in 2 ms
+[15:36:49.646429] FEATURES OK: R=14 G=22 B=20 edges=5.04% blue_dom=5 in 0 ms
+[15:36:49.646573] TinyML OK: cloud_estimate=0.304 -> CLEAR in 4 ms
+[15:36:49.662422] SVS OK: quality=9.13 event=69.53 cost=14.64 SVS=100.00 -> PROCESS/TRANSMIT
+[15:36:49.662623] ACTION: TRANSMIT TO GROUND STATION (1200 bytes)
+[15:36:49.790418] HB: m4[rx=92104 or=0 fe=0 badcs=6 badlen=0 resync=0 seq=52] m7[ok=52 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:36:49.790595] HB2: link[badhdr=4 badver=0 badtype=0 timeout=4 seqgap=10 seqdup=0 seqreset=0 maxgap_us=86 lastseq=61]
+[15:36:51.790518] HB: m4[rx=92104 or=0 fe=0 badcs=6 badlen=0 resync=0 seq=52] m7[ok=52 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:36:51.790655] HB2: link[badhdr=4 badver=0 badtype=0 timeout=4 seqgap=10 seqdup=0 seqreset=0 maxgap_us=86 lastseq=61]
+[15:36:51.838318] JPEG frame received: 1967 bytes
+[15:36:51.838507] JPEG decoded OK #53: 64x64 in 1 ms
+[15:36:51.838544] PXP rotate180 OK: 64x64 in 1 ms
+[15:36:51.854328] IQA OK: sharpness=441.65 contrast=32.23 mean=71.70 quality=65.89 in 2 ms
+[15:36:51.854531] FEATURES OK: R=67 G=71 B=71 edges=64.56% blue_dom=4 in 0 ms
+[15:36:51.870344] TinyML OK: cloud_estimate=0.792 -> CLOUDY in 3 ms
+[15:36:51.870510] CLOUD GATE: estimate >= 0.6875 -> DISCARD
+[15:36:51.870548] SVS OK: quality=65.89 event=20.70 cost=24.01 SVS=0.00 -> DISCARD
+[15:36:51.886328] ACTION: DISCARDED (0 bytes transmitted, 1967 bytes saved)
+[15:36:53.790517] HB: m4[rx=94082 or=0 fe=0 badcs=6 badlen=0 resync=0 seq=53] m7[ok=53 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:36:53.790742] HB2: link[badhdr=4 badver=0 badtype=0 timeout=4 seqgap=10 seqdup=0 seqreset=0 maxgap_us=86 lastseq=62]
+[15:36:53.982492] JPEG frame received: 1245 bytes
+[15:36:53.998450] JPEG decoded OK #54: 64x64 in 1 ms
+[15:36:53.998760] PXP rotate180 OK: 64x64 in 1 ms
+[15:36:53.998896] IQA OK: sharpness=41.68 contrast=4.03 mean=23.68 quality=6.61 in 1 ms
+[15:36:54.014498] FEATURES OK: R=19 G=23 B=20 edges=1.58% blue_dom=1 in 1 ms
+[15:36:54.014721] TinyML OK: cloud_estimate=0.058 -> CLEAR in 3 ms
+[15:36:54.030424] SVS OK: quality=6.61 event=94.14 cost=15.19 SVS=100.00 -> PROCESS/TRANSMIT
+[15:36:54.030605] ACTION: TRANSMIT TO GROUND STATION (1245 bytes)
+[15:36:55.790162] HB: m4[rx=95338 or=0 fe=0 badcs=6 badlen=0 resync=0 seq=54] m7[ok=54 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:36:55.790322] HB2: link[badhdr=4 badver=0 badtype=0 timeout=4 seqgap=10 seqdup=0 seqreset=0 maxgap_us=86 lastseq=63]
+[15:36:57.790207] HB: m4[rx=96457 or=0 fe=0 badcs=7 badlen=0 resync=0 seq=54] m7[ok=54 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:36:57.790359] HB2: link[badhdr=4 badver=0 badtype=0 timeout=4 seqgap=10 seqdup=0 seqreset=0 maxgap_us=86 lastseq=63]
+[15:36:58.270454] JPEG frame received: 1074 bytes
+[15:36:58.270625] JPEG decoded OK #55: 64x64 in 1 ms
+[15:36:58.270662] PXP rotate180 OK: 64x64 in 1 ms
+[15:36:58.286240] IQA OK: sharpness=24.66 contrast=3.20 mean=42.86 quality=4.24 in 2 ms
+[15:36:58.286413] FEATURES OK: R=39 G=42 B=44 edges=0.13% blue_dom=4 in 0 ms
+[15:36:58.302241] TinyML OK: cloud_estimate=0.773 -> CLOUDY in 4 ms
+[15:36:58.302335] CLOUD GATE: estimate >= 0.6875 -> DISCARD
+[15:36:58.302389] SVS OK: quality=4.24 event=22.65 cost=13.11 SVS=0.00 -> DISCARD
+[15:36:58.318236] ACTION: DISCARDED (0 bytes transmitted, 1074 bytes saved)
+[15:36:59.790177] HB: m4[rx=97542 or=0 fe=0 badcs=7 badlen=0 resync=0 seq=55] m7[ok=55 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:36:59.790338] HB2: link[badhdr=4 badver=0 badtype=0 timeout=4 seqgap=11 seqdup=0 seqreset=0 maxgap_us=86 lastseq=65]
+[15:37:00.430436] JPEG frame received: 1254 bytes
+[15:37:00.430573] JPEG decoded OK #56: 64x64 in 1 ms
+[15:37:00.430618] PXP rotate180 OK: 64x64 in 1 ms
+[15:37:00.446226] IQA OK: sharpness=70.71 contrast=5.90 mean=23.27 quality=10.84 in 2 ms
+[15:37:00.446406] FEATURES OK: R=13 G=23 B=20 edges=5.72% blue_dom=6 in 0 ms
+[15:37:00.462193] TinyML OK: cloud_estimate=0.042 -> CLEAR in 4 ms
+[15:37:00.462390] SVS OK: quality=10.84 event=95.70 cost=15.30 SVS=100.00 -> PROCESS/TRANSMIT
+[15:37:00.462426] ACTION: TRANSMIT TO GROUND STATION (1254 bytes)
+[15:37:01.790250] HB: m4[rx=98807 or=0 fe=0 badcs=7 badlen=0 resync=0 seq=56] m7[ok=56 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:37:01.790561] HB2: link[badhdr=4 badver=0 badtype=0 timeout=4 seqgap=11 seqdup=0 seqreset=0 maxgap_us=86 lastseq=66]
+[15:37:02.670674] JPEG frame received: 2160 bytes
+[15:37:02.671050] JPEG decoded OK #57: 64x64 in 1 ms
+[15:37:02.671140] PXP rotate180 OK: 64x64 in 1 ms
+[15:37:02.686121] IQA OK: sharpness=1076.50 contrast=46.60 mean=61.27 quality=78.64 in 2 ms
+[15:37:02.686317] FEATURES OK: R=55 G=61 B=61 edges=54.39% blue_dom=5 in 0 ms
+[15:37:02.686353] TinyML OK: cloud_estimate=0.429 -> CLEAR in 3 ms
+[15:37:02.702223] SVS OK: quality=78.64 event=57.03 cost=26.36 SVS=100.00 -> PROCESS/TRANSMIT
+[15:37:02.702436] ACTION: TRANSMIT TO GROUND STATION (2160 bytes)
+[15:37:03.790245] HB: m4[rx=100978 or=0 fe=0 badcs=7 badlen=0 resync=0 seq=57] m7[ok=57 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:37:03.790422] HB2: link[badhdr=4 badver=0 badtype=0 timeout=4 seqgap=11 seqdup=0 seqreset=0 maxgap_us=86 lastseq=67]
+[15:37:04.814342] JPEG frame received: 1241 bytes
+[15:37:04.814584] JPEG decoded OK #58: 64x64 in 1 ms
+[15:37:04.830259] PXP rotate180 OK: 64x64 in 1 ms
+[15:37:04.830492] IQA OK: sharpness=52.20 contrast=4.07 mean=22.08 quality=7.89 in 1 ms
+[15:37:04.846128] FEATURES OK: R=13 G=22 B=19 edges=5.09% blue_dom=5 in 1 ms
+[15:37:04.846446] TinyML OK: cloud_estimate=0.031 -> CLEAR in 3 ms
+[15:37:04.846512] SVS OK: quality=7.89 event=96.87 cost=15.14 SVS=100.00 -> PROCESS/TRANSMIT
+[15:37:04.862189] ACTION: TRANSMIT TO GROUND STATION (1241 bytes)
+[15:37:05.790226] HB: m4[rx=102230 or=0 fe=0 badcs=7 badlen=0 resync=0 seq=58] m7[ok=58 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:37:05.790436] HB2: link[badhdr=4 badver=0 badtype=0 timeout=4 seqgap=11 seqdup=0 seqreset=0 maxgap_us=86 lastseq=68]
+[15:37:07.790434] HB: m4[rx=104017 or=0 fe=0 badcs=8 badlen=0 resync=0 seq=58] m7[ok=58 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:37:07.790670] HB2: link[badhdr=4 badver=0 badtype=0 timeout=4 seqgap=11 seqdup=0 seqreset=0 maxgap_us=86 lastseq=68]
+[15:37:09.213962] JPEG frame received: 1622 bytes
+[15:37:09.214143] JPEG decoded OK #59: 64x64 in 1 ms
+[15:37:09.214183] PXP rotate180 OK: 64x64 in 1 ms
+[15:37:09.229986] IQA OK: sharpness=201.16 contrast=26.98 mean=56.24 quality=34.93 in 2 ms
+[15:37:09.230271] FEATURES OK: R=54 G=56 B=55 edges=31.16% blue_dom=0 in 0 ms
+[15:37:09.245950] TinyML OK: cloud_estimate=0.640 -> CLEAR in 4 ms
+[15:37:09.246197] SVS OK: quality=34.93 event=35.93 cost=19.79 SVS=100.00 -> PROCESS/TRANSMIT
+[15:37:09.246234] ACTION: TRANSMIT TO GROUND STATION (1622 bytes)
+[15:37:09.790102] HB: m4[rx=105650 or=0 fe=0 badcs=8 badlen=0 resync=0 seq=59] m7[ok=59 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:37:09.790352] HB2: link[badhdr=4 badver=0 badtype=0 timeout=4 seqgap=12 seqdup=0 seqreset=0 maxgap_us=86 lastseq=70]
+[15:37:11.438134] JPEG frame received: 2108 bytes
+[15:37:11.454078] JPEG decoded OK #60: 64x64 in 1 ms
+[15:37:11.454252] PXP rotate180 OK: 64x64 in 1 ms
+[15:37:11.454288] IQA OK: sharpness=732.09 contrast=34.60 mean=55.51 quality=73.84 in 2 ms
+[15:37:11.470104] FEATURES OK: R=55 G=55 B=53 edges=63.29% blue_dom=-1 in 0 ms
+[15:37:11.470337] TinyML OK: cloud_estimate=0.445 -> CLEAR in 4 ms
+[15:37:11.486186] SVS OK: quality=73.84 event=55.46 cost=25.73 SVS=100.00 -> PROCESS/TRANSMIT
+[15:37:11.486433] ACTION: TRANSMIT TO GROUND STATION (2108 bytes)
+[15:37:11.486560] SUMMARY: 60 frames (discarded=13 compressed=0 transmitted=47) bytes_transmitted=70669 bytes_saved=19853
+[15:37:11.790118] HB: m4[rx=107769 or=0 fe=0 badcs=8 badlen=0 resync=0 seq=60] m7[ok=60 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:37:11.790450] HB2: link[badhdr=4 badver=0 badtype=0 timeout=4 seqgap=12 seqdup=0 seqreset=0 maxgap_us=86 lastseq=71]
+[15:37:13.630459] JPEG frame received: 1668 bytes
+[15:37:13.646126] JPEG decoded OK #61: 64x64 in 1 ms
+[15:37:13.646425] PXP rotate180 OK: 64x64 in 1 ms
+[15:37:13.646548] IQA OK: sharpness=202.16 contrast=15.19 mean=33.98 quality=30.33 in 1 ms
+[15:37:13.662003] FEATURES OK: R=31 G=33 B=31 edges=31.11% blue_dom=0 in 0 ms
+[15:37:13.662177] TinyML OK: cloud_estimate=0.097 -> CLEAR in 4 ms
+[15:37:13.678006] SVS OK: quality=30.33 event=90.23 cost=20.36 SVS=100.00 -> PROCESS/TRANSMIT
+[15:37:13.678229] ACTION: TRANSMIT TO GROUND STATION (1668 bytes)
+[15:37:13.789998] HB: m4[rx=109448 or=0 fe=0 badcs=8 badlen=0 resync=0 seq=61] m7[ok=61 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:37:13.790309] HB2: link[badhdr=4 badver=0 badtype=0 timeout=4 seqgap=12 seqdup=0 seqreset=0 maxgap_us=86 lastseq=72]
+[15:37:15.790119] HB: m4[rx=109448 or=0 fe=0 badcs=8 badlen=0 resync=0 seq=61] m7[ok=61 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:37:15.790289] HB2: link[badhdr=4 badver=0 badtype=0 timeout=4 seqgap=12 seqdup=0 seqreset=0 maxgap_us=86 lastseq=72]
+[15:37:15.822055] JPEG frame received: 1525 bytes
+[15:37:15.822241] JPEG decoded OK #62: 64x64 in 0 ms
+[15:37:15.822317] PXP rotate180 OK: 64x64 in 2 ms
+[15:37:15.838082] IQA OK: sharpness=139.79 contrast=16.57 mean=43.86 quality=23.40 in 2 ms
+[15:37:15.838269] FEATURES OK: R=42 G=43 B=41 edges=21.46% blue_dom=0 in 0 ms
+[15:37:15.854049] TinyML OK: cloud_estimate=0.683 -> CLEAR in 4 ms
+[15:37:15.854203] SVS OK: quality=23.40 event=31.64 cost=18.61 SVS=100.00 -> PROCESS/TRANSMIT
+[15:37:15.854285] ACTION: TRANSMIT TO GROUND STATION (1525 bytes)
+[15:37:17.789975] HB: m4[rx=110984 or=0 fe=0 badcs=8 badlen=0 resync=0 seq=62] m7[ok=62 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:37:17.790271] HB2: link[badhdr=4 badver=0 badtype=0 timeout=4 seqgap=12 seqdup=0 seqreset=0 maxgap_us=86 lastseq=73]
+[15:37:19.789876] HB: m4[rx=112516 or=0 fe=0 badcs=8 badlen=0 resync=0 seq=62] m7[ok=62 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:37:19.790156] HB2: link[badhdr=4 badver=0 badtype=0 timeout=5 seqgap=12 seqdup=0 seqreset=0 maxgap_us=86 lastseq=73]
+[15:37:20.141978] JPEG frame received: 983 bytes
+[15:37:20.142308] JPEG decoded OK #63: 64x64 in 0 ms
+[15:37:20.142442] PXP rotate180 OK: 64x64 in 1 ms
+[15:37:20.157994] IQA OK: sharpness=19.51 contrast=3.59 mean=26.03 quality=3.78 in 2 ms
+[15:37:20.158234] FEATURES OK: R=19 G=26 B=26 edges=0.00% blue_dom=7 in 0 ms
+[15:37:20.158326] TinyML OK: cloud_estimate=0.574 -> CLEAR in 4 ms
+[15:37:20.173865] SVS OK: quality=3.78 event=42.57 cost=11.99 SVS=100.00 -> PROCESS/TRANSMIT
+[15:37:20.174115] ACTION: TRANSMIT TO GROUND STATION (983 bytes)
+[15:37:21.789874] HB: m4[rx=113510 or=0 fe=0 badcs=8 badlen=0 resync=0 seq=63] m7[ok=63 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:37:21.790155] HB2: link[badhdr=4 badver=0 badtype=0 timeout=5 seqgap=13 seqdup=0 seqreset=0 maxgap_us=86 lastseq=75]
+[15:37:22.350009] JPEG frame received: 1845 bytes
+[15:37:22.350243] JPEG decoded OK #64: 64x64 in 1 ms
+[15:37:22.350320] PXP rotate180 OK: 64x64 in 1 ms
+[15:37:22.365873] IQA OK: sharpness=680.57 contrast=33.39 mean=42.44 quality=73.35 in 1 ms
+[15:37:22.366141] FEATURES OK: R=36 G=42 B=41 edges=31.84% blue_dom=4 in 0 ms
+[15:37:22.381939] TinyML OK: cloud_estimate=0.265 -> CLEAR in 4 ms
+[15:37:22.382031] SVS OK: quality=73.35 event=73.43 cost=22.52 SVS=100.00 -> PROCESS/TRANSMIT
+[15:37:22.382112] ACTION: TRANSMIT TO GROUND STATION (1845 bytes)
+[15:37:23.789657] HB: m4[rx=115366 or=0 fe=0 badcs=8 badlen=0 resync=0 seq=64] m7[ok=64 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:37:23.789838] HB2: link[badhdr=4 badver=0 badtype=0 timeout=5 seqgap=13 seqdup=0 seqreset=0 maxgap_us=86 lastseq=76]
+[15:37:24.525574] JPEG frame received: 1442 bytes
+[15:37:24.525741] JPEG decoded OK #65: 64x64 in 0 ms
+[15:37:24.525775] PXP rotate180 OK: 64x64 in 2 ms
+[15:37:24.541609] IQA OK: sharpness=126.54 contrast=8.83 mean=28.09 quality=18.71 in 2 ms
+[15:37:24.541780] FEATURES OK: R=20 G=28 B=25 edges=11.36% blue_dom=5 in 1 ms
+[15:37:24.557992] TinyML OK: cloud_estimate=0.078 -> CLEAR in 4 ms
+[15:37:24.558176] SVS OK: quality=18.71 event=92.18 cost=17.60 SVS=100.00 -> PROCESS/TRANSMIT
+[15:37:24.558216] ACTION: TRANSMIT TO GROUND STATION (1442 bytes)
+[15:37:25.789647] HB: m4[rx=116819 or=0 fe=0 badcs=8 badlen=0 resync=0 seq=65] m7[ok=65 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:37:25.789789] HB2: link[badhdr=4 badver=0 badtype=0 timeout=5 seqgap=13 seqdup=0 seqreset=0 maxgap_us=86 lastseq=77]
+[15:37:26.669699] JPEG frame received: 1064 bytes
+[15:37:26.669990] JPEG decoded OK #66: 64x64 in 1 ms
+[15:37:26.670128] PXP rotate180 OK: 64x64 in 1 ms
+[15:37:26.685618] IQA OK: sharpness=27.22 contrast=6.78 mean=38.77 quality=5.98 in 2 ms
+[15:37:26.685865] FEATURES OK: R=31 G=38 B=38 edges=0.00% blue_dom=6 in 0 ms
+[15:37:26.701507] TinyML OK: cloud_estimate=0.796 -> CLOUDY in 4 ms
+[15:37:26.701690] CLOUD GATE: estimate >= 0.6875 -> DISCARD
+[15:37:26.701740] SVS OK: quality=5.98 event=20.31 cost=12.98 SVS=0.00 -> DISCARD
+[15:37:26.717525] ACTION: DISCARDED (0 bytes transmitted, 1064 bytes saved)
+[15:37:27.789710] HB: m4[rx=117894 or=0 fe=0 badcs=8 badlen=0 resync=0 seq=66] m7[ok=66 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:37:27.789946] HB2: link[badhdr=4 badver=0 badtype=0 timeout=5 seqgap=13 seqdup=0 seqreset=0 maxgap_us=86 lastseq=78]
+[15:37:29.789704] HB: m4[rx=119073 or=0 fe=0 badcs=9 badlen=0 resync=0 seq=66] m7[ok=66 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:37:29.805624] HB2: link[badhdr=4 badver=0 badtype=0 timeout=5 seqgap=13 seqdup=0 seqreset=0 maxgap_us=86 lastseq=78]
+[15:37:30.989543] JPEG frame received: 1314 bytes
+[15:37:30.989826] JPEG decoded OK #67: 64x64 in 1 ms
+[15:37:30.989858] PXP rotate180 OK: 64x64 in 1 ms
+[15:37:31.005516] IQA OK: sharpness=64.70 contrast=4.39 mean=31.15 quality=9.52 in 2 ms
+[15:37:31.005660] FEATURES OK: R=25 G=31 B=32 edges=2.65% blue_dom=6 in 0 ms
+[15:37:31.005695] TinyML OK: cloud_estimate=0.539 -> CLEAR in 3 ms
+[15:37:31.021765] SVS OK: quality=9.52 event=46.09 cost=16.04 SVS=100.00 -> PROCESS/TRANSMIT
+[15:37:31.021968] ACTION: TRANSMIT TO GROUND STATION (1314 bytes)
+[15:37:31.789381] HB: m4[rx=120399 or=0 fe=0 badcs=9 badlen=0 resync=0 seq=67] m7[ok=67 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:37:31.805410] HB2: link[badhdr=4 badver=0 badtype=0 timeout=5 seqgap=14 seqdup=0 seqreset=0 maxgap_us=86 lastseq=80]
+[15:37:33.184275] JPEG frame received: 1692 bytes
+[15:37:33.197690] JPEG decoded OK #68: 64x64 in 1 ms
+[15:37:33.197939] PXP rotate180 OK: 64x64 in 1 ms
+[15:37:33.198052] IQA OK: sharpness=297.17 contrast=17.71 mean=42.73 quality=42.74 in 2 ms
+[15:37:33.213648] FEATURES OK: R=38 G=42 B=44 edges=30.69% blue_dom=6 in 0 ms
+[15:37:33.213980] TinyML OK: cloud_estimate=0.523 -> CLEAR in 4 ms
+[15:37:33.229638] SVS OK: quality=42.74 event=47.65 cost=20.65 SVS=100.00 -> PROCESS/TRANSMIT
+[15:37:33.230224] ACTION: TRANSMIT TO GROUND STATION (1692 bytes)
+[15:37:33.789752] HB: m4[rx=122102 or=0 fe=0 badcs=9 badlen=0 resync=0 seq=68] m7[ok=68 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:37:33.805601] HB2: link[badhdr=4 badver=0 badtype=0 timeout=5 seqgap=14 seqdup=0 seqreset=0 maxgap_us=86 lastseq=81]
+[15:37:35.341561] JPEG frame received: 1127 bytes
+[15:37:35.341883] JPEG decoded OK #69: 64x64 in 1 ms
+[15:37:35.342069] PXP rotate180 OK: 64x64 in 1 ms
+[15:37:35.357559] IQA OK: sharpness=33.20 contrast=5.26 mean=35.32 quality=6.09 in 2 ms
+[15:37:35.357852] FEATURES OK: R=29 G=35 B=38 edges=0.36% blue_dom=8 in 0 ms
+[15:37:35.373862] TinyML OK: cloud_estimate=0.812 -> CLOUDY in 4 ms
+[15:37:35.374224] CLOUD GATE: estimate >= 0.6875 -> DISCARD
+[15:37:35.374367] SVS OK: quality=6.09 event=18.75 cost=13.75 SVS=0.00 -> DISCARD
+[15:37:35.389622] ACTION: DISCARDED (0 bytes transmitted, 1127 bytes saved)
+[15:37:35.789732] HB: m4[rx=123240 or=0 fe=0 badcs=9 badlen=0 resync=0 seq=69] m7[ok=69 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:37:35.805542] HB2: link[badhdr=4 badver=0 badtype=0 timeout=5 seqgap=14 seqdup=0 seqreset=0 maxgap_us=86 lastseq=82]
+[15:37:37.517303] JPEG frame received: 1356 bytes
+[15:37:37.517496] JPEG decoded OK #70: 64x64 in 1 ms
+[15:37:37.517532] PXP rotate180 OK: 64x64 in 1 ms
+[15:37:37.517563] IQA OK: sharpness=82.40 contrast=4.68 mean=25.97 quality=11.76 in 2 ms
+[15:37:37.533302] FEATURES OK: R=20 G=25 B=27 edges=5.02% blue_dom=6 in 0 ms
+[15:37:37.533541] TinyML OK: cloud_estimate=0.128 -> CLEAR in 4 ms
+[15:37:37.549342] SVS OK: quality=11.76 event=87.10 cost=16.55 SVS=100.00 -> PROCESS/TRANSMIT
+[15:37:37.549590] ACTION: TRANSMIT TO GROUND STATION (1356 bytes)
+[15:37:37.789408] HB: m4[rx=124607 or=0 fe=0 badcs=9 badlen=0 resync=0 seq=70] m7[ok=70 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:37:37.805454] HB2: link[badhdr=4 badver=0 badtype=0 timeout=5 seqgap=14 seqdup=0 seqreset=0 maxgap_us=86 lastseq=83]
+[15:37:39.789331] HB: m4[rx=125209 or=0 fe=0 badcs=9 badlen=0 resync=0 seq=70] m7[ok=70 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:37:39.805484] HB2: link[badhdr=4 badver=0 badtype=0 timeout=6 seqgap=14 seqdup=0 seqreset=0 maxgap_us=86 lastseq=83]
+[15:37:41.757456] JPEG frame received: 934 bytes
+[15:37:41.757705] JPEG decoded OK #71: 64x64 in 0 ms
+[15:37:41.757826] PXP rotate180 OK: 64x64 in 1 ms
+[15:37:41.758002] IQA OK: sharpness=15.15 contrast=2.42 mean=48.88 quality=2.78 in 2 ms
+[15:37:41.773303] FEATURES OK: R=67 G=48 B=39 edges=0.41% blue_dom=-27 in 0 ms
+[15:37:41.773599] TinyML OK: cloud_estimate=0.316 -> CLEAR in 3 ms
+[15:37:41.789417] SVS OK: quality=2.78 event=68.35 cost=11.40 SVS=100.00 -> PROCESS/TRANSMIT
+[15:37:41.789674] ACTION: TRANSMIT TO GROUND STATION (934 bytes)
+[15:37:41.805318] HB: m4[rx=126154 or=0 fe=0 badcs=9 badlen=0 resync=0 seq=71] m7[ok=71 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:37:41.805554] HB2: link[badhdr=4 badver=0 badtype=0 timeout=6 seqgap=15 seqdup=0 seqreset=0 maxgap_us=86 lastseq=85]
+[15:37:43.805462] HB: m4[rx=126154 or=0 fe=0 badcs=9 badlen=0 resync=0 seq=71] m7[ok=71 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:37:43.805771] HB2: link[badhdr=4 badver=0 badtype=0 timeout=6 seqgap=15 seqdup=0 seqreset=0 maxgap_us=86 lastseq=85]
+[15:37:43.885509] JPEG frame received: 908 bytes
+[15:37:43.885755] JPEG decoded OK #72: 64x64 in 1 ms
+[15:37:43.885903] PXP rotate180 OK: 64x64 in 1 ms
+[15:37:43.901453] IQA OK: sharpness=13.37 contrast=3.62 mean=68.41 quality=3.05 in 1 ms
+[15:37:43.901619] FEATURES OK: R=83 G=68 B=61 edges=0.00% blue_dom=-21 in 1 ms
+[15:37:43.901743] TinyML OK: cloud_estimate=0.429 -> CLEAR in 4 ms
+[15:37:43.917394] SVS OK: quality=3.05 event=57.03 cost=11.08 SVS=100.00 -> PROCESS/TRANSMIT
+[15:37:43.917626] ACTION: TRANSMIT TO GROUND STATION (908 bytes)
+[15:37:45.805174] HB: m4[rx=127073 or=0 fe=0 badcs=9 badlen=0 resync=0 seq=72] m7[ok=72 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:37:45.805347] HB2: link[badhdr=4 badver=0 badtype=0 timeout=6 seqgap=15 seqdup=0 seqreset=0 maxgap_us=86 lastseq=86]
+[15:37:46.029190] JPEG frame received: 1034 bytes
+[15:37:46.029444] JPEG decoded OK #73: 64x64 in 1 ms
+[15:37:46.029485] PXP rotate180 OK: 64x64 in 1 ms
+[15:37:46.045161] IQA OK: sharpness=25.97 contrast=2.39 mean=46.61 quality=4.07 in 2 ms
+[15:37:46.045364] FEATURES OK: R=55 G=46 B=36 edges=0.18% blue_dom=-19 in 0 ms
+[15:37:46.061124] TinyML OK: cloud_estimate=0.226 -> CLEAR in 4 ms
+[15:37:46.061279] SVS OK: quality=4.07 event=77.34 cost=12.62 SVS=100.00 -> PROCESS/TRANSMIT
+[15:37:46.061320] ACTION: TRANSMIT TO GROUND STATION (1034 bytes)
+[15:37:47.805062] HB: m4[rx=128118 or=0 fe=0 badcs=9 badlen=0 resync=0 seq=73] m7[ok=73 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:37:47.805214] HB2: link[badhdr=4 badver=0 badtype=0 timeout=6 seqgap=15 seqdup=0 seqreset=0 maxgap_us=86 lastseq=87]
+[15:37:48.269081] JPEG frame received: 2074 bytes
+[15:37:48.269295] JPEG decoded OK #74: 64x64 in 1 ms
+[15:37:48.269331] PXP rotate180 OK: 64x64 in 1 ms
+[15:37:48.285071] IQA OK: sharpness=482.48 contrast=41.93 mean=90.97 quality=74.67 in 2 ms
+[15:37:48.285279] FEATURES OK: R=100 G=90 B=86 edges=68.10% blue_dom=-14 in 0 ms
+[15:37:48.285316] TinyML OK: cloud_estimate=0.722 -> CLOUDY in 3 ms
+[15:37:48.301064] CLOUD GATE: estimate >= 0.6875 -> DISCARD
+[15:37:48.301268] SVS OK: quality=74.67 event=27.73 cost=25.31 SVS=0.00 -> DISCARD
+[15:37:48.301306] ACTION: DISCARDED (0 bytes transmitted, 2074 bytes saved)
+[15:37:49.805183] HB: m4[rx=130203 or=0 fe=0 badcs=9 badlen=0 resync=0 seq=74] m7[ok=74 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:37:49.805485] HB2: link[badhdr=4 badver=0 badtype=0 timeout=6 seqgap=15 seqdup=0 seqreset=0 maxgap_us=86 lastseq=88]
+[15:37:50.477356] JPEG frame received: 1699 bytes
+[15:37:50.477660] JPEG decoded OK #75: 64x64 in 1 ms
+[15:37:50.477768] PXP rotate180 OK: 64x64 in 1 ms
+[15:37:50.493229] IQA OK: sharpness=226.33 contrast=11.11 mean=45.84 quality=31.60 in 2 ms
+[15:37:50.493530] FEATURES OK: R=47 G=45 B=36 edges=30.85% blue_dom=-10 in 0 ms
+[15:37:50.493650] TinyML OK: cloud_estimate=0.093 -> CLEAR in 3 ms
+[15:37:50.509337] SVS OK: quality=31.60 event=90.62 cost=20.73 SVS=100.00 -> PROCESS/TRANSMIT
+[15:37:50.509564] ACTION: TRANSMIT TO GROUND STATION (1699 bytes)
+[15:37:51.805220] HB: m4[rx=131921 or=0 fe=0 badcs=9 badlen=0 resync=0 seq=75] m7[ok=75 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:37:51.805495] HB2: link[badhdr=6 badver=0 badtype=0 timeout=6 seqgap=15 seqdup=0 seqreset=0 maxgap_us=86 lastseq=89]
+[15:37:52.637238] JPEG frame received: 1208 bytes
+[15:37:52.637519] JPEG decoded OK #76: 64x64 in 0 ms
+[15:37:52.637679] PXP rotate180 OK: 64x64 in 1 ms
+[15:37:52.653226] IQA OK: sharpness=51.43 contrast=3.64 mean=28.95 quality=7.62 in 2 ms
+[15:37:52.653456] FEATURES OK: R=32 G=28 B=24 edges=1.09% blue_dom=-7 in 0 ms
+[15:37:52.653547] TinyML OK: cloud_estimate=0.066 -> CLEAR in 4 ms
+[15:37:52.669201] SVS OK: quality=7.62 event=93.35 cost=14.74 SVS=100.00 -> PROCESS/TRANSMIT
+[15:37:52.669400] ACTION: TRANSMIT TO GROUND STATION (1208 bytes)
+[15:37:53.805037] HB: m4[rx=133140 or=0 fe=0 badcs=9 badlen=0 resync=0 seq=76] m7[ok=76 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:37:53.805216] HB2: link[badhdr=6 badver=0 badtype=0 timeout=6 seqgap=15 seqdup=0 seqreset=0 maxgap_us=86 lastseq=90]
+[15:37:54.813169] JPEG frame received: 1363 bytes
+[15:37:54.813344] JPEG decoded OK #77: 64x64 in 1 ms
+[15:37:54.813378] PXP rotate180 OK: 64x64 in 1 ms
+[15:37:54.828874] IQA OK: sharpness=113.85 contrast=7.96 mean=26.87 quality=16.84 in 2 ms
+[15:37:54.829075] FEATURES OK: R=24 G=26 B=24 edges=10.48% blue_dom=0 in 0 ms
+[15:37:54.829122] TinyML OK: cloud_estimate=0.050 -> CLEAR in 3 ms
+[15:37:54.844872] SVS OK: quality=16.84 event=94.92 cost=16.63 SVS=100.00 -> PROCESS/TRANSMIT
+[15:37:54.845068] ACTION: TRANSMIT TO GROUND STATION (1363 bytes)
+[15:37:55.804921] HB: m4[rx=134514 or=0 fe=0 badcs=9 badlen=0 resync=0 seq=77] m7[ok=77 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:37:55.805118] HB2: link[badhdr=6 badver=0 badtype=0 timeout=6 seqgap=15 seqdup=0 seqreset=0 maxgap_us=86 lastseq=91]
+[15:37:56.959589] JPEG frame received: 1119 bytes
+[15:37:56.959749] JPEG decoded OK #78: 64x64 in 1 ms
+[15:37:56.973030] PXP rotate180 OK: 64x64 in 1 ms
+[15:37:56.973480] IQA OK: sharpness=28.20 contrast=26.29 mean=53.23 quality=13.90 in 2 ms
+[15:37:56.973662] FEATURES OK: R=51 G=53 B=51 edges=2.49% blue_dom=0 in 1 ms
+[15:37:56.989236] TinyML OK: cloud_estimate=0.894 -> CLOUDY in 3 ms
+[15:37:56.989350] CLOUD GATE: estimate >= 0.6875 -> DISCARD
+[15:37:57.005057] SVS OK: quality=13.90 event=10.54 cost=13.65 SVS=0.00 -> DISCARD
+[15:37:57.005321] ACTION: DISCARDED (0 bytes transmitted, 1119 bytes saved)
+[15:37:57.804834] HB: m4[rx=135644 or=0 fe=0 badcs=9 badlen=0 resync=0 seq=78] m7[ok=78 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:37:57.805009] HB2: link[badhdr=6 badver=0 badtype=0 timeout=6 seqgap=15 seqdup=0 seqreset=0 maxgap_us=86 lastseq=92]
+[15:37:59.212882] JPEG frame received: 2213 bytes
+[15:37:59.213070] JPEG decoded OK #79: 64x64 in 1 ms
+[15:37:59.213106] PXP rotate180 OK: 64x64 in 2 ms
+[15:37:59.228891] IQA OK: sharpness=1141.03 contrast=51.91 mean=65.88 quality=80.76 in 2 ms
+[15:37:59.229083] FEATURES OK: R=63 G=65 B=66 edges=65.92% blue_dom=2 in 1 ms
+[15:37:59.245079] TinyML OK: cloud_estimate=0.574 -> CLEAR in 4 ms
+[15:37:59.245244] SVS OK: quality=80.76 event=42.57 cost=27.01 SVS=100.00 -> PROCESS/TRANSMIT
+[15:37:59.245278] ACTION: TRANSMIT TO GROUND STATION (2213 bytes)
+[15:37:59.805072] HB: m4[rx=137868 or=0 fe=0 badcs=9 badlen=0 resync=0 seq=79] m7[ok=79 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:37:59.805264] HB2: link[badhdr=6 badver=0 badtype=0 timeout=6 seqgap=15 seqdup=0 seqreset=0 maxgap_us=86 lastseq=93]
+[15:38:01.804880] HB: m4[rx=139282 or=0 fe=0 badcs=10 badlen=0 resync=0 seq=79] m7[ok=79 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:38:01.805169] HB2: link[badhdr=6 badver=0 badtype=0 timeout=6 seqgap=15 seqdup=0 seqreset=0 maxgap_us=86 lastseq=93]
+[15:38:03.548993] JPEG frame received: 1099 bytes
+[15:38:03.549314] JPEG decoded OK #80: 64x64 in 0 ms
+[15:38:03.549453] PXP rotate180 OK: 64x64 in 2 ms
+[15:38:03.564995] IQA OK: sharpness=29.23 contrast=5.92 mean=30.39 quality=5.87 in 2 ms
+[15:38:03.565280] FEATURES OK: R=32 G=30 B=28 edges=0.05% blue_dom=-3 in 1 ms
+[15:38:03.565422] TinyML OK: cloud_estimate=0.468 -> CLEAR in 3 ms
+[15:38:03.580989] SVS OK: quality=5.87 event=53.12 cost=13.41 SVS=100.00 -> PROCESS/TRANSMIT
+[15:38:03.581272] ACTION: TRANSMIT TO GROUND STATION (1099 bytes)
+[15:38:03.597073] SUMMARY: 80 frames (discarded=17 compressed=0 transmitted=63) bytes_transmitted=92952 bytes_saved=25237
+[15:38:03.804971] HB: m4[rx=140392 or=0 fe=0 badcs=10 badlen=0 resync=0 seq=80] m7[ok=80 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:38:03.805143] HB2: link[badhdr=6 badver=0 badtype=0 timeout=6 seqgap=16 seqdup=0 seqreset=0 maxgap_us=86 lastseq=95]
+[15:38:05.708928] JPEG frame received: 1221 bytes
+[15:38:05.709116] JPEG decoded OK #81: 64x64 in 1 ms
+[15:38:05.709144] PXP rotate180 OK: 64x64 in 1 ms
+[15:38:05.725228] IQA OK: sharpness=44.47 contrast=5.12 mean=36.60 quality=7.38 in 1 ms
+[15:38:05.725361] FEATURES OK: R=45 G=36 B=31 edges=1.01% blue_dom=-14 in 1 ms
+[15:38:05.741004] TinyML OK: cloud_estimate=0.203 -> CLEAR in 4 ms
+[15:38:05.741199] SVS OK: quality=7.38 event=79.68 cost=14.90 SVS=100.00 -> PROCESS/TRANSMIT
+[15:38:05.741234] ACTION: TRANSMIT TO GROUND STATION (1221 bytes)
+[15:38:05.804702] HB: m4[rx=141624 or=0 fe=0 badcs=10 badlen=0 resync=0 seq=81] m7[ok=81 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:38:05.804865] HB2: link[badhdr=6 badver=0 badtype=0 timeout=6 seqgap=16 seqdup=0 seqreset=0 maxgap_us=86 lastseq=96]
+[15:38:07.804610] HB: m4[rx=141624 or=0 fe=0 badcs=10 badlen=0 resync=0 seq=81] m7[ok=81 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:38:07.804832] HB2: link[badhdr=6 badver=0 badtype=0 timeout=6 seqgap=16 seqdup=0 seqreset=0 maxgap_us=86 lastseq=96]
+[15:38:07.900663] JPEG frame received: 1541 bytes
+[15:38:07.900851] JPEG decoded OK #82: 64x64 in 0 ms
+[15:38:07.916621] PXP rotate180 OK: 64x64 in 2 ms
+[15:38:07.916830] IQA OK: sharpness=154.09 contrast=16.80 mean=54.39 quality=25.21 in 2 ms
+[15:38:07.916870] FEATURES OK: R=61 G=54 B=51 edges=29.57% blue_dom=-9 in 1 ms
+[15:38:07.932643] TinyML OK: cloud_estimate=0.492 -> CLEAR in 4 ms
+[15:38:07.932840] SVS OK: quality=25.21 event=50.78 cost=18.81 SVS=100.00 -> PROCESS/TRANSMIT
+[15:38:07.948630] ACTION: TRANSMIT TO GROUND STATION (1541 bytes)
+[15:38:09.804654] HB: m4[rx=143176 or=0 fe=0 badcs=10 badlen=0 resync=0 seq=82] m7[ok=82 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:38:09.804899] HB2: link[badhdr=6 badver=0 badtype=0 timeout=6 seqgap=16 seqdup=0 seqreset=0 maxgap_us=86 lastseq=97]
+[15:38:10.060864] JPEG frame received: 1215 bytes
+[15:38:10.077707] JPEG decoded OK #83: 64x64 in 1 ms
+[15:38:10.078053] PXP rotate180 OK: 64x64 in 1 ms
+[15:38:10.078157] IQA OK: sharpness=39.82 contrast=6.15 mean=40.29 quality=7.23 in 2 ms
+[15:38:10.092821] FEATURES OK: R=50 G=40 B=34 edges=2.13% blue_dom=-15 in 0 ms
+[15:38:10.093139] TinyML OK: cloud_estimate=0.167 -> CLEAR in 4 ms
+[15:38:10.108710] SVS OK: quality=7.23 event=83.20 cost=14.83 SVS=100.00 -> PROCESS/TRANSMIT
+[15:38:10.108937] ACTION: TRANSMIT TO GROUND STATION (1215 bytes)
+[15:38:11.804582] HB: m4[rx=144402 or=0 fe=0 badcs=10 badlen=0 resync=0 seq=83] m7[ok=83 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:38:11.820644] HB2: link[badhdr=6 badver=0 badtype=0 timeout=6 seqgap=16 seqdup=0 seqreset=0 maxgap_us=86 lastseq=98]
+[15:38:13.805178] HB: m4[rx=146321 or=0 fe=0 badcs=11 badlen=0 resync=0 seq=83] m7[ok=83 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:38:13.820597] HB2: link[badhdr=6 badver=0 badtype=0 timeout=6 seqgap=16 seqdup=0 seqreset=0 maxgap_us=86 lastseq=98]
+[15:38:14.428597] JPEG frame received: 821 bytes
+[15:38:14.428781] JPEG decoded OK #84: 64x64 in 0 ms
+[15:38:14.428822] PXP rotate180 OK: 64x64 in 1 ms
+[15:38:14.444563] IQA OK: sharpness=9.18 contrast=1.72 mean=27.80 quality=1.79 in 2 ms
+[15:38:14.444755] FEATURES OK: R=46 G=27 B=24 edges=0.00% blue_dom=-22 in 0 ms
+[15:38:14.460548] TinyML OK: cloud_estimate=0.070 -> CLEAR in 4 ms
+[15:38:14.460738] SVS OK: quality=1.79 event=92.96 cost=10.02 SVS=100.00 -> PROCESS/TRANSMIT
+[15:38:14.460779] ACTION: TRANSMIT TO GROUND STATION (821 bytes)
+[15:38:15.804475] HB: m4[rx=147153 or=0 fe=0 badcs=11 badlen=0 resync=0 seq=84] m7[ok=84 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:38:15.820460] HB2: link[badhdr=6 badver=0 badtype=0 timeout=6 seqgap=17 seqdup=0 seqreset=0 maxgap_us=86 lastseq=100]
+[15:38:16.652486] JPEG frame received: 1824 bytes
+[15:38:16.652696] JPEG decoded OK #85: 64x64 in 1 ms
+[15:38:16.652733] PXP rotate180 OK: 64x64 in 1 ms
+[15:38:16.668586] IQA OK: sharpness=259.53 contrast=20.37 mean=68.90 quality=39.29 in 2 ms
+[15:38:16.668817] FEATURES OK: R=75 G=68 B=69 edges=58.53% blue_dom=-6 in 0 ms
+[15:38:16.668859] TinyML OK: cloud_estimate=0.726 -> CLOUDY in 4 ms
+[15:38:16.684484] CLOUD GATE: estimate >= 0.6875 -> DISCARD
+[15:38:16.684687] SVS OK: quality=39.29 event=27.34 cost=22.26 SVS=0.00 -> DISCARD
+[15:38:16.684724] ACTION: DISCARDED (0 bytes transmitted, 1824 bytes saved)
+[15:38:17.804434] HB: m4[rx=148988 or=0 fe=0 badcs=11 badlen=0 resync=0 seq=85] m7[ok=85 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:38:17.820446] HB2: link[badhdr=6 badver=0 badtype=0 timeout=6 seqgap=17 seqdup=0 seqreset=0 maxgap_us=86 lastseq=101]
+[15:38:18.860413] JPEG frame received: 1818 bytes
+[15:38:18.876418] JPEG decoded OK #86: 64x64 in 1 ms
+[15:38:18.876597] PXP rotate180 OK: 64x64 in 1 ms
+[15:38:18.876634] IQA OK: sharpness=259.34 contrast=20.36 mean=69.01 quality=39.26 in 1 ms
+[15:38:18.892474] FEATURES OK: R=75 G=69 B=69 edges=58.63% blue_dom=-6 in 0 ms
+[15:38:18.892659] TinyML OK: cloud_estimate=0.707 -> CLOUDY in 4 ms
+[15:38:18.892697] CLOUD GATE: estimate >= 0.6875 -> DISCARD
+[15:38:18.908440] SVS OK: quality=39.26 event=29.29 cost=22.19 SVS=0.00 -> DISCARD
+[15:38:18.908620] ACTION: DISCARDED (0 bytes transmitted, 1818 bytes saved)
+[15:38:19.804665] HB: m4[rx=150817 or=0 fe=0 badcs=11 badlen=0 resync=0 seq=86] m7[ok=86 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:38:19.820536] HB2: link[badhdr=6 badver=0 badtype=0 timeout=6 seqgap=17 seqdup=0 seqreset=0 maxgap_us=86 lastseq=102]
+[15:38:21.132366] JPEG frame received: 2362 bytes
+[15:38:21.132543] JPEG decoded OK #87: 64x64 in 1 ms
+[15:38:21.148508] PXP rotate180 OK: 64x64 in 1 ms
+[15:38:21.148979] IQA OK: sharpness=1283.10 contrast=41.59 mean=75.38 quality=76.63 in 2 ms
+[15:38:21.149066] FEATURES OK: R=79 G=75 B=76 edges=78.45% blue_dom=-2 in 0 ms
+[15:38:21.164353] TinyML OK: cloud_estimate=0.648 -> CLEAR in 4 ms
+[15:38:21.164542] SVS OK: quality=76.63 event=35.15 cost=28.83 SVS=100.00 -> PROCESS/TRANSMIT
+[15:38:21.180553] ACTION: TRANSMIT TO GROUND STATION (2362 bytes)
+[15:38:21.804371] HB: m4[rx=153190 or=0 fe=0 badcs=11 badlen=0 resync=0 seq=87] m7[ok=87 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:38:21.820397] HB2: link[badhdr=6 badver=0 badtype=0 timeout=6 seqgap=17 seqdup=0 seqreset=0 maxgap_us=86 lastseq=103]
+[15:38:23.804532] HB: m4[rx=154142 or=0 fe=0 badcs=11 badlen=0 resync=0 seq=87] m7[ok=87 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:38:23.820316] HB2: link[badhdr=6 badver=0 badtype=0 timeout=7 seqgap=17 seqdup=0 seqreset=0 maxgap_us=86 lastseq=103]
+[15:38:25.548999] JPEG frame received: 2410 bytes
+[15:38:25.549193] JPEG decoded OK #88: 64x64 in 1 ms
+[15:38:25.564435] PXP rotate180 OK: 64x64 in 1 ms
+[15:38:25.564618] IQA OK: sharpness=1740.55 contrast=42.72 mean=206.79 quality=77.08 in 2 ms
+[15:38:25.564694] FEATURES OK: R=205 G=206 B=214 edges=66.18% blue_dom=8 in 0 ms
+[15:38:25.580357] TinyML OK: cloud_estimate=0.203 -> CLEAR in 3 ms
+[15:38:25.580583] SVS OK: quality=77.08 event=79.68 cost=29.41 SVS=100.00 -> PROCESS/TRANSMIT
+[15:38:25.596574] ACTION: TRANSMIT TO GROUND STATION (2410 bytes)
+[15:38:25.804266] HB: m4[rx=156563 or=0 fe=0 badcs=11 badlen=0 resync=0 seq=88] m7[ok=88 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:38:25.820232] HB2: link[badhdr=6 badver=0 badtype=0 timeout=7 seqgap=18 seqdup=0 seqreset=0 maxgap_us=86 lastseq=105]
+[15:38:27.804232] HB: m4[rx=156563 or=0 fe=0 badcs=11 badlen=0 resync=0 seq=88] m7[ok=88 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:38:27.820347] HB2: link[badhdr=6 badver=0 badtype=0 timeout=7 seqgap=18 seqdup=0 seqreset=0 maxgap_us=86 lastseq=106]
+[15:38:27.820648] JPEG frame received: 2245 bytes
+[15:38:27.820984] JPEG decoded OK #89: 64x64 in 1 ms
+[15:38:27.821030] PXP rotate180 OK: 64x64 in 2 ms
+[15:38:27.836377] IQA OK: sharpness=1853.40 contrast=33.49 mean=219.83 quality=73.39 in 2 ms
+[15:38:27.836591] FEATURES OK: R=218 G=219 B=227 edges=53.87% blue_dom=9 in 1 ms
+[15:38:27.852554] TinyML OK: cloud_estimate=0.167 -> CLEAR in 4 ms
+[15:38:27.852876] SVS OK: quality=73.39 event=83.20 cost=27.40 SVS=100.00 -> PROCESS/TRANSMIT
+[15:38:27.852937] ACTION: TRANSMIT TO GROUND STATION (2245 bytes)
+[15:38:29.804561] HB: m4[rx=158819 or=0 fe=0 badcs=11 badlen=0 resync=0 seq=89] m7[ok=89 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:38:29.820418] HB2: link[badhdr=6 badver=0 badtype=0 timeout=7 seqgap=18 seqdup=0 seqreset=0 maxgap_us=86 lastseq=106]
+[15:38:30.076547] JPEG frame received: 2257 bytes
+[15:38:30.076767] JPEG decoded OK #90: 64x64 in 1 ms
+[15:38:30.076839] PXP rotate180 OK: 64x64 in 1 ms
+[15:38:30.092430] IQA OK: sharpness=2831.33 contrast=33.31 mean=196.88 quality=73.32 in 2 ms
+[15:38:30.092666] FEATURES OK: R=195 G=196 B=204 edges=54.91% blue_dom=8 in 1 ms
+[15:38:30.108346] TinyML OK: cloud_estimate=0.128 -> CLEAR in 4 ms
+[15:38:30.108581] SVS OK: quality=73.32 event=87.10 cost=27.55 SVS=100.00 -> PROCESS/TRANSMIT
+[15:38:30.108703] ACTION: TRANSMIT TO GROUND STATION (2257 bytes)
+[15:38:31.804409] HB: m4[rx=161087 or=0 fe=0 badcs=11 badlen=0 resync=0 seq=90] m7[ok=90 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:38:31.820339] HB2: link[badhdr=6 badver=0 badtype=0 timeout=7 seqgap=18 seqdup=0 seqreset=0 maxgap_us=86 lastseq=107]
+[15:38:32.364387] JPEG frame received: 2560 bytes
+[15:38:32.364627] JPEG decoded OK #91: 64x64 in 1 ms
+[15:38:32.364719] PXP rotate180 OK: 64x64 in 1 ms
+[15:38:32.380357] IQA OK: sharpness=3992.82 contrast=54.91 mean=160.81 quality=81.96 in 2 ms
+[15:38:32.380646] FEATURES OK: R=160 G=160 B=164 edges=71.61% blue_dom=4 in 0 ms
+[15:38:32.380773] TinyML OK: cloud_estimate=0.160 -> CLEAR in 4 ms
+[15:38:32.396375] SVS OK: quality=81.96 event=83.98 cost=31.25 SVS=100.00 -> PROCESS/TRANSMIT
+[15:38:32.396657] ACTION: TRANSMIT TO GROUND STATION (2560 bytes)
+[15:38:33.804343] HB: m4[rx=163658 or=0 fe=0 badcs=11 badlen=0 resync=0 seq=91] m7[ok=91 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:38:33.820267] HB2: link[badhdr=6 badver=0 badtype=0 timeout=7 seqgap=18 seqdup=0 seqreset=0 maxgap_us=86 lastseq=108]
+[15:38:35.804190] HB: m4[rx=165195 or=0 fe=0 badcs=12 badlen=0 resync=0 seq=91] m7[ok=91 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:38:35.820226] HB2: link[badhdr=6 badver=0 badtype=0 timeout=7 seqgap=18 seqdup=0 seqreset=0 maxgap_us=86 lastseq=108]
+[15:38:36.876227] JPEG frame received: 2872 bytes
+[15:38:36.876458] JPEG decoded OK #92: 64x64 in 1 ms
+[15:38:36.876536] PXP rotate180 OK: 64x64 in 1 ms
+[15:38:36.892285] IQA OK: sharpness=6193.24 contrast=56.87 mean=156.02 quality=82.75 in 2 ms
+[15:38:36.892516] FEATURES OK: R=156 G=156 B=156 edges=81.78% blue_dom=0 in 0 ms
+[15:38:36.908305] TinyML OK: cloud_estimate=0.050 -> CLEAR in 4 ms
+[15:38:36.908542] SVS OK: quality=82.75 event=94.92 cost=35.05 SVS=100.00 -> PROCESS/TRANSMIT
+[15:38:36.908618] ACTION: TRANSMIT TO GROUND STATION (2872 bytes)
+[15:38:37.804481] HB: m4[rx=168079 or=0 fe=0 badcs=12 badlen=0 resync=0 seq=92] m7[ok=92 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:38:37.820289] HB2: link[badhdr=6 badver=0 badtype=0 timeout=7 seqgap=19 seqdup=0 seqreset=0 maxgap_us=86 lastseq=110]
+[15:38:39.132279] JPEG frame received: 2187 bytes
+[15:38:39.132538] JPEG decoded OK #93: 64x64 in 1 ms
+[15:38:39.132666] PXP rotate180 OK: 64x64 in 1 ms
+[15:38:39.148255] IQA OK: sharpness=1427.78 contrast=30.95 mean=124.49 quality=72.38 in 2 ms
+[15:38:39.148499] FEATURES OK: R=123 G=124 B=124 edges=60.45% blue_dom=0 in 0 ms
+[15:38:39.164253] TinyML OK: cloud_estimate=0.394 -> CLEAR in 4 ms
+[15:38:39.164495] SVS OK: quality=72.38 event=60.54 cost=26.69 SVS=100.00 -> PROCESS/TRANSMIT
+[15:38:39.164620] ACTION: TRANSMIT TO GROUND STATION (2187 bytes)
+[15:38:39.804264] HB: m4[rx=170277 or=0 fe=0 badcs=12 badlen=0 resync=0 seq=93] m7[ok=93 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:38:39.820193] HB2: link[badhdr=6 badver=0 badtype=0 timeout=7 seqgap=19 seqdup=0 seqreset=0 maxgap_us=86 lastseq=111]
+[15:38:41.452157] JPEG frame received: 2884 bytes
+[15:38:41.452393] JPEG decoded OK #94: 64x64 in 2 ms
+[15:38:41.452518] PXP rotate180 OK: 64x64 in 1 ms
+[15:38:41.468174] IQA OK: sharpness=6123.99 contrast=60.85 mean=153.44 quality=84.34 in 2 ms
+[15:38:41.468438] FEATURES OK: R=155 G=153 B=156 edges=83.37% blue_dom=0 in 0 ms
+[15:38:41.468566] TinyML OK: cloud_estimate=0.062 -> CLEAR in 3 ms
+[15:38:41.484259] SVS OK: quality=84.34 event=93.75 cost=35.20 SVS=100.00 -> PROCESS/TRANSMIT
+[15:38:41.484504] ACTION: TRANSMIT TO GROUND STATION (2884 bytes)
+[15:38:41.804273] HB: m4[rx=173172 or=0 fe=0 badcs=12 badlen=0 resync=0 seq=94] m7[ok=94 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:38:41.820215] HB2: link[badhdr=6 badver=0 badtype=0 timeout=7 seqgap=19 seqdup=0 seqreset=0 maxgap_us=86 lastseq=112]
+[15:38:43.724132] JPEG frame received: 2326 bytes
+[15:38:43.724383] JPEG decoded OK #95: 64x64 in 1 ms
+[15:38:43.724527] PXP rotate180 OK: 64x64 in 2 ms
+[15:38:43.740015] IQA OK: sharpness=2047.83 contrast=30.55 mean=54.89 quality=72.22 in 2 ms
+[15:38:43.740180] FEATURES OK: R=53 G=54 B=50 edges=63.11% blue_dom=-3 in 1 ms
+[15:38:43.740310] TinyML OK: cloud_estimate=0.097 -> CLEAR in 4 ms
+[15:38:43.756200] SVS OK: quality=72.22 event=90.23 cost=28.39 SVS=100.00 -> PROCESS/TRANSMIT
+[15:38:43.756445] ACTION: TRANSMIT TO GROUND STATION (2326 bytes)
+[15:38:43.804109] HB: m4[rx=175509 or=0 fe=0 badcs=12 badlen=0 resync=0 seq=95] m7[ok=95 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:38:43.820132] HB2: link[badhdr=6 badver=0 badtype=0 timeout=7 seqgap=19 seqdup=0 seqreset=0 maxgap_us=86 lastseq=113]
+[15:38:45.804196] HB: m4[rx=175509 or=0 fe=0 badcs=12 badlen=0 resync=0 seq=95] m7[ok=95 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:38:45.820108] HB2: link[badhdr=6 badver=0 badtype=0 timeout=7 seqgap=19 seqdup=0 seqreset=0 maxgap_us=86 lastseq=113]
+[15:38:47.804100] HB: m4[rx=176746 or=0 fe=0 badcs=12 badlen=0 resync=0 seq=95] m7[ok=95 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:38:47.820094] HB2: link[badhdr=6 badver=0 badtype=0 timeout=8 seqgap=19 seqdup=0 seqreset=0 maxgap_us=86 lastseq=113]
+[15:38:48.155978] JPEG frame received: 2253 bytes
+[15:38:48.156216] JPEG decoded OK #96: 64x64 in 1 ms
+[15:38:48.172177] PXP rotate180 OK: 64x64 in 1 ms
+[15:38:48.172354] IQA OK: sharpness=1008.41 contrast=52.63 mean=70.39 quality=81.05 in 2 ms
+[15:38:48.172377] FEATURES OK: R=65 G=70 B=70 edges=62.09% blue_dom=4 in 0 ms
+[15:38:48.187998] TinyML OK: cloud_estimate=0.597 -> CLEAR in 4 ms
+[15:38:48.188185] SVS OK: quality=81.05 event=40.23 cost=27.50 SVS=100.00 -> PROCESS/TRANSMIT
+[15:38:48.204011] ACTION: TRANSMIT TO GROUND STATION (2253 bytes)
+[15:38:49.819988] HB: m4[rx=179010 or=0 fe=0 badcs=12 badlen=0 resync=0 seq=96] m7[ok=96 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:38:49.820233] HB2: link[badhdr=6 badver=0 badtype=0 timeout=8 seqgap=20 seqdup=0 seqreset=0 maxgap_us=86 lastseq=115]
+[15:38:50.348068] JPEG frame received: 1397 bytes
+[15:38:50.348320] JPEG decoded OK #97: 64x64 in 1 ms
+[15:38:50.348442] PXP rotate180 OK: 64x64 in 1 ms
+[15:38:50.364039] IQA OK: sharpness=188.53 contrast=14.89 mean=22.86 quality=28.58 in 1 ms
+[15:38:50.364252] FEATURES OK: R=13 G=22 B=21 edges=13.89% blue_dom=7 in 0 ms
+[15:38:50.379975] TinyML OK: cloud_estimate=0.148 -> CLEAR in 4 ms
+[15:38:50.380192] SVS OK: quality=28.58 event=85.15 cost=17.05 SVS=100.00 -> PROCESS/TRANSMIT
+[15:38:50.380333] ACTION: TRANSMIT TO GROUND STATION (1397 bytes)
+[15:38:51.804001] HB: m4[rx=180418 or=0 fe=0 badcs=12 badlen=0 resync=0 seq=97] m7[ok=97 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:38:51.819984] HB2: link[badhdr=6 badver=0 badtype=0 timeout=8 seqgap=20 seqdup=0 seqreset=0 maxgap_us=86 lastseq=116]
+[15:38:52.556085] JPEG frame received: 1718 bytes
+[15:38:52.571981] JPEG decoded OK #98: 64x64 in 1 ms
+[15:38:52.572149] PXP rotate180 OK: 64x64 in 1 ms
+[15:38:52.572290] IQA OK: sharpness=399.46 contrast=26.08 mean=34.30 quality=58.37 in 2 ms
+[15:38:52.587877] FEATURES OK: R=29 G=34 B=37 edges=35.19% blue_dom=7 in 0 ms
+[15:38:52.588192] TinyML OK: cloud_estimate=0.453 -> CLEAR in 3 ms
+[15:38:52.603714] SVS OK: quality=58.37 event=54.68 cost=20.97 SVS=100.00 -> PROCESS/TRANSMIT
+[15:38:52.604087] ACTION: TRANSMIT TO GROUND STATION (1718 bytes)
+[15:38:53.803831] HB: m4[rx=182147 or=0 fe=0 badcs=12 badlen=0 resync=0 seq=98] m7[ok=98 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:38:53.819840] HB2: link[badhdr=6 badver=0 badtype=0 timeout=8 seqgap=20 seqdup=0 seqreset=0 maxgap_us=86 lastseq=117]
+[15:38:54.715845] JPEG frame received: 1078 bytes
+[15:38:54.732272] JPEG decoded OK #99: 64x64 in 0 ms
+[15:38:54.732551] PXP rotate180 OK: 64x64 in 1 ms
+[15:38:54.732681] IQA OK: sharpness=30.29 contrast=2.66 mean=16.89 quality=4.70 in 2 ms
+[15:38:54.747888] FEATURES OK: R=11 G=16 B=18 edges=1.22% blue_dom=6 in 0 ms
+[15:38:54.748160] TinyML OK: cloud_estimate=0.035 -> CLEAR in 4 ms
+[15:38:54.763994] SVS OK: quality=4.70 event=96.48 cost=13.15 SVS=100.00 -> PROCESS/TRANSMIT
+[15:38:54.764296] ACTION: TRANSMIT TO GROUND STATION (1078 bytes)
+[15:38:55.819704] HB: m4[rx=183236 or=0 fe=0 badcs=12 badlen=0 resync=0 seq=99] m7[ok=99 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:38:55.820043] HB2: link[badhdr=6 badver=0 badtype=0 timeout=8 seqgap=20 seqdup=0 seqreset=0 maxgap_us=86 lastseq=118]
+[15:38:56.923825] JPEG frame received: 1500 bytes
+[15:38:56.924126] JPEG decoded OK #100: 64x64 in 0 ms
+[15:38:56.924251] PXP rotate180 OK: 64x64 in 1 ms
+[15:38:56.939856] IQA OK: sharpness=119.03 contrast=28.43 mean=59.39 quality=25.65 in 2 ms
+[15:38:56.940225] FEATURES OK: R=52 G=59 B=60 edges=29.08% blue_dom=7 in 0 ms
+[15:38:56.955798] TinyML OK: cloud_estimate=0.851 -> CLOUDY in 4 ms
+[15:38:56.956075] CLOUD GATE: estimate >= 0.6875 -> DISCARD
+[15:38:56.956208] SVS OK: quality=25.65 event=14.84 cost=18.31 SVS=0.00 -> DISCARD
+[15:38:56.971820] ACTION: DISCARDED (0 bytes transmitted, 1500 bytes saved)
+[15:38:56.972104] SUMMARY: 100 frames (discarded=20 compressed=0 transmitted=80) bytes_transmitted=126299 bytes_saved=30379
+[15:38:57.819830] HB: m4[rx=184755 or=0 fe=0 badcs=12 badlen=0 resync=0 seq=100] m7[ok=100 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:38:57.820123] HB2: link[badhdr=8 badver=0 badtype=0 timeout=8 seqgap=20 seqdup=0 seqreset=0 maxgap_us=86 lastseq=119]
+[15:38:59.147717] JPEG frame received: 1790 bytes
+[15:38:59.147897] JPEG decoded OK #101: 64x64 in 1 ms
+[15:38:59.148070] PXP rotate180 OK: 64x64 in 1 ms
+[15:38:59.163814] IQA OK: sharpness=371.31 contrast=28.85 mean=63.90 quality=56.09 in 1 ms
+[15:38:59.164159] FEATURES OK: R=63 G=63 B=69 edges=42.58% blue_dom=6 in 0 ms
+[15:38:59.179791] TinyML OK: cloud_estimate=0.746 -> CLOUDY in 4 ms
+[15:38:59.179994] CLOUD GATE: estimate >= 0.6875 -> DISCARD
+[15:38:59.180128] SVS OK: quality=56.09 event=25.39 cost=21.85 SVS=0.00 -> DISCARD
+[15:38:59.195759] ACTION: DISCARDED (0 bytes transmitted, 1790 bytes saved)
+[15:38:59.819710] HB: m4[rx=186556 or=0 fe=0 badcs=12 badlen=0 resync=0 seq=101] m7[ok=101 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:38:59.820055] HB2: link[badhdr=8 badver=0 badtype=0 timeout=8 seqgap=20 seqdup=0 seqreset=0 maxgap_us=86 lastseq=120]
+[15:39:01.323646] JPEG frame received: 1213 bytes
+[15:39:01.324021] JPEG decoded OK #102: 64x64 in 1 ms
+[15:39:01.324125] PXP rotate180 OK: 64x64 in 1 ms
+[15:39:01.339722] IQA OK: sharpness=54.23 contrast=10.10 mean=25.77 quality=10.55 in 1 ms
+[15:39:01.339969] FEATURES OK: R=18 G=25 B=28 edges=7.10% blue_dom=10 in 0 ms
+[15:39:01.340107] TinyML OK: cloud_estimate=0.531 -> CLEAR in 4 ms
+[15:39:01.355670] SVS OK: quality=10.55 event=46.87 cost=14.80 SVS=100.00 -> PROCESS/TRANSMIT
+[15:39:01.355940] ACTION: TRANSMIT TO GROUND STATION (1213 bytes)
+[15:39:01.819644] HB: m4[rx=187780 or=0 fe=0 badcs=12 badlen=0 resync=0 seq=102] m7[ok=102 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:39:01.819875] HB2: link[badhdr=8 badver=0 badtype=0 timeout=8 seqgap=20 seqdup=0 seqreset=0 maxgap_us=86 lastseq=121]
+[15:39:03.467638] JPEG frame received: 975 bytes
+[15:39:03.467881] JPEG decoded OK #103: 64x64 in 1 ms
+[15:39:03.483816] PXP rotate180 OK: 64x64 in 1 ms
+[15:39:03.484075] IQA OK: sharpness=22.43 contrast=1.75 mean=15.98 quality=3.39 in 2 ms
+[15:39:03.499955] FEATURES OK: R=9 G=15 B=16 edges=0.00% blue_dom=7 in 0 ms
+[15:39:03.500202] TinyML OK: cloud_estimate=0.027 -> CLEAR in 4 ms
+[15:39:03.500327] SVS OK: quality=3.39 event=97.26 cost=11.90 SVS=100.00 -> PROCESS/TRANSMIT
+[15:39:03.515543] ACTION: TRANSMIT TO GROUND STATION (975 bytes)
+[15:39:03.819526] HB: m4[rx=188766 or=0 fe=0 badcs=12 badlen=0 resync=0 seq=103] m7[ok=103 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:39:03.819808] HB2: link[badhdr=8 badver=0 badtype=0 timeout=8 seqgap=20 seqdup=0 seqreset=0 maxgap_us=86 lastseq=122]
+[15:39:05.739649] JPEG frame received: 2299 bytes
+[15:39:05.755608] JPEG decoded OK #104: 64x64 in 1 ms
+[15:39:05.755878] PXP rotate180 OK: 64x64 in 1 ms
+[15:39:05.756041] IQA OK: sharpness=996.27 contrast=64.11 mean=95.09 quality=85.64 in 2 ms
+[15:39:05.771658] FEATURES OK: R=95 G=95 B=97 edges=75.62% blue_dom=2 in 0 ms
+[15:39:05.771960] TinyML OK: cloud_estimate=0.722 -> CLOUDY in 4 ms
+[15:39:05.772090] CLOUD GATE: estimate >= 0.6875 -> DISCARD
+[15:39:05.787712] SVS OK: quality=85.64 event=27.73 cost=28.06 SVS=0.00 -> DISCARD
+[15:39:05.787890] ACTION: DISCARDED (0 bytes transmitted, 2299 bytes saved)
+[15:39:05.819691] HB: m4[rx=191076 or=0 fe=0 badcs=12 badlen=0 resync=0 seq=104] m7[ok=104 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:39:05.819874] HB2: link[badhdr=8 badver=0 badtype=0 timeout=8 seqgap=20 seqdup=0 seqreset=0 maxgap_us=86 lastseq=123]
+[15:39:07.819641] HB: m4[rx=191076 or=0 fe=0 badcs=12 badlen=0 resync=0 seq=104] m7[ok=104 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:39:07.819886] HB2: link[badhdr=8 badver=0 badtype=0 timeout=8 seqgap=20 seqdup=0 seqreset=0 maxgap_us=86 lastseq=123]
+[15:39:09.819514] HB: m4[rx=192464 or=0 fe=0 badcs=13 badlen=0 resync=0 seq=104] m7[ok=104 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:39:09.819735] HB2: link[badhdr=8 badver=0 badtype=0 timeout=8 seqgap=20 seqdup=0 seqreset=0 maxgap_us=86 lastseq=123]
+[15:39:10.155693] JPEG frame received: 1738 bytes
+[15:39:10.156039] JPEG decoded OK #105: 64x64 in 1 ms
+[15:39:10.156179] PXP rotate180 OK: 64x64 in 1 ms
+[15:39:10.171513] IQA OK: sharpness=320.25 contrast=19.27 mean=36.90 quality=46.13 in 2 ms
+[15:39:10.171810] FEATURES OK: R=32 G=36 B=39 edges=38.57% blue_dom=7 in 1 ms
+[15:39:10.187438] TinyML OK: cloud_estimate=0.640 -> CLEAR in 4 ms
+[15:39:10.187629] SVS OK: quality=46.13 event=35.93 cost=21.21 SVS=100.00 -> PROCESS/TRANSMIT
+[15:39:10.203644] ACTION: TRANSMIT TO GROUND STATION (1738 bytes)
+[15:39:11.819462] HB: m4[rx=194213 or=0 fe=0 badcs=13 badlen=0 resync=0 seq=105] m7[ok=105 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:39:11.819755] HB2: link[badhdr=8 badver=0 badtype=0 timeout=8 seqgap=21 seqdup=0 seqreset=0 maxgap_us=86 lastseq=125]
+[15:39:12.315507] JPEG frame received: 1057 bytes
+[15:39:12.315740] JPEG decoded OK #106: 64x64 in 1 ms
+[15:39:12.331520] PXP rotate180 OK: 64x64 in 1 ms
+[15:39:12.331772] IQA OK: sharpness=36.30 contrast=2.81 mean=17.75 quality=5.48 in 1 ms
+[15:39:12.331863] FEATURES OK: R=8 G=17 B=16 edges=0.98% blue_dom=7 in 0 ms
+[15:39:12.347500] TinyML OK: cloud_estimate=0.027 -> CLEAR in 4 ms
+[15:39:12.347658] SVS OK: quality=5.48 event=97.26 cost=12.90 SVS=100.00 -> PROCESS/TRANSMIT
+[15:39:12.363424] ACTION: TRANSMIT TO GROUND STATION (1057 bytes)
+[15:39:13.819332] HB: m4[rx=195281 or=0 fe=0 badcs=13 badlen=0 resync=0 seq=106] m7[ok=106 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:39:13.819516] HB2: link[badhdr=8 badver=0 badtype=0 timeout=8 seqgap=21 seqdup=0 seqreset=0 maxgap_us=86 lastseq=126]
+[15:39:14.555373] JPEG frame received: 1877 bytes
+[15:39:14.555612] JPEG decoded OK #107: 64x64 in 1 ms
+[15:39:14.555700] PXP rotate180 OK: 64x64 in 1 ms
+[15:39:14.571447] IQA OK: sharpness=585.73 contrast=32.99 mean=35.62 quality=73.19 in 2 ms
+[15:39:14.571678] FEATURES OK: R=26 G=35 B=35 edges=32.07% blue_dom=8 in 0 ms
+[15:39:14.587389] TinyML OK: cloud_estimate=0.273 -> CLEAR in 4 ms
+[15:39:14.587545] SVS OK: quality=73.19 event=72.65 cost=22.91 SVS=100.00 -> PROCESS/TRANSMIT
+[15:39:14.587631] ACTION: TRANSMIT TO GROUND STATION (1877 bytes)
+[15:39:15.819473] HB: m4[rx=197169 or=0 fe=0 badcs=13 badlen=0 resync=0 seq=107] m7[ok=107 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:39:15.819697] HB2: link[badhdr=8 badver=0 badtype=0 timeout=8 seqgap=21 seqdup=0 seqreset=0 maxgap_us=86 lastseq=127]
+[15:39:16.763352] JPEG frame received: 1712 bytes
+[15:39:16.779333] JPEG decoded OK #108: 64x64 in 1 ms
+[15:39:16.779493] PXP rotate180 OK: 64x64 in 1 ms
+[15:39:16.779580] IQA OK: sharpness=356.54 contrast=23.81 mean=35.57 quality=52.30 in 2 ms
+[15:39:16.795338] FEATURES OK: R=28 G=35 B=35 edges=27.91% blue_dom=7 in 0 ms
+[15:39:16.795718] TinyML OK: cloud_estimate=0.378 -> CLEAR in 4 ms
+[15:39:16.811403] SVS OK: quality=52.30 event=62.10 cost=20.89 SVS=100.00 -> PROCESS/TRANSMIT
+[15:39:16.811646] ACTION: TRANSMIT TO GROUND STATION (1712 bytes)
+[15:39:17.819317] HB: m4[rx=198892 or=0 fe=0 badcs=13 badlen=0 resync=0 seq=108] m7[ok=108 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:39:17.819484] HB2: link[badhdr=8 badver=0 badtype=0 timeout=8 seqgap=21 seqdup=0 seqreset=0 maxgap_us=86 lastseq=128]
+[15:39:19.819256] HB: m4[rx=200173 or=0 fe=0 badcs=14 badlen=0 resync=0 seq=108] m7[ok=108 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:39:19.819518] HB2: link[badhdr=8 badver=0 badtype=0 timeout=8 seqgap=21 seqdup=0 seqreset=0 maxgap_us=86 lastseq=128]
+[15:39:21.211295] JPEG frame received: 2120 bytes
+[15:39:21.211615] JPEG decoded OK #109: 64x64 in 1 ms
+[15:39:21.227332] PXP rotate180 OK: 64x64 in 1 ms
+[15:39:21.227563] IQA OK: sharpness=891.25 contrast=49.65 mean=78.87 quality=79.86 in 1 ms
+[15:39:21.227647] FEATURES OK: R=76 G=78 B=83 edges=57.54% blue_dom=6 in 0 ms
+[15:39:21.243410] TinyML OK: cloud_estimate=0.664 -> CLEAR in 4 ms
+[15:39:21.243644] SVS OK: quality=79.86 event=33.59 cost=25.87 SVS=100.00 -> PROCESS/TRANSMIT
+[15:39:21.259298] ACTION: TRANSMIT TO GROUND STATION (2120 bytes)
+[15:39:21.819230] HB: m4[rx=202304 or=0 fe=0 badcs=14 badlen=0 resync=0 seq=109] m7[ok=109 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:39:21.835166] HB2: link[badhdr=8 badver=0 badtype=0 timeout=8 seqgap=22 seqdup=0 seqreset=0 maxgap_us=86 lastseq=130]
+[15:39:23.419252] JPEG frame received: 1573 bytes
+[15:39:23.435272] JPEG decoded OK #110: 64x64 in 1 ms
+[15:39:23.435520] PXP rotate180 OK: 64x64 in 1 ms
+[15:39:23.435646] IQA OK: sharpness=326.33 contrast=19.30 mean=27.68 quality=46.88 in 1 ms
+[15:39:23.451222] FEATURES OK: R=21 G=27 B=29 edges=25.44% blue_dom=7 in 0 ms
+[15:39:23.451507] TinyML OK: cloud_estimate=0.351 -> CLEAR in 4 ms
+[15:39:23.467262] SVS OK: quality=46.88 event=64.84 cost=19.20 SVS=100.00 -> PROCESS/TRANSMIT
+[15:39:23.467572] ACTION: TRANSMIT TO GROUND STATION (1573 bytes)
+[15:39:23.819284] HB: m4[rx=203888 or=0 fe=0 badcs=14 badlen=0 resync=0 seq=110] m7[ok=110 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:39:23.835219] HB2: link[badhdr=8 badver=0 badtype=0 timeout=8 seqgap=22 seqdup=0 seqreset=0 maxgap_us=86 lastseq=131]
+[15:39:25.611188] JPEG frame received: 1372 bytes
+[15:39:25.627380] JPEG decoded OK #111: 64x64 in 1 ms
+[15:39:25.627650] PXP rotate180 OK: 64x64 in 1 ms
+[15:39:25.627751] IQA OK: sharpness=125.32 contrast=6.58 mean=25.50 quality=17.67 in 2 ms
+[15:39:25.642975] FEATURES OK: R=19 G=25 B=33 edges=13.86% blue_dom=14 in 0 ms
+[15:39:25.643213] TinyML OK: cloud_estimate=0.285 -> CLEAR in 3 ms
+[15:39:25.659027] SVS OK: quality=17.67 event=71.48 cost=16.74 SVS=100.00 -> PROCESS/TRANSMIT
+[15:39:25.659272] ACTION: TRANSMIT TO GROUND STATION (1372 bytes)
+[15:39:25.819188] HB: m4[rx=205271 or=0 fe=0 badcs=14 badlen=0 resync=0 seq=111] m7[ok=111 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:39:25.835230] HB2: link[badhdr=8 badver=0 badtype=0 timeout=8 seqgap=22 seqdup=0 seqreset=0 maxgap_us=86 lastseq=132]
+[15:39:27.771160] JPEG frame received: 944 bytes
+[15:39:27.771461] JPEG decoded OK #112: 64x64 in 1 ms
+[15:39:27.771603] PXP rotate180 OK: 64x64 in 1 ms
+[15:39:27.787094] IQA OK: sharpness=12.04 contrast=1.38 mean=20.18 quality=1.99 in 1 ms
+[15:39:27.787401] FEATURES OK: R=14 G=20 B=23 edges=0.00% blue_dom=9 in 1 ms
+[15:39:27.803185] TinyML OK: cloud_estimate=0.152 -> CLEAR in 3 ms
+[15:39:27.803482] SVS OK: quality=1.99 event=84.76 cost=11.52 SVS=100.00 -> PROCESS/TRANSMIT
+[15:39:27.803594] ACTION: TRANSMIT TO GROUND STATION (944 bytes)
+[15:39:27.819146] HB: m4[rx=206226 or=0 fe=0 badcs=14 badlen=0 resync=0 seq=112] m7[ok=112 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:39:27.835164] HB2: link[badhdr=8 badver=0 badtype=0 timeout=8 seqgap=22 seqdup=0 seqreset=0 maxgap_us=86 lastseq=133]
+[15:39:29.819064] HB: m4[rx=206226 or=0 fe=0 badcs=14 badlen=0 resync=0 seq=112] m7[ok=112 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:39:29.835152] HB2: link[badhdr=8 badver=0 badtype=0 timeout=8 seqgap=22 seqdup=0 seqreset=0 maxgap_us=86 lastseq=133]
+[15:39:31.818755] HB: m4[rx=207334 or=0 fe=0 badcs=14 badlen=0 resync=0 seq=112] m7[ok=112 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:39:31.834737] HB2: link[badhdr=8 badver=0 badtype=0 timeout=9 seqgap=22 seqdup=0 seqreset=0 maxgap_us=86 lastseq=133]
+[15:39:32.154769] JPEG frame received: 1574 bytes
+[15:39:32.154966] JPEG decoded OK #113: 64x64 in 1 ms
+[15:39:32.154994] PXP rotate180 OK: 64x64 in 2 ms
+[15:39:32.170806] IQA OK: sharpness=291.65 contrast=30.99 mean=37.86 quality=47.39 in 2 ms
+[15:39:32.171056] FEATURES OK: R=32 G=37 B=39 edges=28.04% blue_dom=7 in 1 ms
+[15:39:32.171090] TinyML OK: cloud_estimate=0.386 -> CLEAR in 3 ms
+[15:39:32.186960] SVS OK: quality=47.39 event=61.32 cost=19.21 SVS=100.00 -> PROCESS/TRANSMIT
+[15:39:32.187245] ACTION: TRANSMIT TO GROUND STATION (1574 bytes)
+[15:39:33.818854] HB: m4[rx=208919 or=0 fe=0 badcs=14 badlen=0 resync=0 seq=113] m7[ok=113 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:39:33.834801] HB2: link[badhdr=8 badver=0 badtype=0 timeout=9 seqgap=23 seqdup=0 seqreset=0 maxgap_us=86 lastseq=135]
+[15:39:34.314687] JPEG frame received: 1148 bytes
+[15:39:34.330673] JPEG decoded OK #114: 64x64 in 1 ms
+[15:39:34.330835] PXP rotate180 OK: 64x64 in 1 ms
+[15:39:34.330867] IQA OK: sharpness=34.04 contrast=3.17 mean=15.75 quality=5.35 in 1 ms
+[15:39:34.346696] FEATURES OK: R=11 G=15 B=18 edges=0.02% blue_dom=6 in 0 ms
+[15:39:34.346851] TinyML OK: cloud_estimate=0.054 -> CLEAR in 4 ms
+[15:39:34.362686] SVS OK: quality=5.35 event=94.53 cost=14.01 SVS=100.00 -> PROCESS/TRANSMIT
+[15:39:34.362844] ACTION: TRANSMIT TO GROUND STATION (1148 bytes)
+[15:39:35.819025] HB: m4[rx=210078 or=0 fe=0 badcs=14 badlen=0 resync=0 seq=114] m7[ok=114 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:39:35.834977] HB2: link[badhdr=8 badver=0 badtype=0 timeout=9 seqgap=23 seqdup=0 seqreset=0 maxgap_us=86 lastseq=136]
+[15:39:36.603202] JPEG frame received: 2279 bytes
+[15:39:36.603441] JPEG decoded OK #115: 64x64 in 1 ms
+[15:39:36.603528] PXP rotate180 OK: 64x64 in 1 ms
+[15:39:36.619025] IQA OK: sharpness=1620.69 contrast=19.37 mean=40.98 quality=67.75 in 1 ms
+[15:39:36.619254] FEATURES OK: R=37 G=40 B=47 edges=63.44% blue_dom=9 in 0 ms
+[15:39:36.635085] TinyML OK: cloud_estimate=0.070 -> CLEAR in 4 ms
+[15:39:36.635312] SVS OK: quality=67.75 event=92.96 cost=27.81 SVS=100.00 -> PROCESS/TRANSMIT
+[15:39:36.635401] ACTION: TRANSMIT TO GROUND STATION (2279 bytes)
+[15:39:37.818905] HB: m4[rx=212368 or=0 fe=0 badcs=14 badlen=0 resync=0 seq=115] m7[ok=115 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:39:37.834891] HB2: link[badhdr=8 badver=0 badtype=0 timeout=9 seqgap=23 seqdup=0 seqreset=0 maxgap_us=86 lastseq=137]
+[15:39:38.794975] JPEG frame received: 1433 bytes
+[15:39:38.810884] JPEG decoded OK #116: 64x64 in 1 ms
+[15:39:38.811090] PXP rotate180 OK: 64x64 in 1 ms
+[15:39:38.811183] IQA OK: sharpness=90.19 contrast=11.79 mean=113.58 quality=15.54 in 2 ms
+[15:39:38.826978] FEATURES OK: R=125 G=113 B=132 edges=13.03% blue_dom=6 in 0 ms
+[15:39:38.827133] TinyML OK: cloud_estimate=0.664 -> CLEAR in 3 ms
+[15:39:38.842995] SVS OK: quality=15.54 event=33.59 cost=17.49 SVS=100.00 -> PROCESS/TRANSMIT
+[15:39:38.843167] ACTION: TRANSMIT TO GROUND STATION (1433 bytes)
+[15:39:39.818838] HB: m4[rx=213812 or=0 fe=0 badcs=14 badlen=0 resync=0 seq=116] m7[ok=116 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:39:39.834775] HB2: link[badhdr=8 badver=0 badtype=0 timeout=9 seqgap=23 seqdup=0 seqreset=0 maxgap_us=86 lastseq=138]
+[15:39:41.818960] HB: m4[rx=214951 or=0 fe=0 badcs=15 badlen=0 resync=0 seq=116] m7[ok=116 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:39:41.834814] HB2: link[badhdr=8 badver=0 badtype=0 timeout=9 seqgap=23 seqdup=0 seqreset=0 maxgap_us=86 lastseq=138]
+[15:39:43.115094] JPEG frame received: 763 bytes
+[15:39:43.115349] JPEG decoded OK #117: 64x64 in 0 ms
+[15:39:43.130855] PXP rotate180 OK: 64x64 in 1 ms
+[15:39:43.131162] IQA OK: sharpness=6.08 contrast=1.40 mean=16.57 quality=1.29 in 2 ms
+[15:39:43.131241] FEATURES OK: R=8 G=16 B=16 edges=0.00% blue_dom=8 in 0 ms
+[15:39:43.146809] TinyML OK: cloud_estimate=0.023 -> CLEAR in 4 ms
+[15:39:43.147034] SVS OK: quality=1.29 event=97.65 cost=9.31 SVS=100.00 -> PROCESS/TRANSMIT
+[15:39:43.162757] ACTION: TRANSMIT TO GROUND STATION (763 bytes)
+[15:39:43.818886] HB: m4[rx=215726 or=0 fe=0 badcs=15 badlen=0 resync=0 seq=117] m7[ok=117 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:39:43.834813] HB2: link[badhdr=8 badver=0 badtype=0 timeout=9 seqgap=24 seqdup=0 seqreset=0 maxgap_us=86 lastseq=140]
+[15:39:45.274710] JPEG frame received: 934 bytes
+[15:39:45.275057] JPEG decoded OK #118: 64x64 in 1 ms
+[15:39:45.275197] PXP rotate180 OK: 64x64 in 1 ms
+[15:39:45.290750] IQA OK: sharpness=26.22 contrast=2.41 mean=24.53 quality=4.11 in 2 ms
+[15:39:45.291023] FEATURES OK: R=22 G=24 B=27 edges=0.85% blue_dom=5 in 0 ms
+[15:39:45.306727] TinyML OK: cloud_estimate=0.531 -> CLEAR in 4 ms
+[15:39:45.306890] SVS OK: quality=4.11 event=46.87 cost=11.40 SVS=100.00 -> PROCESS/TRANSMIT
+[15:39:45.307062] ACTION: TRANSMIT TO GROUND STATION (934 bytes)
+[15:39:45.818793] HB: m4[rx=216671 or=0 fe=0 badcs=15 badlen=0 resync=0 seq=118] m7[ok=118 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:39:45.834683] HB2: link[badhdr=8 badver=0 badtype=0 timeout=9 seqgap=24 seqdup=0 seqreset=0 maxgap_us=86 lastseq=141]
+[15:39:47.514650] JPEG frame received: 1971 bytes
+[15:39:47.530648] JPEG decoded OK #119: 64x64 in 1 ms
+[15:39:47.530882] PXP rotate180 OK: 64x64 in 1 ms
+[15:39:47.531071] IQA OK: sharpness=534.85 contrast=30.08 mean=48.24 quality=72.03 in 2 ms
+[15:39:47.546734] FEATURES OK: R=42 G=48 B=47 edges=61.86% blue_dom=5 in 1 ms
+[15:39:47.547091] TinyML OK: cloud_estimate=0.667 -> CLEAR in 3 ms
+[15:39:47.562624] SVS OK: quality=72.03 event=33.20 cost=24.06 SVS=100.00 -> PROCESS/TRANSMIT
+[15:39:47.562839] ACTION: TRANSMIT TO GROUND STATION (1971 bytes)
+[15:39:47.818658] HB: m4[rx=218653 or=0 fe=0 badcs=15 badlen=0 resync=0 seq=119] m7[ok=119 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:39:47.834677] HB2: link[badhdr=8 badver=0 badtype=0 timeout=9 seqgap=24 seqdup=0 seqreset=0 maxgap_us=86 lastseq=142]
+[15:39:49.690537] JPEG frame received: 1036 bytes
+[15:39:49.690860] JPEG decoded OK #120: 64x64 in 1 ms
+[15:39:49.691045] PXP rotate180 OK: 64x64 in 1 ms
+[15:39:49.706604] IQA OK: sharpness=104.78 contrast=11.87 mean=19.61 quality=17.32 in 2 ms
+[15:39:49.706812] FEATURES OK: R=11 G=19 B=19 edges=10.43% blue_dom=7 in 0 ms
+[15:39:49.722713] TinyML OK: cloud_estimate=0.156 -> CLEAR in 3 ms
+[15:39:49.723020] SVS OK: quality=17.32 event=84.37 cost=12.64 SVS=100.00 -> PROCESS/TRANSMIT
+[15:39:49.723166] ACTION: TRANSMIT TO GROUND STATION (1036 bytes)
+[15:39:49.738575] SUMMARY: 120 frames (discarded=22 compressed=0 transmitted=98) bytes_transmitted=152018 bytes_saved=34468
+[15:39:49.818638] HB: m4[rx=219700 or=0 fe=0 badcs=15 badlen=0 resync=0 seq=120] m7[ok=120 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:39:49.834539] HB2: link[badhdr=8 badver=0 badtype=0 timeout=9 seqgap=24 seqdup=0 seqreset=0 maxgap_us=86 lastseq=143]
+[15:39:51.818646] HB: m4[rx=219700 or=0 fe=0 badcs=15 badlen=0 resync=0 seq=120] m7[ok=120 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:39:51.834971] HB2: link[badhdr=8 badver=0 badtype=0 timeout=9 seqgap=24 seqdup=0 seqreset=0 maxgap_us=86 lastseq=143]
+[15:39:53.818698] HB: m4[rx=220477 or=0 fe=0 badcs=15 badlen=0 resync=0 seq=120] m7[ok=120 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:39:53.834510] HB2: link[badhdr=8 badver=0 badtype=0 timeout=10 seqgap=24 seqdup=0 seqreset=0 maxgap_us=86 lastseq=143]
+[15:39:53.994385] JPEG frame received: 1031 bytes
+[15:39:53.994627] JPEG decoded OK #121: 64x64 in 0 ms
+[15:39:54.010603] PXP rotate180 OK: 64x64 in 1 ms
+[15:39:54.010775] IQA OK: sharpness=25.72 contrast=2.55 mean=67.46 quality=4.11 in 2 ms
+[15:39:54.026644] FEATURES OK: R=70 G=67 B=82 edges=0.13% blue_dom=12 in 0 ms
+[15:39:54.026888] TinyML OK: cloud_estimate=0.757 -> CLOUDY in 3 ms
+[15:39:54.027072] CLOUD GATE: estimate >= 0.6875 -> DISCARD
+[15:39:54.042514] SVS OK: quality=4.11 event=24.21 cost=12.58 SVS=0.00 -> DISCARD
+[15:39:54.042729] ACTION: DISCARDED (0 bytes transmitted, 1031 bytes saved)
+[15:39:55.818303] HB: m4[rx=221519 or=0 fe=0 badcs=15 badlen=0 resync=0 seq=121] m7[ok=121 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:39:55.834307] HB2: link[badhdr=8 badver=0 badtype=0 timeout=10 seqgap=25 seqdup=0 seqreset=0 maxgap_us=86 lastseq=145]
+[15:39:56.154541] JPEG frame received: 953 bytes
+[15:39:56.170452] JPEG decoded OK #122: 64x64 in 1 ms
+[15:39:56.170737] PXP rotate180 OK: 64x64 in 1 ms
+[15:39:56.170873] IQA OK: sharpness=20.47 contrast=4.32 mean=16.60 quality=4.18 in 1 ms
+[15:39:56.186501] FEATURES OK: R=8 G=16 B=18 edges=3.32% blue_dom=9 in 1 ms
+[15:39:56.186674] TinyML OK: cloud_estimate=0.261 -> CLEAR in 3 ms
+[15:39:56.202563] SVS OK: quality=4.18 event=73.82 cost=11.63 SVS=100.00 -> PROCESS/TRANSMIT
+[15:39:56.202801] ACTION: TRANSMIT TO GROUND STATION (953 bytes)
+[15:39:57.818463] HB: m4[rx=222483 or=0 fe=0 badcs=15 badlen=0 resync=0 seq=122] m7[ok=122 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:39:57.834410] HB2: link[badhdr=8 badver=0 badtype=0 timeout=10 seqgap=25 seqdup=0 seqreset=0 maxgap_us=86 lastseq=146]
+[15:39:58.298406] JPEG frame received: 785 bytes
+[15:39:58.314401] JPEG decoded OK #123: 64x64 in 0 ms
+[15:39:58.314642] PXP rotate180 OK: 64x64 in 1 ms
+[15:39:58.314721] IQA OK: sharpness=7.53 contrast=1.18 mean=15.61 quality=1.37 in 2 ms
+[15:39:58.330447] FEATURES OK: R=8 G=15 B=16 edges=0.00% blue_dom=8 in 0 ms
+[15:39:58.330707] TinyML OK: cloud_estimate=0.027 -> CLEAR in 4 ms
+[15:39:58.346356] SVS OK: quality=1.37 event=97.26 cost=9.58 SVS=100.00 -> PROCESS/TRANSMIT
+[15:39:58.346685] ACTION: TRANSMIT TO GROUND STATION (785 bytes)
+[15:39:59.818252] HB: m4[rx=223279 or=0 fe=0 badcs=15 badlen=0 resync=0 seq=123] m7[ok=123 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:39:59.834355] HB2: link[badhdr=8 badver=0 badtype=0 timeout=10 seqgap=25 seqdup=0 seqreset=0 maxgap_us=86 lastseq=147]
+[15:40:00.506398] JPEG frame received: 1489 bytes
+[15:40:00.522267] JPEG decoded OK #124: 64x64 in 1 ms
+[15:40:00.522546] PXP rotate180 OK: 64x64 in 1 ms
+[15:40:00.522678] IQA OK: sharpness=93.31 contrast=7.81 mean=79.80 quality=14.32 in 2 ms
+[15:40:00.538970] FEATURES OK: R=80 G=79 B=96 edges=14.49% blue_dom=16 in 0 ms
+[15:40:00.539257] TinyML OK: cloud_estimate=0.695 -> CLOUDY in 4 ms
+[15:40:00.554989] CLOUD GATE: estimate >= 0.6875 -> DISCARD
+[15:40:00.555255] SVS OK: quality=14.32 event=30.46 cost=18.17 SVS=0.00 -> DISCARD
+[15:40:00.555363] ACTION: DISCARDED (0 bytes transmitted, 1489 bytes saved)
+[15:40:01.818404] HB: m4[rx=224779 or=0 fe=0 badcs=15 badlen=0 resync=0 seq=124] m7[ok=124 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:40:01.834487] HB2: link[badhdr=8 badver=0 badtype=0 timeout=10 seqgap=25 seqdup=0 seqreset=0 maxgap_us=86 lastseq=148]
+[15:40:02.698319] JPEG frame received: 1215 bytes
+[15:40:02.698564] JPEG decoded OK #125: 64x64 in 1 ms
+[15:40:02.714410] PXP rotate180 OK: 64x64 in 1 ms
+[15:40:02.714652] IQA OK: sharpness=70.26 contrast=15.01 mean=22.61 quality=14.43 in 1 ms
+[15:40:02.714736] FEATURES OK: R=16 G=22 B=25 edges=11.05% blue_dom=9 in 1 ms
+[15:40:02.730279] TinyML OK: cloud_estimate=0.460 -> CLEAR in 4 ms
+[15:40:02.730595] SVS OK: quality=14.43 event=53.90 cost=14.83 SVS=100.00 -> PROCESS/TRANSMIT
+[15:40:02.746186] ACTION: TRANSMIT TO GROUND STATION (1215 bytes)
+[15:40:03.834320] HB: m4[rx=226013 or=0 fe=0 badcs=15 badlen=0 resync=0 seq=125] m7[ok=125 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:40:03.834540] HB2: link[badhdr=10 badver=0 badtype=0 timeout=10 seqgap=25 seqdup=0 seqreset=0 maxgap_us=86 lastseq=149]
+[15:40:04.874278] JPEG frame received: 1097 bytes
+[15:40:04.874631] JPEG decoded OK #126: 64x64 in 1 ms
+[15:40:04.890411] PXP rotate180 OK: 64x64 in 1 ms
+[15:40:04.890679] IQA OK: sharpness=32.06 contrast=2.88 mean=20.48 quality=5.00 in 2 ms
+[15:40:04.890718] FEATURES OK: R=11 G=20 B=17 edges=0.23% blue_dom=6 in 0 ms
+[15:40:04.906300] TinyML OK: cloud_estimate=0.070 -> CLEAR in 4 ms
+[15:40:04.906587] SVS OK: quality=5.00 event=92.96 cost=13.39 SVS=100.00 -> PROCESS/TRANSMIT
+[15:40:04.923247] ACTION: TRANSMIT TO GROUND STATION (1097 bytes)
+[15:40:05.834271] HB: m4[rx=227121 or=0 fe=0 badcs=15 badlen=0 resync=0 seq=126] m7[ok=126 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:40:05.834561] HB2: link[badhdr=10 badver=0 badtype=0 timeout=10 seqgap=25 seqdup=0 seqreset=0 maxgap_us=86 lastseq=150]
+[15:40:07.050639] JPEG frame received: 1062 bytes
+[15:40:07.051358] JPEG decoded OK #127: 64x64 in 0 ms
+[15:40:07.051596] PXP rotate180 OK: 64x64 in 1 ms
+[15:40:07.066265] IQA OK: sharpness=27.66 contrast=2.43 mean=16.09 quality=4.29 in 2 ms
+[15:40:07.066571] FEATURES OK: R=11 G=16 B=17 edges=0.07% blue_dom=5 in 0 ms
+[15:40:07.082357] TinyML OK: cloud_estimate=0.066 -> CLEAR in 4 ms
+[15:40:07.082608] SVS OK: quality=4.29 event=93.35 cost=12.96 SVS=100.00 -> PROCESS/TRANSMIT
+[15:40:07.082735] ACTION: TRANSMIT TO GROUND STATION (1062 bytes)
+[15:40:07.834202] HB: m4[rx=228194 or=0 fe=0 badcs=15 badlen=0 resync=0 seq=127] m7[ok=127 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:40:07.834439] HB2: link[badhdr=10 badver=0 badtype=0 timeout=10 seqgap=25 seqdup=0 seqreset=0 maxgap_us=86 lastseq=151]
+[15:40:09.274238] JPEG frame received: 1718 bytes
+[15:40:09.274557] JPEG decoded OK #128: 64x64 in 1 ms
+[15:40:09.290246] PXP rotate180 OK: 64x64 in 1 ms
+[15:40:09.290429] IQA OK: sharpness=188.56 contrast=18.09 mean=46.56 quality=29.86 in 2 ms
+[15:40:09.290457] FEATURES OK: R=40 G=46 B=47 edges=48.59% blue_dom=7 in 0 ms
+[15:40:09.306473] TinyML OK: cloud_estimate=0.777 -> CLOUDY in 4 ms
+[15:40:09.306678] CLOUD GATE: estimate >= 0.6875 -> DISCARD
+[15:40:09.322328] SVS OK: quality=29.86 event=22.26 cost=20.97 SVS=0.00 -> DISCARD
+[15:40:09.322632] ACTION: DISCARDED (0 bytes transmitted, 1718 bytes saved)
+[15:40:09.834197] HB: m4[rx=229923 or=0 fe=0 badcs=15 badlen=0 resync=0 seq=128] m7[ok=128 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:40:09.834479] HB2: link[badhdr=10 badver=0 badtype=0 timeout=10 seqgap=25 seqdup=0 seqreset=0 maxgap_us=86 lastseq=152]
+[15:40:11.466320] JPEG frame received: 1204 bytes
+[15:40:11.466620] JPEG decoded OK #129: 64x64 in 0 ms
+[15:40:11.466759] PXP rotate180 OK: 64x64 in 2 ms
+[15:40:11.482145] IQA OK: sharpness=38.27 contrast=10.70 mean=28.92 quality=8.87 in 2 ms
+[15:40:11.482453] FEATURES OK: R=21 G=28 B=29 edges=7.36% blue_dom=7 in 1 ms
+[15:40:11.498212] TinyML OK: cloud_estimate=0.726 -> CLOUDY in 3 ms
+[15:40:11.498465] CLOUD GATE: estimate >= 0.6875 -> DISCARD
+[15:40:11.498600] SVS OK: quality=8.87 event=27.34 cost=14.69 SVS=0.00 -> DISCARD
+[15:40:11.514157] ACTION: DISCARDED (0 bytes transmitted, 1204 bytes saved)
+[15:40:11.834184] HB: m4[rx=231138 or=0 fe=0 badcs=15 badlen=0 resync=0 seq=129] m7[ok=129 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:40:11.834430] HB2: link[badhdr=10 badver=0 badtype=0 timeout=10 seqgap=25 seqdup=0 seqreset=0 maxgap_us=86 lastseq=153]
+[15:40:13.834188] HB: m4[rx=232703 or=0 fe=0 badcs=16 badlen=0 resync=0 seq=129] m7[ok=129 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:40:13.834479] HB2: link[badhdr=10 badver=0 badtype=0 timeout=10 seqgap=25 seqdup=0 seqreset=0 maxgap_us=86 lastseq=153]
+[15:40:15.833988] HB: m4[rx=232703 or=0 fe=0 badcs=16 badlen=0 resync=0 seq=129] m7[ok=129 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:40:15.834207] HB2: link[badhdr=10 badver=0 badtype=0 timeout=10 seqgap=25 seqdup=0 seqreset=0 maxgap_us=86 lastseq=153]
+[15:40:15.930057] JPEG frame received: 1842 bytes
+[15:40:15.930283] JPEG decoded OK #130: 64x64 in 0 ms
+[15:40:15.930374] PXP rotate180 OK: 64x64 in 2 ms
+[15:40:15.946120] IQA OK: sharpness=698.58 contrast=13.86 mean=34.31 quality=65.54 in 2 ms
+[15:40:15.946424] FEATURES OK: R=30 G=34 B=36 edges=34.28% blue_dom=6 in 0 ms
+[15:40:15.946555] TinyML OK: cloud_estimate=0.292 -> CLEAR in 4 ms
+[15:40:15.961942] SVS OK: quality=65.54 event=70.70 cost=22.48 SVS=100.00 -> PROCESS/TRANSMIT
+[15:40:15.962193] ACTION: TRANSMIT TO GROUND STATION (1842 bytes)
+[15:40:17.833989] HB: m4[rx=234556 or=0 fe=0 badcs=16 badlen=0 resync=0 seq=130] m7[ok=130 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:40:17.834269] HB2: link[badhdr=10 badver=0 badtype=0 timeout=10 seqgap=26 seqdup=0 seqreset=0 maxgap_us=86 lastseq=155]
+[15:40:18.074029] JPEG frame received: 854 bytes
+[15:40:18.089946] JPEG decoded OK #131: 64x64 in 0 ms
+[15:40:18.090250] PXP rotate180 OK: 64x64 in 2 ms
+[15:40:18.090387] IQA OK: sharpness=14.62 contrast=2.00 mean=13.92 quality=2.55 in 2 ms
+[15:40:18.106078] FEATURES OK: R=7 G=13 B=15 edges=0.00% blue_dom=8 in 0 ms
+[15:40:18.106592] TinyML OK: cloud_estimate=0.023 -> CLEAR in 4 ms
+[15:40:18.122079] SVS OK: quality=2.55 event=97.65 cost=10.42 SVS=100.00 -> PROCESS/TRANSMIT
+[15:40:18.122379] ACTION: TRANSMIT TO GROUND STATION (854 bytes)
+[15:40:19.833978] HB: m4[rx=235421 or=0 fe=0 badcs=16 badlen=0 resync=0 seq=131] m7[ok=131 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:40:19.834266] HB2: link[badhdr=10 badver=0 badtype=0 timeout=10 seqgap=26 seqdup=0 seqreset=0 maxgap_us=86 lastseq=156]
+[15:40:20.233859] JPEG frame received: 868 bytes
+[15:40:20.234216] JPEG decoded OK #132: 64x64 in 1 ms
+[15:40:20.250080] PXP rotate180 OK: 64x64 in 1 ms
+[15:40:20.250374] IQA OK: sharpness=10.73 contrast=3.20 mean=66.74 quality=2.57 in 2 ms
+[15:40:20.265985] FEATURES OK: R=66 G=66 B=81 edges=0.00% blue_dom=14 in 0 ms
+[15:40:20.266261] TinyML OK: cloud_estimate=0.761 -> CLOUDY in 3 ms
+[15:40:20.266396] CLOUD GATE: estimate >= 0.6875 -> DISCARD
+[15:40:20.282084] SVS OK: quality=2.57 event=23.82 cost=10.59 SVS=0.00 -> DISCARD
+[15:40:20.282262] ACTION: DISCARDED (0 bytes transmitted, 868 bytes saved)
+[15:40:21.834000] HB: m4[rx=236300 or=0 fe=0 badcs=16 badlen=0 resync=0 seq=132] m7[ok=132 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:40:21.834267] HB2: link[badhdr=10 badver=0 badtype=0 timeout=10 seqgap=26 seqdup=0 seqreset=0 maxgap_us=86 lastseq=157]
+[15:40:22.474059] JPEG frame received: 1756 bytes
+[15:40:22.474307] JPEG decoded OK #133: 64x64 in 1 ms
+[15:40:22.474432] PXP rotate180 OK: 64x64 in 1 ms
+[15:40:22.489985] IQA OK: sharpness=762.68 contrast=46.00 mean=46.13 quality=78.40 in 2 ms
+[15:40:22.490348] FEATURES OK: R=40 G=46 B=48 edges=35.63% blue_dom=7 in 0 ms
+[15:40:22.505884] TinyML OK: cloud_estimate=0.437 -> CLEAR in 4 ms
+[15:40:22.506093] SVS OK: quality=78.40 event=56.25 cost=21.43 SVS=100.00 -> PROCESS/TRANSMIT
+[15:40:22.521920] ACTION: TRANSMIT TO GROUND STATION (1756 bytes)
+[15:40:23.833900] HB: m4[rx=238067 or=0 fe=0 badcs=16 badlen=0 resync=0 seq=133] m7[ok=133 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:40:23.849834] HB2: link[badhdr=10 badver=0 badtype=0 timeout=10 seqgap=26 seqdup=0 seqreset=0 maxgap_us=86 lastseq=158]
+[15:40:25.833722] HB: m4[rx=239235 or=0 fe=0 badcs=17 badlen=0 resync=0 seq=133] m7[ok=133 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:40:25.849759] HB2: link[badhdr=10 badver=0 badtype=0 timeout=10 seqgap=26 seqdup=0 seqreset=0 maxgap_us=86 lastseq=158]
+[15:40:26.889835] JPEG frame received: 1646 bytes
+[15:40:26.890161] JPEG decoded OK #134: 64x64 in 1 ms
+[15:40:26.890276] PXP rotate180 OK: 64x64 in 1 ms
+[15:40:26.905818] IQA OK: sharpness=480.36 contrast=29.01 mean=29.16 quality=69.25 in 2 ms
+[15:40:26.906165] FEATURES OK: R=22 G=29 B=30 edges=24.14% blue_dom=8 in 0 ms
+[15:40:26.906303] TinyML OK: cloud_estimate=0.273 -> CLEAR in 3 ms
+[15:40:26.921713] SVS OK: quality=69.25 event=72.65 cost=20.09 SVS=100.00 -> PROCESS/TRANSMIT
+[15:40:26.921991] ACTION: TRANSMIT TO GROUND STATION (1646 bytes)
+[15:40:27.833821] HB: m4[rx=240892 or=0 fe=0 badcs=17 badlen=0 resync=0 seq=134] m7[ok=134 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:40:27.850198] HB2: link[badhdr=10 badver=0 badtype=0 timeout=10 seqgap=27 seqdup=0 seqreset=0 maxgap_us=86 lastseq=160]
+[15:40:29.049795] JPEG frame received: 945 bytes
+[15:40:29.050078] JPEG decoded OK #135: 64x64 in 1 ms
+[15:40:29.050227] PXP rotate180 OK: 64x64 in 1 ms
+[15:40:29.065881] IQA OK: sharpness=13.19 contrast=1.75 mean=20.60 quality=2.28 in 2 ms
+[15:40:29.066243] FEATURES OK: R=16 G=20 B=18 edges=0.15% blue_dom=1 in 0 ms
+[15:40:29.081795] TinyML OK: cloud_estimate=0.042 -> CLEAR in 4 ms
+[15:40:29.082096] SVS OK: quality=2.28 event=95.70 cost=11.53 SVS=100.00 -> PROCESS/TRANSMIT
+[15:40:29.082224] ACTION: TRANSMIT TO GROUND STATION (945 bytes)
+[15:40:29.833740] HB: m4[rx=241848 or=0 fe=0 badcs=17 badlen=0 resync=0 seq=135] m7[ok=135 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:40:29.849758] HB2: link[badhdr=10 badver=0 badtype=0 timeout=10 seqgap=27 seqdup=0 seqreset=0 maxgap_us=86 lastseq=161]
+[15:40:31.209741] JPEG frame received: 899 bytes
+[15:40:31.210023] JPEG decoded OK #136: 64x64 in 1 ms
+[15:40:31.225689] PXP rotate180 OK: 64x64 in 1 ms
+[15:40:31.225980] IQA OK: sharpness=20.94 contrast=2.19 mean=21.92 quality=3.38 in 2 ms
+[15:40:31.226132] FEATURES OK: R=16 G=21 B=21 edges=0.00% blue_dom=4 in 0 ms
+[15:40:31.241759] TinyML OK: cloud_estimate=0.109 -> CLEAR in 4 ms
+[15:40:31.242117] SVS OK: quality=3.38 event=89.06 cost=10.97 SVS=100.00 -> PROCESS/TRANSMIT
+[15:40:31.257698] ACTION: TRANSMIT TO GROUND STATION (899 bytes)
+[15:40:31.833777] HB: m4[rx=242758 or=0 fe=0 badcs=17 badlen=0 resync=0 seq=136] m7[ok=136 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:40:31.849638] HB2: link[badhdr=10 badver=0 badtype=0 timeout=10 seqgap=27 seqdup=0 seqreset=0 maxgap_us=86 lastseq=162]
+[15:40:33.385682] JPEG frame received: 964 bytes
+[15:40:33.385989] JPEG decoded OK #137: 64x64 in 1 ms
+[15:40:33.386117] PXP rotate180 OK: 64x64 in 1 ms
+[15:40:33.401834] IQA OK: sharpness=17.70 contrast=8.25 mean=34.63 quality=5.42 in 1 ms
+[15:40:33.402201] FEATURES OK: R=31 G=34 B=37 edges=0.00% blue_dom=5 in 0 ms
+[15:40:33.417607] TinyML OK: cloud_estimate=0.792 -> CLOUDY in 3 ms
+[15:40:33.417832] CLOUD GATE: estimate >= 0.6875 -> DISCARD
+[15:40:33.418014] SVS OK: quality=5.42 event=20.70 cost=11.76 SVS=0.00 -> DISCARD
+[15:40:33.418094] ACTION: DISCARDED (0 bytes transmitted, 964 bytes saved)
+[15:40:33.833647] HB: m4[rx=243733 or=0 fe=0 badcs=17 badlen=0 resync=0 seq=137] m7[ok=137 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:40:33.849620] HB2: link[badhdr=10 badver=0 badtype=0 timeout=10 seqgap=27 seqdup=0 seqreset=0 maxgap_us=86 lastseq=163]
+[15:40:35.833584] HB: m4[rx=245126 or=0 fe=0 badcs=17 badlen=0 resync=0 seq=137] m7[ok=137 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:40:35.849539] HB2: link[badhdr=10 badver=0 badtype=0 timeout=11 seqgap=27 seqdup=0 seqreset=0 maxgap_us=87 lastseq=163]
+[15:40:37.817626] JPEG frame received: 1585 bytes
+[15:40:37.817936] JPEG decoded OK #138: 64x64 in 1 ms
+[15:40:37.818059] PXP rotate180 OK: 64x64 in 1 ms
+[15:40:37.833502] IQA OK: sharpness=299.02 contrast=18.25 mean=31.79 quality=43.18 in 1 ms
+[15:40:37.833749] FEATURES OK: R=23 G=31 B=30 edges=20.52% blue_dom=7 in 0 ms
+[15:40:37.833829] TinyML OK: cloud_estimate=0.292 -> CLEAR in 4 ms
+[15:40:37.849699] SVS OK: quality=43.18 event=70.70 cost=19.34 SVS=100.00 -> PROCESS/TRANSMIT
+[15:40:37.850003] ACTION: TRANSMIT TO GROUND STATION (1585 bytes)
+[15:40:37.865631] HB: m4[rx=246722 or=0 fe=0 badcs=17 badlen=0 resync=0 seq=138] m7[ok=138 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:40:37.865975] HB2: link[badhdr=10 badver=0 badtype=0 timeout=11 seqgap=28 seqdup=0 seqreset=0 maxgap_us=87 lastseq=165]
+[15:40:39.865513] HB: m4[rx=246722 or=0 fe=0 badcs=17 badlen=0 resync=0 seq=138] m7[ok=138 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:40:39.865737] HB2: link[badhdr=10 badver=0 badtype=0 timeout=11 seqgap=28 seqdup=0 seqreset=0 maxgap_us=87 lastseq=165]
+[15:40:40.105719] JPEG frame received: 2325 bytes
+[15:40:40.106001] JPEG decoded OK #139: 64x64 in 1 ms
+[15:40:40.106107] PXP rotate180 OK: 64x64 in 1 ms
+[15:40:40.122253] IQA OK: sharpness=1203.29 contrast=64.41 mean=138.04 quality=85.76 in 1 ms
+[15:40:40.122886] FEATURES OK: R=137 G=138 B=138 edges=74.24% blue_dom=0 in 0 ms
+[15:40:40.137490] TinyML OK: cloud_estimate=0.796 -> CLOUDY in 3 ms
+[15:40:40.137766] CLOUD GATE: estimate >= 0.6875 -> DISCARD
+[15:40:40.137894] SVS OK: quality=85.76 event=20.31 cost=28.38 SVS=0.00 -> DISCARD
+[15:40:40.153458] ACTION: DISCARDED (0 bytes transmitted, 2325 bytes saved)
+[15:40:41.865441] HB: m4[rx=249058 or=0 fe=0 badcs=17 badlen=0 resync=0 seq=139] m7[ok=139 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:40:41.865675] HB2: link[badhdr=10 badver=0 badtype=0 timeout=11 seqgap=28 seqdup=0 seqreset=0 maxgap_us=87 lastseq=166]
+[15:40:42.281506] JPEG frame received: 1124 bytes
+[15:40:42.281875] JPEG decoded OK #140: 64x64 in 1 ms
+[15:40:42.297468] PXP rotate180 OK: 64x64 in 1 ms
+[15:40:42.297742] IQA OK: sharpness=35.55 contrast=3.01 mean=15.36 quality=5.47 in 2 ms
+[15:40:42.297870] FEATURES OK: R=8 G=15 B=15 edges=0.26% blue_dom=6 in 0 ms
+[15:40:42.313441] TinyML OK: cloud_estimate=0.031 -> CLEAR in 4 ms
+[15:40:42.313781] SVS OK: quality=5.47 event=96.87 cost=13.72 SVS=100.00 -> PROCESS/TRANSMIT
+[15:40:42.329660] ACTION: TRANSMIT TO GROUND STATION (1124 bytes)
+[15:40:42.329943] SUMMARY: 140 frames (discarded=29 compressed=0 transmitted=111) bytes_transmitted=167781 bytes_saved=44067
+[15:40:43.865376] HB: m4[rx=250193 or=0 fe=0 badcs=17 badlen=0 resync=0 seq=140] m7[ok=140 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:40:43.865605] HB2: link[badhdr=10 badver=0 badtype=0 timeout=11 seqgap=28 seqdup=0 seqreset=0 maxgap_us=87 lastseq=167]
+[15:40:44.457440] JPEG frame received: 1001 bytes
+[15:40:44.457742] JPEG decoded OK #141: 64x64 in 1 ms
+[15:40:44.457879] PXP rotate180 OK: 64x64 in 1 ms
+[15:40:44.473705] IQA OK: sharpness=18.93 contrast=5.74 mean=34.47 quality=4.57 in 1 ms
+[15:40:44.473988] FEATURES OK: R=29 G=34 B=36 edges=0.02% blue_dom=7 in 1 ms
+[15:40:44.489501] TinyML OK: cloud_estimate=0.804 -> CLOUDY in 3 ms
+[15:40:44.489735] CLOUD GATE: estimate >= 0.6875 -> DISCARD
+[15:40:44.489822] SVS OK: quality=4.57 event=19.53 cost=12.21 SVS=0.00 -> DISCARD
+[15:40:44.505374] ACTION: DISCARDED (0 bytes transmitted, 1001 bytes saved)
+[15:40:45.865273] HB: m4[rx=251205 or=0 fe=0 badcs=17 badlen=0 resync=0 seq=141] m7[ok=141 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:40:45.865561] HB2: link[badhdr=10 badver=0 badtype=0 timeout=11 seqgap=28 seqdup=0 seqreset=0 maxgap_us=87 lastseq=168]
+[15:40:47.865314] HB: m4[rx=252756 or=0 fe=0 badcs=18 badlen=0 resync=0 seq=141] m7[ok=141 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:40:47.881426] HB2: link[badhdr=10 badver=0 badtype=0 timeout=11 seqgap=28 seqdup=0 seqreset=0 maxgap_us=87 lastseq=168]
+[15:40:48.905363] JPEG frame received: 1557 bytes
+[15:40:48.905662] JPEG decoded OK #142: 64x64 in 0 ms
+[15:40:48.905775] PXP rotate180 OK: 64x64 in 2 ms
+[15:40:48.921294] IQA OK: sharpness=92.18 contrast=13.04 mean=35.65 quality=16.28 in 2 ms
+[15:40:48.921610] FEATURES OK: R=30 G=35 B=37 edges=32.85% blue_dom=7 in 1 ms
+[15:40:48.937264] TinyML OK: cloud_estimate=0.757 -> CLOUDY in 4 ms
+[15:40:48.937578] CLOUD GATE: estimate >= 0.6875 -> DISCARD
+[15:40:48.937698] SVS OK: quality=16.28 event=24.21 cost=19.00 SVS=0.00 -> DISCARD
+[15:40:48.953481] ACTION: DISCARDED (0 bytes transmitted, 1557 bytes saved)
+[15:40:49.865241] HB: m4[rx=254325 or=0 fe=0 badcs=18 badlen=0 resync=0 seq=142] m7[ok=142 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:40:49.881345] HB2: link[badhdr=10 badver=0 badtype=0 timeout=11 seqgap=29 seqdup=0 seqreset=0 maxgap_us=87 lastseq=170]
+[15:40:51.081267] JPEG frame received: 977 bytes
+[15:40:51.081567] JPEG decoded OK #143: 64x64 in 0 ms
+[15:40:51.081692] PXP rotate180 OK: 64x64 in 1 ms
+[15:40:51.097378] IQA OK: sharpness=21.73 contrast=2.11 mean=22.17 quality=3.45 in 2 ms
+[15:40:51.097668] FEATURES OK: R=16 G=22 B=20 edges=0.00% blue_dom=4 in 0 ms
+[15:40:51.097795] TinyML OK: cloud_estimate=0.332 -> CLEAR in 4 ms
+[15:40:51.113199] SVS OK: quality=3.45 event=66.79 cost=11.92 SVS=100.00 -> PROCESS/TRANSMIT
+[15:40:51.113442] ACTION: TRANSMIT TO GROUND STATION (977 bytes)
+[15:40:51.865192] HB: m4[rx=255313 or=0 fe=0 badcs=18 badlen=0 resync=0 seq=143] m7[ok=143 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:40:51.881260] HB2: link[badhdr=10 badver=0 badtype=0 timeout=11 seqgap=29 seqdup=0 seqreset=0 maxgap_us=87 lastseq=171]
+[15:40:53.241424] JPEG frame received: 940 bytes
+[15:40:53.241667] JPEG decoded OK #144: 64x64 in 1 ms
+[15:40:53.257375] PXP rotate180 OK: 64x64 in 1 ms
+[15:40:53.257633] IQA OK: sharpness=14.41 contrast=2.39 mean=21.93 quality=2.68 in 2 ms
+[15:40:53.257756] FEATURES OK: R=15 G=21 B=24 edges=0.00% blue_dom=8 in 0 ms
+[15:40:53.273278] TinyML OK: cloud_estimate=0.265 -> CLEAR in 4 ms
+[15:40:53.273498] SVS OK: quality=2.68 event=73.43 cost=11.47 SVS=100.00 -> PROCESS/TRANSMIT
+[15:40:53.289285] ACTION: TRANSMIT TO GROUND STATION (940 bytes)
+[15:40:53.865167] HB: m4[rx=256264 or=0 fe=0 badcs=18 badlen=0 resync=0 seq=144] m7[ok=144 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:40:53.881197] HB2: link[badhdr=10 badver=0 badtype=0 timeout=11 seqgap=29 seqdup=0 seqreset=0 maxgap_us=87 lastseq=172]
+[15:40:55.513260] JPEG frame received: 2119 bytes
+[15:40:55.529318] JPEG decoded OK #145: 64x64 in 1 ms
+[15:40:55.529568] PXP rotate180 OK: 64x64 in 1 ms
+[15:40:55.529693] IQA OK: sharpness=1031.75 contrast=50.27 mean=63.17 quality=80.11 in 2 ms
+[15:40:55.545247] FEATURES OK: R=57 G=63 B=62 edges=55.80% blue_dom=5 in 0 ms
+[15:40:55.545510] TinyML OK: cloud_estimate=0.562 -> CLEAR in 4 ms
+[15:40:55.561271] SVS OK: quality=80.11 event=43.75 cost=25.86 SVS=100.00 -> PROCESS/TRANSMIT
+[15:40:55.561515] ACTION: TRANSMIT TO GROUND STATION (2119 bytes)
+[15:40:55.865170] HB: m4[rx=258394 or=0 fe=0 badcs=18 badlen=0 resync=0 seq=145] m7[ok=145 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:40:55.881286] HB2: link[badhdr=10 badver=0 badtype=0 timeout=11 seqgap=29 seqdup=0 seqreset=0 maxgap_us=87 lastseq=173]
+[15:40:57.865173] HB: m4[rx=259108 or=0 fe=0 badcs=18 badlen=0 resync=0 seq=145] m7[ok=145 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:40:57.881198] HB2: link[badhdr=10 badver=0 badtype=0 timeout=12 seqgap=29 seqdup=0 seqreset=0 maxgap_us=87 lastseq=173]
+[15:40:59.865174] HB: m4[rx=259108 or=0 fe=0 badcs=18 badlen=0 resync=0 seq=145] m7[ok=145 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:40:59.880985] HB2: link[badhdr=10 badver=0 badtype=0 timeout=12 seqgap=29 seqdup=0 seqreset=0 maxgap_us=87 lastseq=173]
+[15:40:59.881234] JPEG frame received: 1413 bytes
+[15:40:59.881333] JPEG decoded OK #146: 64x64 in 1 ms
+[15:40:59.881425] PXP rotate180 OK: 64x64 in 1 ms
+[15:40:59.897109] IQA OK: sharpness=108.74 contrast=7.29 mean=21.41 quality=15.96 in 2 ms
+[15:40:59.897408] FEATURES OK: R=17 G=21 B=20 edges=9.85% blue_dom=3 in 0 ms
+[15:40:59.913173] TinyML OK: cloud_estimate=0.078 -> CLEAR in 4 ms
+[15:40:59.913460] SVS OK: quality=15.96 event=92.18 cost=17.24 SVS=100.00 -> PROCESS/TRANSMIT
+[15:40:59.913602] ACTION: TRANSMIT TO GROUND STATION (1413 bytes)
+[15:41:01.865179] HB: m4[rx=260532 or=0 fe=0 badcs=18 badlen=0 resync=0 seq=146] m7[ok=146 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:41:01.881102] HB2: link[badhdr=10 badver=0 badtype=0 timeout=12 seqgap=30 seqdup=0 seqreset=0 maxgap_us=87 lastseq=175]
+[15:41:02.088996] JPEG frame received: 1461 bytes
+[15:41:02.105090] JPEG decoded OK #147: 64x64 in 1 ms
+[15:41:02.105398] PXP rotate180 OK: 64x64 in 1 ms
+[15:41:02.105530] IQA OK: sharpness=135.03 contrast=18.62 mean=47.67 quality=23.65 in 2 ms
+[15:41:02.121057] FEATURES OK: R=39 G=47 B=46 edges=24.45% blue_dom=7 in 0 ms
+[15:41:02.121305] TinyML OK: cloud_estimate=0.722 -> CLOUDY in 4 ms
+[15:41:02.121433] CLOUD GATE: estimate >= 0.6875 -> DISCARD
+[15:41:02.137064] SVS OK: quality=23.65 event=27.73 cost=17.83 SVS=0.00 -> DISCARD
+[15:41:02.137309] ACTION: DISCARDED (0 bytes transmitted, 1461 bytes saved)
+[15:41:03.865017] HB: m4[rx=262004 or=0 fe=0 badcs=18 badlen=0 resync=0 seq=147] m7[ok=147 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:41:03.881081] HB2: link[badhdr=10 badver=0 badtype=0 timeout=12 seqgap=30 seqdup=0 seqreset=0 maxgap_us=87 lastseq=176]
+[15:41:04.328899] JPEG frame received: 1650 bytes
+[15:41:04.329214] JPEG decoded OK #148: 64x64 in 0 ms
+[15:41:04.345003] PXP rotate180 OK: 64x64 in 2 ms
+[15:41:04.345241] IQA OK: sharpness=477.15 contrast=25.32 mean=30.24 quality=67.38 in 2 ms
+[15:41:04.345338] FEATURES OK: R=21 G=30 B=28 edges=29.70% blue_dom=7 in 1 ms
+[15:41:04.360879] TinyML OK: cloud_estimate=0.234 -> CLEAR in 4 ms
+[15:41:04.361194] SVS OK: quality=67.38 event=76.56 cost=20.14 SVS=100.00 -> PROCESS/TRANSMIT
+[15:41:04.376942] ACTION: TRANSMIT TO GROUND STATION (1650 bytes)
+[15:41:05.865270] HB: m4[rx=263665 or=0 fe=0 badcs=18 badlen=0 resync=0 seq=148] m7[ok=148 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:41:05.880967] HB2: link[badhdr=10 badver=0 badtype=0 timeout=12 seqgap=30 seqdup=0 seqreset=0 maxgap_us=87 lastseq=177]
+[15:41:06.520865] JPEG frame received: 1179 bytes
+[15:41:06.536968] JPEG decoded OK #149: 64x64 in 1 ms
+[15:41:06.537212] PXP rotate180 OK: 64x64 in 1 ms
+[15:41:06.537304] IQA OK: sharpness=38.01 contrast=5.52 mean=30.11 quality=6.77 in 2 ms
+[15:41:06.552815] FEATURES OK: R=25 G=30 B=30 edges=0.26% blue_dom=4 in 0 ms
+[15:41:06.553107] TinyML OK: cloud_estimate=0.722 -> CLOUDY in 4 ms
+[15:41:06.553226] CLOUD GATE: estimate >= 0.6875 -> DISCARD
+[15:41:06.568861] SVS OK: quality=6.77 event=27.73 cost=14.39 SVS=0.00 -> DISCARD
+[15:41:06.569204] ACTION: DISCARDED (0 bytes transmitted, 1179 bytes saved)
+[15:41:07.864980] HB: m4[rx=264855 or=0 fe=0 badcs=18 badlen=0 resync=0 seq=149] m7[ok=149 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:41:07.880867] HB2: link[badhdr=10 badver=0 badtype=0 timeout=12 seqgap=30 seqdup=0 seqreset=0 maxgap_us=87 lastseq=178]
+[15:41:08.729071] JPEG frame received: 1195 bytes
+[15:41:08.729366] JPEG decoded OK #150: 64x64 in 1 ms
+[15:41:08.729483] PXP rotate180 OK: 64x64 in 1 ms
+[15:41:08.744860] IQA OK: sharpness=45.04 contrast=3.19 mean=21.86 quality=6.68 in 2 ms
+[15:41:08.745189] FEATURES OK: R=17 G=21 B=20 edges=0.62% blue_dom=3 in 0 ms
+[15:41:08.745322] TinyML OK: cloud_estimate=0.019 -> CLEAR in 4 ms
+[15:41:08.760875] SVS OK: quality=6.68 event=98.04 cost=14.58 SVS=100.00 -> PROCESS/TRANSMIT
+[15:41:08.761198] ACTION: TRANSMIT TO GROUND STATION (1195 bytes)
+[15:41:09.864943] HB: m4[rx=266069 or=0 fe=0 badcs=18 badlen=0 resync=0 seq=150] m7[ok=150 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:41:09.881014] HB2: link[badhdr=12 badver=0 badtype=0 timeout=12 seqgap=30 seqdup=0 seqreset=0 maxgap_us=87 lastseq=179]
+[15:41:10.984846] JPEG frame received: 1893 bytes
+[15:41:10.985135] JPEG decoded OK #151: 64x64 in 1 ms
+[15:41:10.985266] PXP rotate180 OK: 64x64 in 1 ms
+[15:41:11.000777] IQA OK: sharpness=943.21 contrast=11.99 mean=33.61 quality=64.79 in 2 ms
+[15:41:11.001102] FEATURES OK: R=31 G=33 B=31 edges=31.68% blue_dom=0 in 0 ms
+[15:41:11.001235] TinyML OK: cloud_estimate=0.007 -> CLEAR in 3 ms
+[15:41:11.016870] SVS OK: quality=64.79 event=99.21 cost=23.10 SVS=100.00 -> PROCESS/TRANSMIT
+[15:41:11.017118] ACTION: TRANSMIT TO GROUND STATION (1893 bytes)
+[15:41:11.864786] HB: m4[rx=267973 or=0 fe=0 badcs=18 badlen=0 resync=0 seq=151] m7[ok=151 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:41:11.880824] HB2: link[badhdr=12 badver=0 badtype=0 timeout=12 seqgap=30 seqdup=0 seqreset=0 maxgap_us=87 lastseq=180]
+[15:41:13.192864] JPEG frame received: 1502 bytes
+[15:41:13.208894] JPEG decoded OK #152: 64x64 in 1 ms
+[15:41:13.209235] PXP rotate180 OK: 64x64 in 2 ms
+[15:41:13.209387] IQA OK: sharpness=218.07 contrast=16.92 mean=64.12 quality=32.94 in 2 ms
+[15:41:13.224787] FEATURES OK: R=62 G=64 B=65 edges=20.31% blue_dom=2 in 1 ms
+[15:41:13.225137] TinyML OK: cloud_estimate=0.722 -> CLOUDY in 4 ms
+[15:41:13.241079] CLOUD GATE: estimate >= 0.6875 -> DISCARD
+[15:41:13.241619] SVS OK: quality=32.94 event=27.73 cost=18.33 SVS=0.00 -> DISCARD
+[15:41:13.241751] ACTION: DISCARDED (0 bytes transmitted, 1502 bytes saved)
+[15:41:13.864791] HB: m4[rx=269486 or=0 fe=0 badcs=18 badlen=0 resync=0 seq=152] m7[ok=152 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:41:13.880803] HB2: link[badhdr=12 badver=0 badtype=0 timeout=12 seqgap=30 seqdup=0 seqreset=0 maxgap_us=87 lastseq=181]
+[15:41:15.400843] JPEG frame received: 1276 bytes
+[15:41:15.401104] JPEG decoded OK #153: 64x64 in 0 ms
+[15:41:15.416692] PXP rotate180 OK: 64x64 in 1 ms
+[15:41:15.417042] IQA OK: sharpness=80.12 contrast=4.96 mean=56.04 quality=11.60 in 2 ms
+[15:41:15.417154] FEATURES OK: R=55 G=56 B=56 edges=4.26% blue_dom=0 in 1 ms
+[15:41:15.432734] TinyML OK: cloud_estimate=0.664 -> CLEAR in 3 ms
+[15:41:15.433073] SVS OK: quality=11.60 event=33.59 cost=15.57 SVS=100.00 -> PROCESS/TRANSMIT
+[15:41:15.449025] ACTION: TRANSMIT TO GROUND STATION (1276 bytes)
+[15:41:15.864965] HB: m4[rx=270773 or=0 fe=0 badcs=18 badlen=0 resync=0 seq=153] m7[ok=153 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:41:15.880780] HB2: link[badhdr=12 badver=0 badtype=0 timeout=12 seqgap=30 seqdup=0 seqreset=0 maxgap_us=87 lastseq=182]
+[15:41:17.624772] JPEG frame received: 1493 bytes
+[15:41:17.625043] JPEG decoded OK #154: 64x64 in 0 ms
+[15:41:17.625128] PXP rotate180 OK: 64x64 in 2 ms
+[15:41:17.640702] IQA OK: sharpness=94.50 contrast=22.57 mean=76.15 quality=20.37 in 2 ms
+[15:41:17.640995] FEATURES OK: R=76 G=76 B=75 edges=20.03% blue_dom=-1 in 1 ms
+[15:41:17.656625] TinyML OK: cloud_estimate=0.847 -> CLOUDY in 4 ms
+[15:41:17.656992] CLOUD GATE: estimate >= 0.6875 -> DISCARD
+[15:41:17.657109] SVS OK: quality=20.37 event=15.23 cost=18.22 SVS=0.00 -> DISCARD
+[15:41:17.672668] ACTION: DISCARDED (0 bytes transmitted, 1493 bytes saved)
+[15:41:17.864644] HB: m4[rx=272277 or=0 fe=0 badcs=18 badlen=0 resync=0 seq=154] m7[ok=154 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:41:17.880574] HB2: link[badhdr=12 badver=0 badtype=0 timeout=12 seqgap=30 seqdup=0 seqreset=0 maxgap_us=87 lastseq=183]
+[15:41:19.864582] HB: m4[rx=273671 or=0 fe=0 badcs=19 badlen=0 resync=0 seq=154] m7[ok=154 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:41:19.880571] HB2: link[badhdr=12 badver=0 badtype=0 timeout=12 seqgap=30 seqdup=0 seqreset=0 maxgap_us=87 lastseq=183]
+[15:41:21.864496] HB: m4[rx=273671 or=0 fe=0 badcs=19 badlen=0 resync=0 seq=154] m7[ok=154 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:41:21.880617] HB2: link[badhdr=12 badver=0 badtype=0 timeout=12 seqgap=30 seqdup=0 seqreset=0 maxgap_us=87 lastseq=183]
+[15:41:22.104614] JPEG frame received: 2037 bytes
+[15:41:22.104950] JPEG decoded OK #155: 64x64 in 1 ms
+[15:41:22.120554] PXP rotate180 OK: 64x64 in 1 ms
+[15:41:22.120848] IQA OK: sharpness=1013.67 contrast=38.46 mean=103.03 quality=75.38 in 2 ms
+[15:41:22.136498] FEATURES OK: R=105 G=103 B=107 edges=54.05% blue_dom=2 in 1 ms
+[15:41:22.136854] TinyML OK: cloud_estimate=0.648 -> CLEAR in 4 ms
+[15:41:22.137041] SVS OK: quality=75.38 event=35.15 cost=24.86 SVS=100.00 -> PROCESS/TRANSMIT
+[15:41:22.152487] ACTION: TRANSMIT TO GROUND STATION (2037 bytes)
+[15:41:23.864754] HB: m4[rx=275719 or=0 fe=0 badcs=19 badlen=0 resync=0 seq=155] m7[ok=155 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:41:23.880550] HB2: link[badhdr=12 badver=0 badtype=0 timeout=12 seqgap=31 seqdup=0 seqreset=0 maxgap_us=87 lastseq=185]
+[15:41:24.392640] JPEG frame received: 2134 bytes
+[15:41:24.392978] JPEG decoded OK #156: 64x64 in 1 ms
+[15:41:24.393101] PXP rotate180 OK: 64x64 in 2 ms
+[15:41:24.408565] IQA OK: sharpness=2117.81 contrast=25.12 mean=38.54 quality=70.04 in 2 ms
+[15:41:24.408951] FEATURES OK: R=37 G=38 B=36 edges=44.77% blue_dom=0 in 0 ms
+[15:41:24.424703] TinyML OK: cloud_estimate=0.082 -> CLEAR in 4 ms
+[15:41:24.425360] SVS OK: quality=70.04 event=91.79 cost=26.04 SVS=100.00 -> PROCESS/TRANSMIT
+[15:41:24.425624] ACTION: TRANSMIT TO GROUND STATION (2134 bytes)
+[15:41:25.864570] HB: m4[rx=277864 or=0 fe=0 badcs=19 badlen=0 resync=0 seq=156] m7[ok=156 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:41:25.880464] HB2: link[badhdr=12 badver=0 badtype=0 timeout=12 seqgap=31 seqdup=0 seqreset=0 maxgap_us=87 lastseq=186]
+[15:41:26.664696] JPEG frame received: 2006 bytes
+[15:41:26.664869] JPEG decoded OK #157: 64x64 in 1 ms
+[15:41:26.664924] PXP rotate180 OK: 64x64 in 1 ms
+[15:41:26.680534] IQA OK: sharpness=1995.75 contrast=18.83 mean=33.72 quality=67.53 in 2 ms
+[15:41:26.680856] FEATURES OK: R=32 G=33 B=31 edges=32.10% blue_dom=-1 in 1 ms
+[15:41:26.696516] TinyML OK: cloud_estimate=0.035 -> CLEAR in 4 ms
+[15:41:26.696802] SVS OK: quality=67.53 event=96.48 cost=24.48 SVS=100.00 -> PROCESS/TRANSMIT
+[15:41:26.696948] ACTION: TRANSMIT TO GROUND STATION (2006 bytes)
+[15:41:27.880501] HB: m4[rx=279881 or=0 fe=0 badcs=19 badlen=0 resync=0 seq=157] m7[ok=157 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:41:27.880738] HB2: link[badhdr=12 badver=0 badtype=0 timeout=12 seqgap=31 seqdup=0 seqreset=0 maxgap_us=87 lastseq=187]
+[15:41:28.872474] JPEG frame received: 1286 bytes
+[15:41:28.872803] JPEG decoded OK #158: 64x64 in 0 ms
+[15:41:28.872992] PXP rotate180 OK: 64x64 in 2 ms
+[15:41:28.888447] IQA OK: sharpness=71.25 contrast=12.28 mean=59.27 quality=13.46 in 2 ms
+[15:41:28.888702] FEATURES OK: R=59 G=59 B=63 edges=7.25% blue_dom=4 in 1 ms
+[15:41:28.888832] TinyML OK: cloud_estimate=0.886 -> CLOUDY in 3 ms
+[15:41:28.904446] CLOUD GATE: estimate >= 0.6875 -> DISCARD
+[15:41:28.904748] SVS OK: quality=13.46 event=11.32 cost=15.69 SVS=0.00 -> DISCARD
+[15:41:28.904877] ACTION: DISCARDED (0 bytes transmitted, 1286 bytes saved)
+[15:41:29.880413] HB: m4[rx=281178 or=0 fe=0 badcs=19 badlen=0 resync=0 seq=158] m7[ok=158 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:41:29.880653] HB2: link[badhdr=12 badver=0 badtype=0 timeout=12 seqgap=31 seqdup=0 seqreset=0 maxgap_us=87 lastseq=188]
+[15:41:31.880434] HB: m4[rx=283150 or=0 fe=0 badcs=20 badlen=0 resync=0 seq=158] m7[ok=158 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:41:31.880691] HB2: link[badhdr=12 badver=0 badtype=0 timeout=12 seqgap=31 seqdup=0 seqreset=0 maxgap_us=87 lastseq=188]
+[15:41:33.352375] JPEG frame received: 1373 bytes
+[15:41:33.352620] JPEG decoded OK #159: 64x64 in 1 ms
+[15:41:33.352749] PXP rotate180 OK: 64x64 in 1 ms
+[15:41:33.368334] IQA OK: sharpness=110.47 contrast=6.56 mean=29.75 quality=15.88 in 2 ms
+[15:41:33.368673] FEATURES OK: R=25 G=29 B=29 edges=7.10% blue_dom=4 in 1 ms
+[15:41:33.368782] TinyML OK: cloud_estimate=0.628 -> CLEAR in 3 ms
+[15:41:33.384310] SVS OK: quality=15.88 event=37.10 cost=16.76 SVS=100.00 -> PROCESS/TRANSMIT
+[15:41:33.384767] ACTION: TRANSMIT TO GROUND STATION (1373 bytes)
+[15:41:33.881197] HB: m4[rx=284534 or=0 fe=0 badcs=20 badlen=0 resync=0 seq=159] m7[ok=159 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:41:33.881466] HB2: link[badhdr=12 badver=0 badtype=0 timeout=12 seqgap=32 seqdup=0 seqreset=0 maxgap_us=87 lastseq=190]
+[15:41:35.592297] JPEG frame received: 1669 bytes
+[15:41:35.592581] JPEG decoded OK #160: 64x64 in 1 ms
+[15:41:35.592706] PXP rotate180 OK: 64x64 in 2 ms
+[15:41:35.608383] IQA OK: sharpness=207.72 contrast=19.70 mean=48.81 quality=32.80 in 2 ms
+[15:41:35.608628] FEATURES OK: R=46 G=48 B=53 edges=30.80% blue_dom=7 in 1 ms
+[15:41:35.624307] TinyML OK: cloud_estimate=0.683 -> CLEAR in 4 ms
+[15:41:35.624596] SVS OK: quality=32.80 event=31.64 cost=20.37 SVS=100.00 -> PROCESS/TRANSMIT
+[15:41:35.624704] ACTION: TRANSMIT TO GROUND STATION (1669 bytes)
+[15:41:35.640364] SUMMARY: 160 frames (discarded=36 compressed=0 transmitted=124) bytes_transmitted=188463 bytes_saved=53546
+[15:41:35.880357] HB: m4[rx=286214 or=0 fe=0 badcs=20 badlen=0 resync=0 seq=160] m7[ok=160 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:41:35.880579] HB2: link[badhdr=12 badver=0 badtype=0 timeout=12 seqgap=32 seqdup=0 seqreset=0 maxgap_us=87 lastseq=191]
+[15:41:37.800272] JPEG frame received: 1317 bytes
+[15:41:37.800513] JPEG decoded OK #161: 64x64 in 1 ms
+[15:41:37.800597] PXP rotate180 OK: 64x64 in 1 ms
+[15:41:37.816289] IQA OK: sharpness=76.09 contrast=7.66 mean=81.36 quality=12.19 in 2 ms
+[15:41:37.816454] FEATURES OK: R=82 G=81 B=91 edges=8.45% blue_dom=8 in 0 ms
+[15:41:37.832128] TinyML OK: cloud_estimate=0.789 -> CLOUDY in 4 ms
+[15:41:37.832343] CLOUD GATE: estimate >= 0.6875 -> DISCARD
+[15:41:37.832411] SVS OK: quality=12.19 event=21.09 cost=16.07 SVS=0.00 -> DISCARD
+[15:41:37.832475] ACTION: DISCARDED (0 bytes transmitted, 1317 bytes saved)
+[15:41:37.880232] HB: m4[rx=287542 or=0 fe=0 badcs=20 badlen=0 resync=0 seq=161] m7[ok=161 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:41:37.880500] HB2: link[badhdr=12 badver=0 badtype=0 timeout=12 seqgap=32 seqdup=0 seqreset=0 maxgap_us=87 lastseq=192]
+[15:41:39.880095] HB: m4[rx=287542 or=0 fe=0 badcs=20 badlen=0 resync=0 seq=161] m7[ok=161 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:41:39.880372] HB2: link[badhdr=12 badver=0 badtype=0 timeout=12 seqgap=32 seqdup=0 seqreset=0 maxgap_us=87 lastseq=192]
+[15:41:40.008164] JPEG frame received: 1397 bytes
+[15:41:40.024217] JPEG decoded OK #162: 64x64 in 1 ms
+[15:41:40.024454] PXP rotate180 OK: 64x64 in 1 ms
+[15:41:40.024513] IQA OK: sharpness=77.10 contrast=12.95 mean=124.46 quality=14.43 in 2 ms
+[15:41:40.040191] FEATURES OK: R=134 G=124 B=134 edges=10.01% blue_dom=0 in 0 ms
+[15:41:40.040498] TinyML OK: cloud_estimate=0.835 -> CLOUDY in 3 ms
+[15:41:40.056214] CLOUD GATE: estimate >= 0.6875 -> DISCARD
+[15:41:40.056443] SVS OK: quality=14.43 event=16.40 cost=17.05 SVS=0.00 -> DISCARD
+[15:41:40.056480] ACTION: DISCARDED (0 bytes transmitted, 1397 bytes saved)
+[15:41:41.880199] HB: m4[rx=288950 or=0 fe=0 badcs=20 badlen=0 resync=0 seq=162] m7[ok=162 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:41:41.880432] HB2: link[badhdr=12 badver=0 badtype=0 timeout=12 seqgap=32 seqdup=0 seqreset=0 maxgap_us=87 lastseq=193]
+[15:41:43.880129] HB: m4[rx=291442 or=0 fe=0 badcs=20 badlen=0 resync=0 seq=162] m7[ok=162 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:41:43.880370] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=32 seqdup=0 seqreset=0 maxgap_us=87 lastseq=193]
+[15:41:44.632180] JPEG frame received: 2239 bytes
+[15:41:44.632415] JPEG decoded OK #163: 64x64 in 1 ms
+[15:41:44.632538] PXP rotate180 OK: 64x64 in 1 ms
+[15:41:44.648261] IQA OK: sharpness=1554.42 contrast=15.23 mean=62.86 quality=66.09 in 2 ms
+[15:41:44.648567] FEATURES OK: R=70 G=62 B=53 edges=61.13% blue_dom=-16 in 1 ms
+[15:41:44.648705] TinyML OK: cloud_estimate=0.039 -> CLEAR in 3 ms
+[15:41:44.663997] SVS OK: quality=66.09 event=96.09 cost=27.33 SVS=100.00 -> PROCESS/TRANSMIT
+[15:41:44.664199] ACTION: TRANSMIT TO GROUND STATION (2239 bytes)
+[15:41:45.880135] HB: m4[rx=293692 or=0 fe=0 badcs=20 badlen=0 resync=0 seq=163] m7[ok=163 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:41:45.880366] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=195]
+[15:41:46.888072] JPEG frame received: 1790 bytes
+[15:41:46.888353] JPEG decoded OK #164: 64x64 in 1 ms
+[15:41:46.888475] PXP rotate180 OK: 64x64 in 1 ms
+[15:41:46.904282] IQA OK: sharpness=313.53 contrast=14.26 mean=48.58 quality=43.32 in 2 ms
+[15:41:46.904427] FEATURES OK: R=48 G=48 B=47 edges=35.58% blue_dom=-1 in 0 ms
+[15:41:46.904467] TinyML OK: cloud_estimate=0.343 -> CLEAR in 4 ms
+[15:41:46.920066] SVS OK: quality=43.32 event=65.62 cost=21.85 SVS=100.00 -> PROCESS/TRANSMIT
+[15:41:46.920368] ACTION: TRANSMIT TO GROUND STATION (1790 bytes)
+[15:41:47.880027] HB: m4[rx=295493 or=0 fe=0 badcs=20 badlen=0 resync=0 seq=164] m7[ok=164 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:41:47.880303] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=196]
+[15:41:49.128130] JPEG frame received: 1668 bytes
+[15:41:49.128434] JPEG decoded OK #165: 64x64 in 1 ms
+[15:41:49.128557] PXP rotate180 OK: 64x64 in 1 ms
+[15:41:49.144180] IQA OK: sharpness=416.43 contrast=19.45 mean=43.04 quality=57.75 in 2 ms
+[15:41:49.144490] FEATURES OK: R=42 G=43 B=41 edges=20.73% blue_dom=0 in 0 ms
+[15:41:49.159996] TinyML OK: cloud_estimate=0.226 -> CLEAR in 3 ms
+[15:41:49.160242] SVS OK: quality=57.75 event=77.34 cost=20.36 SVS=100.00 -> PROCESS/TRANSMIT
+[15:41:49.160373] ACTION: TRANSMIT TO GROUND STATION (1668 bytes)
+[15:41:49.880111] HB: m4[rx=297172 or=0 fe=0 badcs=20 badlen=0 resync=0 seq=165] m7[ok=165 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:41:49.880345] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=197]
+[15:41:51.319970] JPEG frame received: 1084 bytes
+[15:41:51.320275] JPEG decoded OK #166: 64x64 in 0 ms
+[15:41:51.320409] PXP rotate180 OK: 64x64 in 1 ms
+[15:41:51.335833] IQA OK: sharpness=30.37 contrast=3.82 mean=42.60 quality=5.17 in 2 ms
+[15:41:51.336173] FEATURES OK: R=40 G=42 B=41 edges=0.00% blue_dom=0 in 0 ms
+[15:41:51.351956] TinyML OK: cloud_estimate=0.640 -> CLEAR in 3 ms
+[15:41:51.352234] SVS OK: quality=5.17 event=35.93 cost=13.23 SVS=100.00 -> PROCESS/TRANSMIT
+[15:41:51.352356] ACTION: TRANSMIT TO GROUND STATION (1084 bytes)
+[15:41:51.880024] HB: m4[rx=298267 or=0 fe=0 badcs=20 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:41:51.880246] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:41:53.879955] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:41:53.895943] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:41:55.879955] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:41:55.895895] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:41:57.879758] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:41:57.895700] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:41:59.879872] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:41:59.895800] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:42:01.879821] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:42:01.895900] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:42:03.879846] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:42:03.895696] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:42:05.879627] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:42:05.895512] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:42:07.879719] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:42:07.895779] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:42:09.879646] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:42:09.895585] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:42:11.879569] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:42:11.895493] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:42:13.879520] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:42:13.895473] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:42:15.879509] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:42:15.895426] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:42:17.879438] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:42:17.895398] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:42:19.879392] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:42:19.895392] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:42:21.879262] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:42:21.895317] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:42:23.895215] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:42:23.895448] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:42:25.895245] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:42:25.895420] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:42:27.895257] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:42:27.895481] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:42:29.895194] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:42:29.895423] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:42:31.895073] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:42:31.895311] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:42:33.895024] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:42:33.895284] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:42:35.895224] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:42:35.895448] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:42:37.894994] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:42:37.895223] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:42:39.894895] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:42:39.911324] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:42:41.894837] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:42:41.910842] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:42:43.894966] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:42:43.910878] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:42:45.894974] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:42:45.911009] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:42:47.894758] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:42:47.910969] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:42:49.894668] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:42:49.910789] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:42:51.894844] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:42:51.910662] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:42:53.894690] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:42:53.910782] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:42:55.910811] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:42:55.911369] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:42:57.910480] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:42:57.910716] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:42:59.910408] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:42:59.910722] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:43:01.910487] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:43:01.910784] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:43:03.910390] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:43:03.910677] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:43:05.910404] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:43:05.926691] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:43:07.910279] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:43:07.926392] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:43:09.910208] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:43:09.926316] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:43:11.910293] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:43:11.926416] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:43:13.910260] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:43:13.926301] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:43:15.910200] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:43:15.926385] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:43:17.910091] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:43:17.926245] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:43:19.910311] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:43:19.926091] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:43:21.926024] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:43:21.926242] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:43:23.926006] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:43:23.926241] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:43:25.925896] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:43:25.926159] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:43:27.925811] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:43:27.926107] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:43:29.925806] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:43:29.926094] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:43:31.925825] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:43:31.941665] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:43:33.925633] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:43:33.941668] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:43:35.925800] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:43:35.941874] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:43:37.925681] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:43:37.941812] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:43:39.925637] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:43:39.941847] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:43:41.925566] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:43:41.941633] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:43:43.925560] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:43:43.941545] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:43:45.941550] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:43:45.941839] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:43:47.941478] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:43:47.941763] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:43:49.941374] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:43:49.941657] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:43:51.941342] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:43:51.941517] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:43:53.941238] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:43:53.941461] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:43:55.941308] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:43:55.941538] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:43:57.941199] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:43:57.941421] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:43:59.941167] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:43:59.957376] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:44:01.941119] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:44:01.957129] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]
+[15:44:03.940982] HB: m4[rx=300076 or=0 fe=0 badcs=21 badlen=0 resync=0 seq=166] m7[ok=166 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+[15:44:03.957175] HB2: link[badhdr=12 badver=0 badtype=0 timeout=13 seqgap=33 seqdup=0 seqreset=0 maxgap_us=87 lastseq=198]

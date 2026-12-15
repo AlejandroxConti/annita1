@@ -122,14 +122,14 @@ The 80-frame and 415-frame rows, the ESP32 JPEG figures and the stage timings co
   21-image batch matched the PC prediction in `q` for 19 of 21 images (the other two differ by 2, same decision), and a
   run of the 535 validation frames processed all of them with every error counter at 0.
 - Link protocol v2 (`firmware/link-v2`): the same 535 frames through the new M4 parser give identical `q`, length and
-  action; `rx` matches the expected byte count and every error counter stays at 0. Host fault injection (20 000 trials
-  per case) shows no corrupt frame accepted. Fault injection on the real link is still to do.
+  action; every error counter stays at 0 (`rx` includes 231 start-up bytes that are not frames). Host fault injection (20 000 trials
+  per case) shows no corrupt frame accepted. On the board, a 200-frame campaign that damages 1 frame in 5 on purpose gives exactly the expected counters and no corrupt frame accepted.
 - `firmware/m7-integration` + `firmware/m4-acquisition` run as one loop: the M4 owns LPUART5 and validates frames (header CRC8 + payload CRC16, ping-pong buffers), the M7 copies them from shared memory with a sequence re-check and runs the pipeline. A ~14 minute run processed 333 of 333 frames with all error counters at 0 (that run used protocol v1).
 - That run used a nearly static scene, so every frame was discarded. It validates the transport, not the SVS.
 - In the earlier water/land build, the compress branch was exercised with a blue object in front of the camera (water probability 0.98-0.99). That is a functional demonstration, not an evaluation of the classifier: it may be reacting to color. A labeled test set is still needed.
 - `firmware/m7-processing` runs the same pipeline standalone, receiving on its own LPUART5 (118 consecutive frames, 0 checksum failures).
 - Fixed: the M7 parser summed the payload bytes while the ESP32 and the M4 use XOR, so it rejected almost every frame.
-- Open: root cause of the M4 cache incoherence (see above), and fault injection on the real link (protocol v2 itself is done, see `firmware/link-v2/README.md`).
+- Open: root cause of the M4 cache incoherence (see above), and the origin of 231 start-up bytes that the M4 counts but are not frames (protocol v2 and its fault campaign are done, see `firmware/link-v2/README.md`).
 - Ideas for later: extra SVS terms (battery, contact window), more classes, other payload types, fault injection and an external watchdog.
 
 ## License

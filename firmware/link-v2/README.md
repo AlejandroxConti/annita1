@@ -38,8 +38,29 @@ The payloads are random bytes, not real JPEGs, and v1 is a re-implementation of 
 
 The 535 validation frames through `esp32/sd-replay` (v2) and the new M4: `q`, length and action of every frame
 are identical to the run with the previous link (`cloud-pipeline/frozen_v5/run_val535.log`). Final counters:
-`rx=807556` (= 804346 + 535 x 6 bytes of header and CRC), all error counters 0, `seqgap=0`, `lastseq=534`, longest
+`rx=807556` (the frames account for 807325 bytes; see the start-up bytes note below), all error counters 0, `seqgap=0`, `lastseq=534`, longest
 gap between bytes inside a frame 87 us (one byte at 115200 baud). Log: `cloud-pipeline/results/run_val535_link2.log`.
 Build hashes: `BUILD_HASHES.txt`.
 
-Not yet done: fault injection on the real link, and a hardware run of `esp32/camera-firmware` (it compiles).
+## Fault injection on the real link
+
+`esp32/sd-replay-faults` replays the first 200 validation images and damages 1 frame in 5 on purpose, cycling through six
+faults: one bit flipped, a 4-byte burst, one byte dropped, one byte inserted, the frame cut in half, and noise with false
+`AA 55` before the frame (40 frames, 7/7/7/7/6/6 per kind). The plan is deterministic (`fault_plan.h`), so the counters the
+M4 must show are computed beforehand on the PC (`test/fault_expect.c` runs the same parser over the exact byte stream) and
+compared with the board (`test/check_faults.py`).
+
+Result (log `cloud-pipeline/results/run_faults200.log`, expected values `cloud-pipeline/results/fault_expected.txt`): the 9
+link counters match exactly (`badcs` 21, `badhdr` 12, `timeout` 13, `seqgap` 33, the rest 0). 166 frames reach the M7: the
+160 undamaged ones and the 6 frames preceded by noise, which are delivered intact. The 34 frames altered in transit were all
+rejected and none was accepted corrupt. `q`, length and action of the 166 delivered frames are identical to the clean run,
+and the UART and M7 error counters stay at 0.
+
+Start-up bytes: in every run since protocol v1 the M4 counts 231 bytes more than the sum of the frame sizes (v1: 804346 vs
+804115; v2: 807556 vs 807325; campaign: 300076 vs 299846). They arrive once, at the start, and cause no parser event. Their
+source is not determined (a test with an empty ESP32 sketch did not settle it), so `check_faults.py` takes the offset as an
+argument.
+
+Not covered: UART overrun/framing errors were not provoked, and each damaged frame carries a single fault.
+
+Not yet done: a hardware run of `esp32/camera-firmware` (it compiles).
