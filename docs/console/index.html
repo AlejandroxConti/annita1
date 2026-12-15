@@ -36,6 +36,8 @@
     -webkit-font-smoothing:antialiased;
   }
   .mono{font-family:'IBM Plex Mono',ui-monospace,monospace;}
+  .notice{border:1px solid var(--comprimir);background:var(--panel);border-radius:8px;padding:10px 14px;margin:0 0 18px;font-size:14px;line-height:1.5;color:var(--text);}
+  .notice a{color:var(--agua);}
 
   .wrap{max-width:980px;margin:0 auto;padding:28px 20px 60px;}
 
@@ -160,6 +162,7 @@
       <span class="mono">415 frames · #26–#440 · 19.6 min</span>
     </div>
   </header>
+  <div class="notice"><strong>Earlier version.</strong> This is a replay of a 415-frame run of the first Annita-1 build (EuroSAT water/land classifier and the three-way Science Value Score). The current firmware runs a cloud filter trained on CloudSEN12 that discards or transmits each frame; its results, frozen models and logs are in the <a href="https://github.com/AlejandroxConti/annita1/blob/main/cloud-pipeline/README.md">repository</a>.</div>
 
   <div class="grid">
 
