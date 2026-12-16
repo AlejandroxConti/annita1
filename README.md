@@ -23,6 +23,8 @@ printed, but they no longer decide. `firmware/m7-processing` keeps the water/lan
 Data, training, quantization, frozen test protocol and results of the cloud filter are in
 [`cloud-pipeline/`](cloud-pipeline/README.md).
 
+The build submitted to the PHYTEC/NXP design contest (28 Sep 2026), before the cloud filter and link protocol v2, is tag `contest-submission`.
+
 The camera is an ESP32-S3 with an OV5640. It is a stand-in sensor; nothing in the pipeline depends on it.
 
 ## Repository layout
