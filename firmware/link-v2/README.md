@@ -63,4 +63,13 @@ argument.
 
 Not covered: UART overrun/framing errors were not provoked, and each damaged frame carries a single fault.
 
-Not yet done: a hardware run of `esp32/camera-firmware` (it compiles).
+## Camera sketch on hardware
+
+`esp32/camera-firmware` (OV5640 camera, protocol v2) against the same M4/M7 build for 86 consecutive frames (about 3 minutes,
+live scene): `m4 seq=86`, `m7 ok=86`, `lastseq=85`; `badcs`, `badlen`, `badhdr`, `badver`, `badtype`, `timeout`, `seqgap`,
+`seqdup`, `seqreset` and the UART error counters all 0; longest gap between bytes inside a frame 87 us. Log:
+`cloud-pipeline/results/run_camera_v2.log`. This checks the link, not the classifier: the model was trained on Sentinel-2
+thumbnails and a camera scene is a different kind of image.
+
+The JPEGs printed by the ESP32 monitor were 5.6 to 7.3 kB, close to the 8000-byte limit the sketch enforces. A larger image is
+skipped on the ESP32 without advancing the sequence number, so it would not show up as a gap.
