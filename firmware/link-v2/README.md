@@ -61,6 +61,11 @@ Start-up bytes: in every run since protocol v1 the M4 counts 231 bytes more than
 source is not determined (a test with an empty ESP32 sketch did not settle it), so `check_faults.py` takes the offset as an
 argument.
 
+A second run, not planned (the 535 validation images, 107 of them damaged, on a build without the CMSIS-NN kernels, which does
+not touch the link), also matched every counter computed beforehand: `badcs` 54, `badhdr` 34, `timeout` 36, `seqgap` 89, 445
+frames delivered with the expected content, and `rx` exact once the 231 start-up bytes are added. Log:
+`cloud-pipeline/results/run_val535_nocmsis_faultsketch.log`.
+
 Not covered: UART overrun/framing errors were not provoked, and each damaged frame carries a single fault.
 
 ## Camera sketch on hardware

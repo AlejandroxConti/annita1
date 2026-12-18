@@ -56,6 +56,17 @@ TFLite Micro 22 996 de 57 344 B. Firmware validado (`build_cloud_v5`): text 161 
 y bss 889 535 B; los contadores de la copia de perfilado suman 332 B de text y 32 B de bss.
 Falta la energia por frame (requiere amperimetro).
 
+## Hipotesis CMSIS-NN (refutada)
+La placa difiere del emulador (TFLite Python, BUILTIN_REF) en +-1 o +-2 en `q` en 22 de 535 imagenes, sin cambiar ninguna
+decision. Se atribuyo a los kernels CMSIS-NN de TFLM. Prueba: una copia del firmware con
+`CONFIG_TENSORFLOW_LITE_MICRO_CMSIS_NN_KERNELS=n`, que no enlaza ninguna funcion `arm_*_s8` (text 125 252 B contra
+161 696 B). En las 445 imagenes de val que llegaron en esa corrida (el sketch cargado era el de fallas, ver `firmware/link-v2`),
+la placa sin CMSIS-NN da **el mismo `q`** que con CMSIS-NN en las 445, y las diferencias contra el emulador son identicas:
+426 de 445 iguales, `{-2: 4, -1: 7, 1: 2, 2: 6}`, 0 decisiones distintas. CMSIS-NN no explica la desviacion; su causa no esta
+determinada (queda por probar si viene de la implementacion de los operadores de TFLM frente a la del emulador). No se midio
+el tiempo de inferencia sin CMSIS-NN. Log: `results/run_val535_nocmsis_faultsketch.log`; esperado: `results/fault_expected535.txt`;
+script: `scripts/cmp_board_val_subset.py`.
+
 ## ADVERTENCIA: rutas fijas
 Los scripts tienen escrito `D = ~/vffe-sdtest/cloud64` (y `~/vffe-cloud` para el dataset).
 Ejecutarlos tal cual **sobrescribe** `.keras`, `.tflite` y `board_*.npz`. Se conservan como se corrieron,
