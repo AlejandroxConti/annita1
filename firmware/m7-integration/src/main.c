@@ -611,11 +611,11 @@ static void run_feature_extraction(uint16_t w, uint16_t h)
 #define CLOUD_GATE_PROB 0.6875f
 
 static void run_svs_decision_engine(float quality_score,
-				    float prob_water,
+				    float cloud_prob,
 				    uint16_t jpeg_len)
 {
 	float event_score =
-		(1.0f - prob_water) * 100.0f;
+		(1.0f - cloud_prob) * 100.0f;
 
 	float cost_score =
 		((float)jpeg_len /
@@ -639,7 +639,7 @@ static void run_svs_decision_engine(float quality_score,
 		svs = 100.0f;
 	}
 
-	if (prob_water >= CLOUD_GATE_PROB) {
+	if (cloud_prob >= CLOUD_GATE_PROB) {
 		printk("CLOUD GATE: estimate >= 0.6875 -> DISCARD\n");
 		svs = 0.0f;
 	} else {
@@ -842,35 +842,35 @@ static void decode_jpeg(const struct device *pxp_dev,
 		out_w,
 		out_h);
 
-	/* Legacy name: this now holds the cloud-fraction estimate from the model. */
-	float prob_water = 0.0f;
+	/* Cloud-fraction estimate from the model, 0..1 (rule B discards at CLOUD_GATE_PROB). */
+	float cloud_prob = 0.0f;
 
 	int64_t t0_tinyml =
 		k_uptime_get();
 
 	int ret_tinyml =
-		tinyml_classify_water_land(
+		tinyml_classify_cloud(
 			pxp_out_buf,
 			out_w,
 			out_h,
-			&prob_water);
+			&cloud_prob);
 
 	int64_t t1_tinyml =
 		k_uptime_get();
 
 	if (ret_tinyml == 0) {
 		const char *class_name =
-			(prob_water >= CLOUD_GATE_PROB) ?
+			(cloud_prob >= CLOUD_GATE_PROB) ?
 			"CLOUDY" :
 			"CLEAR";
 
 		printk("TinyML OK: cloud_estimate=%d.%03u "
 		       "-> %s in %lld ms\n",
 
-		       (int)prob_water,
+		       (int)cloud_prob,
 
-		       (unsigned)((prob_water -
-				   (int)prob_water) * 1000),
+		       (unsigned)((cloud_prob -
+				   (int)cloud_prob) * 1000),
 
 		       class_name,
 
@@ -884,7 +884,7 @@ static void decode_jpeg(const struct device *pxp_dev,
 
 	run_svs_decision_engine(
 		quality_score,
-		prob_water,
+		cloud_prob,
 		len);
 }
 

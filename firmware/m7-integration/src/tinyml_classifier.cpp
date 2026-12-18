@@ -7,7 +7,7 @@
 #include <tensorflow/lite/micro/micro_interpreter.h>
 #include <tensorflow/lite/micro/system_setup.h>
 #include <tensorflow/lite/schema/schema_generated.h>
-#include "tflite_model/water_land_model_data.h"
+#include "tflite_model/cloud_model_data.h"
 
 #define MODEL_IMG_SIZE 64
 
@@ -25,7 +25,7 @@ bool initialized = false;
 
 extern "C" int tinyml_init(void)
 {
-	model = tflite::GetModel(g_water_land_model);
+	model = tflite::GetModel(g_cloud_model);
 
 	if (model->version() != TFLITE_SCHEMA_VERSION) {
 		MicroPrintf("Model schema version %d, expected %d",
@@ -61,11 +61,11 @@ extern "C" int tinyml_init(void)
 	return 0;
 }
 
-extern "C" int tinyml_classify_water_land(
+extern "C" int tinyml_classify_cloud(
 	const uint16_t *rgb565_buf,
 	uint16_t w,
 	uint16_t h,
-	float *prob_water_out)
+	float *cloud_prob_out)
 {
 	if (!initialized) {
 		return -1;
@@ -111,11 +111,11 @@ extern "C" int tinyml_classify_water_land(
 
 	int8_t out_q = output->data.int8[0];
 
-	float prob_water =
+	float cloud_prob =
 		(out_q - output->params.zero_point) *
 		output->params.scale;
 
-	*prob_water_out = prob_water;
+	*cloud_prob_out = cloud_prob;
 
 	return 0;
 }

@@ -8,8 +8,8 @@ extern "C" {
 #endif
 
 int tinyml_init(void);
-int tinyml_classify_water_land(const uint16_t *rgb565_buf, uint16_t w, uint16_t h,
-				float *prob_water_out);
+int tinyml_classify_cloud(const uint16_t *rgb565_buf, uint16_t w, uint16_t h,
+				float *cloud_prob_out);
 
 #ifdef __cplusplus
 }

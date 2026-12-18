@@ -13,7 +13,7 @@ target_sources(app PRIVATE
     src/m4_image/m4_image_data.c
     src/tjpgd/tjpgd.c
     src/tinyml_classifier.cpp
-    src/tflite_model/water_land_model_data.cc
+    src/tflite_model/cloud_model_data.cc
 )
 
 target_include_directories(app PRIVATE
