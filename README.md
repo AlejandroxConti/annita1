@@ -123,6 +123,8 @@ The 80-frame and 415-frame rows, the ESP32 JPEG figures and the stage timings co
   validation. Single evaluation on the frozen test set (n = 975): AUC 0.9255, recall 0.672, FPR 0.040. On the board, a
   21-image batch matched the PC prediction in `q` for 19 of 21 images (the other two differ by 2, same decision), and a
   run of the 535 validation frames processed all of them with every error counter at 0.
+- Cloud filter on the board, test split (a declared second look, after the single PC evaluation): the 975 test images replayed
+  over the link give recall 0.667, FPR 0.040 and AUC 0.9255, against 0.672, 0.040 and 0.9255 on the PC; one decision out of 975 differs.
 - Link protocol v2 (`firmware/link-v2`): the same 535 frames through the new M4 parser give identical `q`, length and
   action; every error counter stays at 0 (`rx` includes 231 start-up bytes that are not frames). Host fault injection (20 000 trials
   per case) shows no corrupt frame accepted. On the board, a 200-frame campaign that damages 1 frame in 5 on purpose gives exactly the expected counters and no corrupt frame accepted.

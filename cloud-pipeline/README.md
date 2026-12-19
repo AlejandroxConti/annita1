@@ -67,6 +67,18 @@ determinada (queda por probar si viene de la implementacion de los operadores de
 el tiempo de inferencia sin CMSIS-NN. Log: `results/run_val535_nocmsis_faultsketch.log`; esperado: `results/fault_expected535.txt`;
 script: `scripts/cmp_board_val_subset.py`.
 
+## Test en la placa (confirmacion de despliegue)
+El test se evaluo una sola vez en el PC (`frozen_test/`). Esta corrida es una segunda mirada, declarada y posterior, para
+confirmar el despliegue; no cambio ni el modelo ni el umbral. Las 975 imagenes de test, reproducidas desde la SD por el mismo
+enlace UART, con el firmware final (el del renombrado de identificadores; `zephyr.bin` sha256
+`c47c4ed81d1fc8d43b2eab15d5e7024f55910d6f31dbb1116f426166ddea97bc`, identico al de la regresion de val):
+
+- 975 de 975 frames recibidos, todos los contadores del enlace en 0, `rx` exacto (1 493 230, con los 231 bytes de arranque).
+- Placa igual al emulador (REF) en 944 de 975 (96,8 %); diferencias placa-REF `{-2: 13, -1: 9, 1: 6, 2: 3}`; 1 decision distinta.
+- Con q >= 48: placa recall 0,667, FPR 0,040, AUC 0,9255; PC (REF) recall 0,672, FPR 0,040, AUC 0,9255.
+
+Log: `results/run_test975.log`; script: `scripts/cmp_board_test.py`.
+
 ## ADVERTENCIA: rutas fijas
 Los scripts tienen escrito `D = ~/vffe-sdtest/cloud64` (y `~/vffe-cloud` para el dataset).
 Ejecutarlos tal cual **sobrescribe** `.keras`, `.tflite` y `board_*.npz`. Se conservan como se corrieron,
