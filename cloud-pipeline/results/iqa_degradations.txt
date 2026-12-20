@@ -1,0 +1,16 @@
+condicion              |   nitidez contraste   calidad |    AUC recall    FPR
+(baseline: W igual a board_val.npz en 535 de 535 imagenes)
+baseline (jpeg q90)    |     120.9     11.94     19.63 | 0.9243  0.678  0.048
+blur sigma 0.5         |      79.4     11.51     14.20 | 0.9162  0.771  0.094
+blur sigma 1.0         |      35.0     10.43      8.57 | 0.8699  0.847  0.237
+blur sigma 1.5         |      25.4      9.84      7.14 | 0.8558  0.864  0.285
+blur sigma 2.0         |      21.0      8.90      6.31 | 0.8417  0.864  0.329
+ruido gauss s=5        |     287.6     12.23     39.82 | 0.8872  0.390  0.017
+ruido gauss s=10       |    1253.6     13.89     65.56 | 0.7440  0.042  0.000
+ruido gauss s=20       |    4238.3     18.74     67.50 | 0.7416  0.000  0.000
+contraste x0.75        |      72.7      8.97     12.44 | 0.9133  0.712  0.084
+contraste x0.50        |      40.8      6.04      7.52 | 0.8765  0.661  0.151
+contraste x0.25        |      19.2      3.20      3.58 | 0.7914  0.661  0.235
+jpeg q50               |      78.7     11.89     14.78 | 0.9201  0.780  0.094
+jpeg q20               |      69.3     11.91     13.57 | 0.9063  0.754  0.118
+(medianas sobre 535 imagenes de val; AUC/recall/FPR del clasificador con q>=48 sobre las mismas imagenes degradadas)

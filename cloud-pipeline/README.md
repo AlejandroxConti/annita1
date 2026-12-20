@@ -79,6 +79,44 @@ enlace UART, con el firmware final (el del renombrado de identificadores; `zephy
 
 Log: `results/run_test975.log`; script: `scripts/cmp_board_test.py`.
 
+## Respuesta de la calidad y del clasificador a degradaciones (PC)
+Las 535 imagenes de val se degradaron de 13 formas y pasaron por el mismo camino que la placa (JPEG, `tj_dump_bin`, RGB565); la
+linea base reproduce `board_val.npz` en las 535. La calidad se calcula con `scripts/iqa_port.py`, validado contra los valores que
+imprime la placa (535 de 535). Tabla completa en `results/iqa_degradations.txt` (medianas; el clasificador con q >= 48 sobre las
+mismas imagenes degradadas). Se corre con `cd scripts && python iqa_degradations.py`.
+
+- La calidad baja con el borroneo (19,6 en la linea base, 8,6 con sigma 1,0), con la perdida de contraste (3,6 con x0,25) y,
+  menos, con una compresion JPEG mas fuerte (13,6 con q20).
+- Sube con el ruido (39,8 con sigma 5, 65,6 con sigma 10), porque la varianza del Laplaciano no distingue ruido de detalle. Es un
+  limite del indicador, anticipado antes de ver el resultado.
+- El clasificador no se entreno con degradaciones. El borroneo y la perdida de contraste suben los descartes erroneos (FPR 0,048
+  en la linea base, 0,237 con borroneo sigma 1,0, 0,235 con contraste x0,25); el ruido lo hace ver casi todo como despejado
+  (recall 0,678 en la linea base, 0,042 con sigma 10).
+- Limites: miniaturas de 64x64 (un sigma de borroneo de 1 px equivale a mucho mas en la imagen original), una sola realizacion de
+  ruido por imagen, y no se midio la relacion de la calidad con la etiqueta de nubes, que podria ser fuerte porque las nubes son
+  suaves; por eso no se probo usarla para proteger el filtro.
+
+## Ventanas de contacto: simulacion de politicas (PC)
+Escenario de referencia, con supuestos propios y no medidos: orbita de 95 min, un contacto de 8 min por orbita, una imagen cada
+10 s y cola de 2 MB; bajada de 9,6 kbps (variantes: 38,4 kbps, 8 MB y un pase cada 3 orbitas). Cada orbita se arma con 570 imagenes
+tomadas al azar de las 535 de val, con su tamano JPEG real (miniaturas de 64x64), una semilla, 40 orbitas y 3 de arranque. El valor
+de una imagen es su area despejada, 1 menos la fraccion real de nube. Cinco politicas: sin filtro en orden de llegada; filtro
+(q >= 48) en orden de llegada; filtro mas cola por valor (valor = 1 menos la estimacion del modelo; si no hay espacio sale lo de
+menor valor); sin filtro con cola por valor; y un techo que ordena por la nube real. Tabla completa en
+`results/contact_window_sim.txt`; script `scripts/contact_window_sim.py`.
+
+- Enlace escaso (9,6 kbps, 2 MB, un pase por orbita): de 354 de area despejada generada por orbita llegan 235 sin filtro (66 %),
+  271 con filtro en orden de llegada (77 %) y 302 (85 %) con cola por valor, con o sin filtro; el techo es 312. Los bytes de nube
+  en lo transmitido bajan de 22,7 % a 4,7 %. Con un pase cada 3 orbitas: 76, 89 y 129 (techo 138).
+- Enlace abundante (38,4 kbps): sin filtro se entrega todo (351); el filtro pierde 22 (6 %) por sus descartes erroneos y ahorra
+  el 19 % de las imagenes.
+- La cola por valor sin compuerta iguala a la que la conserva cuando el enlace es escaso y entrega todo cuando sobra: en los cuatro
+  escenarios no entrego menos area despejada que ninguna otra politica realizable. Pierde mas area despejada por falta de espacio
+  (45 contra 21 en el primer escenario), que de todos modos no llegaba a transmitirse. La simulacion no modela el costo de transmitir
+  bytes (energia), que es lo que la compuerta ahorra cuando el enlace sobra.
+- Limites: las imagenes de cada orbita son independientes (en vuelo la nubosidad se correlaciona a lo largo de la traza), una sola
+  semilla, y la definicion de valor es propia.
+
 ## ADVERTENCIA: rutas fijas
 Los scripts tienen escrito `D = ~/vffe-sdtest/cloud64` (y `~/vffe-cloud` para el dataset).
 Ejecutarlos tal cual **sobrescribe** `.keras`, `.tflite` y `board_*.npz`. Se conservan como se corrieron,

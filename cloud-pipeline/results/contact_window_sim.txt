@@ -1,0 +1,22 @@
+por orbita se generan 570 imagenes (860 KB) con 354 de "area despejada"; el filtro descarta 18.3 % de la muestra
+escenario                          politica       |  imagenes area despej.   bytes nube % despej.perd.
+9.6 kbps, 2 MB, 1 pase c/1 orb     todo+orden     |       381          235           22.7          110
+9.6 kbps, 2 MB, 1 pase c/1 orb     filtro+orden   |       382          271            9.0           45
+9.6 kbps, 2 MB, 1 pase c/1 orb     filtro+valor   |       393          302            4.7           21
+9.6 kbps, 2 MB, 1 pase c/1 orb     todo+valor     |       393          302            4.7           45
+9.6 kbps, 2 MB, 1 pase c/1 orb     oraculo        |       390          312            0.0           34
+38.4 kbps, 2 MB, 1 pase c/1 orb    todo+orden     |       570          351           22.8            0
+38.4 kbps, 2 MB, 1 pase c/1 orb    filtro+orden   |       464          329            9.1            0
+38.4 kbps, 2 MB, 1 pase c/1 orb    filtro+valor   |       464          329            9.1            0
+38.4 kbps, 2 MB, 1 pase c/1 orb    todo+valor     |       570          351           22.8            0
+38.4 kbps, 2 MB, 1 pase c/1 orb    oraculo        |       570          351           22.8            0
+9.6 kbps, 8 MB, 1 pase c/1 orb     todo+orden     |       382          235           22.7           44
+9.6 kbps, 8 MB, 1 pase c/1 orb     filtro+orden   |       382          271            9.0            0
+9.6 kbps, 8 MB, 1 pase c/1 orb     filtro+valor   |       393          302            4.7            0
+9.6 kbps, 8 MB, 1 pase c/1 orb     todo+valor     |       393          302            4.7           14
+9.6 kbps, 8 MB, 1 pase c/1 orb     oraculo        |       390          312            0.0            7
+9.6 kbps, 8 MB, 1 pase c/3 orb     todo+orden     |       124           76           22.3          209
+9.6 kbps, 8 MB, 1 pase c/3 orb     filtro+orden   |       124           89            8.7          159
+9.6 kbps, 8 MB, 1 pase c/3 orb     filtro+valor   |       136          129            0.5          108
+9.6 kbps, 8 MB, 1 pase c/3 orb     todo+valor     |       136          129            0.5          131
+9.6 kbps, 8 MB, 1 pase c/3 orb     oraculo        |       139          138            0.0          111
