@@ -606,9 +606,9 @@ static void run_feature_extraction(uint16_t w, uint16_t h)
 
 #define MAX_PAYLOAD_FOR_COST 8192
 
-/* Cloud gate: discard when the cloud-fraction estimate is >= 11/16, i.e. model
- * output q >= 48 (int8, scale 1/256, zero point -128). 11/16 is exact in float. */
-#define CLOUD_GATE_PROB 0.6875f
+/* Cloud gate: discard when the cloud-fraction estimate is >= 45/64, i.e. model
+ * output q >= 52 (int8, scale 1/256, zero point -128). 45/64 is exact in float. */
+#define CLOUD_GATE_PROB 0.703125f
 
 static void run_svs_decision_engine(float quality_score,
 				    float cloud_prob,
@@ -640,7 +640,7 @@ static void run_svs_decision_engine(float quality_score,
 	}
 
 	if (cloud_prob >= CLOUD_GATE_PROB) {
-		printk("CLOUD GATE: estimate >= 0.6875 -> DISCARD\n");
+		printk("CLOUD GATE: estimate >= 0.7031 -> DISCARD\n");
 		svs = 0.0f;
 	} else {
 		/* Rule B: below the cloud gate everything is transmitted. Quality and
