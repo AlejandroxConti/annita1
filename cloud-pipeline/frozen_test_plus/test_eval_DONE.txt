@@ -1,0 +1,13 @@
+umbrales fijados en val (menor q con FPR<=0.05): {0: 52, 1: 47, 2: 52} | AUC val int8: {0: 0.9121, 1: 0.8969, 2: 0.9233}
+test: n=975 positivos 197 negativos 778 prevalencia 0.202
+TEST semilla 0 (q>=52): AUC 0.9109 | recall 0.619 (122/197) | FPR 0.048 (37/778) | descarta 16.3% de los frames
+TEST semilla 1 (q>=47): AUC 0.8937 | recall 0.548 (108/197) | FPR 0.048 (37/778) | descarta 14.9% de los frames
+TEST semilla 2 (q>=52): AUC 0.9200 | recall 0.670 (132/197) | FPR 0.054 (42/778) | descarta 17.8% de los frames
+TEST 3 semillas, auc: media 0.9082 +- 0.0133
+TEST 3 semillas, rec: media 0.6125 +- 0.0612
+TEST 3 semillas, fpr: media 0.0497 +- 0.0037
+bootstrap por ROI, semilla 2 AUC: IC95% [0.894, 0.942]
+bootstrap por ROI, semilla 2 recall: IC95% [0.603, 0.738]
+bootstrap por ROI, semilla 2 FPR: IC95% [0.037, 0.072]
+bootstrap por ROI, AUC media de 3 semillas: IC95% [0.885, 0.930]
+PREDICCIONES: P1 se cumple | P2 se cumple | P3 se cumple

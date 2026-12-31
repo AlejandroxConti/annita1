@@ -1,0 +1,91 @@
+Saved artifact at '/home/ale/vffe-cloud12p/cnnB_s0_sm'. The following endpoints are available:
+
+* Endpoint 'serve'
+  args_0 (POSITIONAL_ONLY): TensorSpec(shape=(None, 64, 64, 3), dtype=tf.float32, name='input_layer_3')
+Output Type:
+  TensorSpec(shape=(None, 1), dtype=tf.float32, name=None)
+Captures:
+  137198228522576: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  137198228523344: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  137198228525840: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  137198228525072: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  137198228525264: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  137198228524880: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  137198228526608: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  137198228522768: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  137198228526800: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  137198228527376: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  137198231289680: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  137198231287376: TensorSpec(shape=(), dtype=tf.resource, name=None)
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+/home/ale/miniconda3/envs/vffe-tf/lib/python3.12/site-packages/tensorflow/lite/python/interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in
+    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.
+    See the [migration guide](https://ai.google.dev/edge/litert/migration)
+    for details.
+    
+  warnings.warn(_INTERPRETER_DELETION_WARNING)
+B semilla 0: 23864 B, sha256 249aa1b634ef2f109fb03bfd2f1cce9ee16a0896cc06bb336c378b197b560c0d
+  entrada (0.003921568859368563, -128) OK 1/255 y -128: True | salida (0.00390625, -128) | ops {'CONV_2D': 4, 'MEAN': 1, 'FULLY_CONNECTED': 2, 'LOGISTIC': 1}
+  AUC placa float 0.9125  int8 0.9121 | |dp| medio 0.0073 max 0.0377 | misma decision p>=0.7: 0.9888
+Saved artifact at '/home/ale/vffe-cloud12p/cnnB_s1_sm'. The following endpoints are available:
+
+* Endpoint 'serve'
+  args_0 (POSITIONAL_ONLY): TensorSpec(shape=(None, 64, 64, 3), dtype=tf.float32, name='input_layer_4')
+Output Type:
+  TensorSpec(shape=(None, 1), dtype=tf.float32, name=None)
+Captures:
+  137198228534864: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  137198228536784: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  137198228535248: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  137198228535056: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  137198228537168: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  137198228536400: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  137198228534288: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  137198166999504: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  137198167000656: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  137198166999888: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  137198167001040: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  137198167000848: TensorSpec(shape=(), dtype=tf.resource, name=None)
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+/home/ale/miniconda3/envs/vffe-tf/lib/python3.12/site-packages/tensorflow/lite/python/interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in
+    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.
+    See the [migration guide](https://ai.google.dev/edge/litert/migration)
+    for details.
+    
+  warnings.warn(_INTERPRETER_DELETION_WARNING)
+B semilla 1: 23864 B, sha256 c759fe9f391010c761c410534dd8b985621e7c5d047832979b69404e247c253f
+  entrada (0.003921568859368563, -128) OK 1/255 y -128: True | salida (0.00390625, -128) | ops {'CONV_2D': 4, 'MEAN': 1, 'FULLY_CONNECTED': 2, 'LOGISTIC': 1}
+  AUC placa float 0.8974  int8 0.8969 | |dp| medio 0.0047 max 0.0184 | misma decision p>=0.7: 0.9944
+Saved artifact at '/home/ale/vffe-cloud12p/cnnB_s2_sm'. The following endpoints are available:
+
+* Endpoint 'serve'
+  args_0 (POSITIONAL_ONLY): TensorSpec(shape=(None, 64, 64, 3), dtype=tf.float32, name='input_layer_5')
+Output Type:
+  TensorSpec(shape=(None, 1), dtype=tf.float32, name=None)
+Captures:
+  137198228528336: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  137198228525648: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  137198228527376: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  137198228524688: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  137198228532560: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  137198228525072: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  137198228533904: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  137198228535440: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  137198228525840: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  137198228522576: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  137198228526608: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  137198228524880: TensorSpec(shape=(), dtype=tf.resource, name=None)
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+/home/ale/miniconda3/envs/vffe-tf/lib/python3.12/site-packages/tensorflow/lite/python/interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in
+    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.
+    See the [migration guide](https://ai.google.dev/edge/litert/migration)
+    for details.
+    
+  warnings.warn(_INTERPRETER_DELETION_WARNING)
+WARNING:tensorflow:5 out of the last 11 calls to <function TensorFlowTrainer.make_predict_function.<locals>.one_step_on_data_distributed at 0x7cc7f38b2840> triggered tf.function retracing. Tracing is expensive and the excessive number of tracings could be due to (1) creating @tf.function repeatedly in a loop, (2) passing tensors with different shapes, (3) passing Python objects instead of tensors. For (1), please define your @tf.function outside of the loop. For (2), @tf.function has reduce_retracing=True option that can avoid unnecessary retracing. For (3), please refer to https://www.tensorflow.org/guide/function#controlling_retracing and https://www.tensorflow.org/api_docs/python/tf/function for  more details.
+WARNING:tensorflow:5 out of the last 11 calls to <function TensorFlowTrainer.make_predict_function.<locals>.one_step_on_data_distributed at 0x7cc7f38b2840> triggered tf.function retracing. Tracing is expensive and the excessive number of tracings could be due to (1) creating @tf.function repeatedly in a loop, (2) passing tensors with different shapes, (3) passing Python objects instead of tensors. For (1), please define your @tf.function outside of the loop. For (2), @tf.function has reduce_retracing=True option that can avoid unnecessary retracing. For (3), please refer to https://www.tensorflow.org/guide/function#controlling_retracing and https://www.tensorflow.org/api_docs/python/tf/function for  more details.
+WARNING:tensorflow:5 out of the last 11 calls to <function TensorFlowTrainer.make_predict_function.<locals>.one_step_on_data_distributed at 0x7cc7f38b2840> triggered tf.function retracing. Tracing is expensive and the excessive number of tracings could be due to (1) creating @tf.function repeatedly in a loop, (2) passing tensors with different shapes, (3) passing Python objects instead of tensors. For (1), please define your @tf.function outside of the loop. For (2), @tf.function has reduce_retracing=True option that can avoid unnecessary retracing. For (3), please refer to https://www.tensorflow.org/guide/function#controlling_retracing and https://www.tensorflow.org/api_docs/python/tf/function for  more details.
+WARNING:tensorflow:5 out of the last 11 calls to <function TensorFlowTrainer.make_predict_function.<locals>.one_step_on_data_distributed at 0x7cc7f38b2840> triggered tf.function retracing. Tracing is expensive and the excessive number of tracings could be due to (1) creating @tf.function repeatedly in a loop, (2) passing tensors with different shapes, (3) passing Python objects instead of tensors. For (1), please define your @tf.function outside of the loop. For (2), @tf.function has reduce_retracing=True option that can avoid unnecessary retracing. For (3), please refer to https://www.tensorflow.org/guide/function#controlling_retracing and https://www.tensorflow.org/api_docs/python/tf/function for  more details.
+B semilla 2: 23872 B, sha256 4a5fecd11a84015be647c1dca648852e5c367ff8abe1d13c5d7bbec242a72d25
+  entrada (0.003921568859368563, -128) OK 1/255 y -128: True | salida (0.00390625, -128) | ops {'CONV_2D': 4, 'MEAN': 1, 'FULLY_CONNECTED': 2, 'LOGISTIC': 1}
+  AUC placa float 0.9238  int8 0.9233 | |dp| medio 0.0080 max 0.0417 | misma decision p>=0.7: 0.9888
