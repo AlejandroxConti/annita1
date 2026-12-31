@@ -1,0 +1,10 @@
+PROTOCOLO DE EVALUACION EN TEST, CloudSEN12+ (congelado antes de evaluar el modelo nuevo)
+Modelos int8: s0 249aa1b634ef, s1 c759fe9f3910, s2 4a5fecd11a84 (prefijos sha256). Elegida: s2 (mayor AUC int8 en val).
+Etiqueta: positivo = fraccion de nube (clases 1+2, recorte 0:509) >= 0.7
+Entrada: JPEG q90 -> tjpgd -> RGB565 -> giro 180 -> int8 (pixel - 128)
+Umbral: menor q con FPR <= 0.05 en val. s0 q>=52, s1 q>=47, s2 q>=52.
+NO es un test virgen: son las mismas 975 imagenes ya evaluadas con el modelo anterior, con etiquetas revisadas.
+PREDICCIONES (sin haber mirado test con estos modelos):
+ P1: AUC s2 entre 0.88 y 0.94; media de 3 semillas entre 0.87 y 0.93.
+ P2: s2 con q>=52: FPR entre 0.02 y 0.09 y recall entre 0.55 y 0.80.
+ P3: la AUC media de las 3 semillas en test es menor que la de val (0.9108).
