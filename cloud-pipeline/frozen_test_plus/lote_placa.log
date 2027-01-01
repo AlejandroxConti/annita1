@@ -1,0 +1,713 @@
+HB: m4[rx=0 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=0] m7[ok=0 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=0 lastseq=0]
+HB: m4[rx=0 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=0] m7[ok=0 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=0 lastseq=0]
+HB: m4[rx=0 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=0] m7[ok=0 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=0 lastseq=0]
+HB: m4[rx=0 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=0] m7[ok=0 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=0 lastseq=0]
+HB: m4[rx=0 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=0] m7[ok=0 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=0 lastseq=0]
+HB: m4[rx=0 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=0] m7[ok=0 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=0 lastseq=0]
+HB: m4[rx=0 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=0] m7[ok=0 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=0 lastseq=0]
+HB: m4[rx=0 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=0] m7[ok=0 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=0 lastseq=0]
+HB: m4[rx=0 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=0] m7[ok=0 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=0 lastseq=0]
+HB: m4[rx=0 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=0] m7[ok=0 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=0 lastseq=0]
+HB: m4[rx=0 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=0] m7[ok=0 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=0 lastseq=0]
+HB: m4[rx=0 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=0] m7[ok=0 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=0 lastseq=0]
+HB: m4[rx=0 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=0] m7[ok=0 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=0 lastseq=0]
+HB: m4[rx=0 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=0] m7[ok=0 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=0 lastseq=0]
+HB: m4[rx=0 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=0] m7[ok=0 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=0 lastseq=0]
+HB: m4[rx=0 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=0] m7[ok=0 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=0 lastseq=0]
+HB: m4[rx=0 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=0] m7[ok=0 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=0 lastseq=0]
+HB: m4[rx=0 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=0] m7[ok=0 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=0 lastseq=0]
+HB: m4[rx=0 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=0] m7[ok=0 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=0 lastseq=0]
+HB: m4[rx=0 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=0] m7[ok=0 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=0 lastseq=0]
+HB: m4[rx=0 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=0] m7[ok=0 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=0 lastseq=0]
+HB: m4[rx=0 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=0] m7[ok=0 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=0 lastseq=0]
+HB: m4[rx=0 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=0] m7[ok=0 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=0 lastseq=0]
+HB: m4[rx=0 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=0] m7[ok=0 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=0 lastseq=0]
+HB: m4[rx=0 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=0] m7[ok=0 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=0 lastseq=0]
+HB: m4[rx=0 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=0] m7[ok=0 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=0 lastseq=0]
+HB: m4[rx=0 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=0] m7[ok=0 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=0 lastseq=0]
+JPEG frame received: 2010 bytes
+JPEG decoded OK #1: 64x64 in 1 ms
+PXP rotate180 OK: 64x64 in 1 ms
+IQA OK: sharpness=1998.58 contrast=18.81 mean=33.72 quality=67.52 in 2 ms
+FEATURES OK: R=32 G=33 B=31 edges=32.33% blue_dom=-1 in 0 ms
+TinyML OK: cloud_estimate=0.011 -> CLEAR in 4 ms
+SVS OK: quality=67.52 event=98.82 cost=24.53 SVS=100.00 -> PROCESS/TRANSMIT
+ACTION: TRANSMIT TO GROUND STATION (2010 bytes)
+HB: m4[rx=2252 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=1] m7[ok=1 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=0]
+JPEG frame received: 1621 bytes
+JPEG decoded OK #2: 64x64 in 1 ms
+PXP rotate180 OK: 64x64 in 1 ms
+IQA OK: sharpness=1071.65 contrast=19.14 mean=27.51 quality=67.65 in 2 ms
+FEATURES OK: R=20 G=27 B=26 edges=24.03% blue_dom=5 in 0 ms
+TinyML OK: cloud_estimate=0.058 -> CLEAR in 4 ms
+SVS OK: quality=67.65 event=94.14 cost=19.78 SVS=100.00 -> PROCESS/TRANSMIT
+ACTION: TRANSMIT TO GROUND STATION (1621 bytes)
+HB: m4[rx=3884 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=2] m7[ok=2 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=1]
+HB: m4[rx=3884 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=2] m7[ok=2 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=1]
+JPEG frame received: 1624 bytes
+JPEG decoded OK #3: 64x64 in 1 ms
+PXP rotate180 OK: 64x64 in 1 ms
+IQA OK: sharpness=198.66 contrast=9.13 mean=38.51 quality=27.49 in 2 ms
+FEATURES OK: R=42 G=38 B=33 edges=19.25% blue_dom=-8 in 0 ms
+TinyML OK: cloud_estimate=0.113 -> CLEAR in 4 ms
+SVS OK: quality=27.49 event=88.67 cost=19.82 SVS=100.00 -> PROCESS/TRANSMIT
+ACTION: TRANSMIT TO GROUND STATION (1624 bytes)
+HB: m4[rx=5519 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=3] m7[ok=3 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=2]
+JPEG frame received: 1182 bytes
+JPEG decoded OK #4: 64x64 in 1 ms
+PXP rotate180 OK: 64x64 in 1 ms
+IQA OK: sharpness=35.70 contrast=4.63 mean=34.11 quality=6.13 in 1 ms
+FEATURES OK: R=40 G=34 B=29 edges=0.13% blue_dom=-10 in 0 ms
+TinyML OK: cloud_estimate=0.203 -> CLEAR in 4 ms
+SVS OK: quality=6.13 event=79.68 cost=14.42 SVS=100.00 -> PROCESS/TRANSMIT
+ACTION: TRANSMIT TO GROUND STATION (1182 bytes)
+HB: m4[rx=6712 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=4] m7[ok=4 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=3]
+JPEG frame received: 938 bytes
+JPEG decoded OK #5: 64x64 in 1 ms
+PXP rotate180 OK: 64x64 in 1 ms
+IQA OK: sharpness=14.20 contrast=2.38 mean=21.93 quality=2.65 in 1 ms
+FEATURES OK: R=15 G=21 B=24 edges=0.00% blue_dom=8 in 1 ms
+TinyML OK: cloud_estimate=0.289 -> CLEAR in 4 ms
+SVS OK: quality=2.65 event=71.09 cost=11.45 SVS=100.00 -> PROCESS/TRANSMIT
+ACTION: TRANSMIT TO GROUND STATION (938 bytes)
+HB: m4[rx=7661 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=5] m7[ok=5 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=4]
+JPEG frame received: 1334 bytes
+JPEG decoded OK #6: 64x64 in 1 ms
+PXP rotate180 OK: 64x64 in 1 ms
+IQA OK: sharpness=55.39 contrast=6.86 mean=25.95 quality=9.39 in 2 ms
+FEATURES OK: R=21 G=25 B=29 edges=7.57% blue_dom=7 in 1 ms
+TinyML OK: cloud_estimate=0.398 -> CLEAR in 3 ms
+SVS OK: quality=9.39 event=60.15 cost=16.28 SVS=100.00 -> PROCESS/TRANSMIT
+ACTION: TRANSMIT TO GROUND STATION (1334 bytes)
+HB: m4[rx=9006 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=6] m7[ok=6 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=5]
+JPEG frame received: 1724 bytes
+JPEG decoded OK #7: 64x64 in 1 ms
+PXP rotate180 OK: 64x64 in 2 ms
+IQA OK: sharpness=487.68 contrast=15.87 mean=145.72 quality=64.87 in 2 ms
+FEATURES OK: R=147 G=145 B=156 edges=37.48% blue_dom=8 in 1 ms
+TinyML OK: cloud_estimate=0.527 -> CLEAR in 4 ms
+SVS OK: quality=64.87 event=47.26 cost=21.04 SVS=100.00 -> PROCESS/TRANSMIT
+ACTION: TRANSMIT TO GROUND STATION (1724 bytes)
+HB: m4[rx=10741 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=7] m7[ok=7 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=6]
+JPEG frame received: 1431 bytes
+JPEG decoded OK #8: 64x64 in 1 ms
+PXP rotate180 OK: 64x64 in 1 ms
+IQA OK: sharpness=89.36 contrast=11.75 mean=113.53 quality=15.42 in 2 ms
+FEATURES OK: R=125 G=113 B=132 edges=13.26% blue_dom=7 in 0 ms
+TinyML OK: cloud_estimate=0.699 -> CLEAR in 4 ms
+SVS OK: quality=15.42 event=30.07 cost=17.46 SVS=100.00 -> PROCESS/TRANSMIT
+ACTION: TRANSMIT TO GROUND STATION (1431 bytes)
+HB: m4[rx=12183 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=8] m7[ok=8 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=7]
+JPEG frame received: 1388 bytes
+JPEG decoded OK #9: 64x64 in 1 ms
+PXP rotate180 OK: 64x64 in 1 ms
+IQA OK: sharpness=114.84 contrast=8.68 mean=36.63 quality=17.25 in 2 ms
+FEATURES OK: R=34 G=36 B=35 edges=6.29% blue_dom=1 in 1 ms
+TinyML OK: cloud_estimate=0.699 -> CLEAR in 3 ms
+SVS OK: quality=17.25 event=30.07 cost=16.94 SVS=100.00 -> PROCESS/TRANSMIT
+ACTION: TRANSMIT TO GROUND STATION (1388 bytes)
+HB: m4[rx=13582 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=9] m7[ok=9 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=8]
+JPEG frame received: 1027 bytes
+JPEG decoded OK #10: 64x64 in 1 ms
+PXP rotate180 OK: 64x64 in 1 ms
+IQA OK: sharpness=24.63 contrast=7.44 mean=24.70 quality=5.93 in 2 ms
+FEATURES OK: R=16 G=24 B=24 edges=0.13% blue_dom=8 in 1 ms
+TinyML OK: cloud_estimate=0.699 -> CLEAR in 3 ms
+SVS OK: quality=5.93 event=30.07 cost=12.53 SVS=100.00 -> PROCESS/TRANSMIT
+ACTION: TRANSMIT TO GROUND STATION (1027 bytes)
+HB: m4[rx=14620 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=10] m7[ok=10 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=9]
+JPEG frame received: 1417 bytes
+JPEG decoded OK #11: 64x64 in 1 ms
+PXP rotate180 OK: 64x64 in 1 ms
+IQA OK: sharpness=92.77 contrast=14.00 mean=50.03 quality=16.73 in 1 ms
+FEATURES OK: R=58 G=50 B=45 edges=15.60% blue_dom=-12 in 0 ms
+TinyML OK: cloud_estimate=0.699 -> CLEAR in 4 ms
+SVS OK: quality=16.73 event=30.07 cost=17.29 SVS=100.00 -> PROCESS/TRANSMIT
+ACTION: TRANSMIT TO GROUND STATION (1417 bytes)
+HB: m4[rx=16048 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=11] m7[ok=11 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=10]
+JPEG frame received: 1142 bytes
+JPEG decoded OK #12: 64x64 in 0 ms
+PXP rotate180 OK: 64x64 in 2 ms
+IQA OK: sharpness=29.89 contrast=9.11 mean=55.47 quality=7.23 in 2 ms
+FEATURES OK: R=58 G=55 B=52 edges=0.23% blue_dom=-6 in 0 ms
+TinyML OK: cloud_estimate=0.707 -> CLOUDY in 4 ms
+CLOUD GATE: estimate >= 0.7031 -> DISCARD
+SVS OK: quality=7.23 event=29.29 cost=13.94 SVS=0.00 -> DISCARD
+ACTION: DISCARDED (0 bytes transmitted, 1142 bytes saved)
+HB: m4[rx=17201 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=12] m7[ok=12 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=11]
+JPEG frame received: 1881 bytes
+JPEG decoded OK #13: 64x64 in 1 ms
+PXP rotate180 OK: 64x64 in 1 ms
+IQA OK: sharpness=330.11 contrast=36.87 mean=70.88 quality=54.36 in 2 ms
+FEATURES OK: R=72 G=70 B=70 edges=60.56% blue_dom=-1 in 0 ms
+TinyML OK: cloud_estimate=0.707 -> CLOUDY in 3 ms
+CLOUD GATE: estimate >= 0.7031 -> DISCARD
+SVS OK: quality=54.36 event=29.29 cost=22.96 SVS=0.00 -> DISCARD
+ACTION: DISCARDED (0 bytes transmitted, 1881 bytes saved)
+HB: m4[rx=19093 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=13] m7[ok=13 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=12]
+JPEG frame received: 1928 bytes
+JPEG decoded OK #14: 64x64 in 1 ms
+PXP rotate180 OK: 64x64 in 1 ms
+IQA OK: sharpness=628.03 contrast=27.24 mean=86.64 quality=70.89 in 2 ms
+FEATURES OK: R=86 G=86 B=94 edges=52.67% blue_dom=7 in 0 ms
+TinyML OK: cloud_estimate=0.710 -> CLOUDY in 4 ms
+CLOUD GATE: estimate >= 0.7031 -> DISCARD
+SVS OK: quality=70.89 event=28.90 cost=23.53 SVS=0.00 -> DISCARD
+ACTION: DISCARDED (0 bytes transmitted, 1928 bytes saved)
+HB: m4[rx=21032 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=14] m7[ok=14 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=13]
+JPEG frame received: 1033 bytes
+JPEG decoded OK #15: 64x64 in 1 ms
+PXP rotate180 OK: 64x64 in 1 ms
+IQA OK: sharpness=25.99 contrast=2.56 mean=67.49 quality=4.14 in 2 ms
+FEATURES OK: R=70 G=67 B=82 edges=0.13% blue_dom=12 in 0 ms
+TinyML OK: cloud_estimate=0.710 -> CLOUDY in 4 ms
+CLOUD GATE: estimate >= 0.7031 -> DISCARD
+SVS OK: quality=4.14 event=28.90 cost=12.60 SVS=0.00 -> DISCARD
+ACTION: DISCARDED (0 bytes transmitted, 1033 bytes saved)
+HB: m4[rx=22076 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=15] m7[ok=15 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=14]
+JPEG frame received: 1968 bytes
+JPEG decoded OK #16: 64x64 in 1 ms
+PXP rotate180 OK: 64x64 in 1 ms
+IQA OK: sharpness=552.29 contrast=34.23 mean=66.53 quality=73.69 in 2 ms
+FEATURES OK: R=65 G=66 B=69 edges=62.72% blue_dom=4 in 0 ms
+TinyML OK: cloud_estimate=0.742 -> CLOUDY in 4 ms
+CLOUD GATE: estimate >= 0.7031 -> DISCARD
+SVS OK: quality=73.69 event=25.78 cost=24.02 SVS=0.00 -> DISCARD
+ACTION: DISCARDED (0 bytes transmitted, 1968 bytes saved)
+HB: m4[rx=24055 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=16] m7[ok=16 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=15]
+HB: m4[rx=24055 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=16] m7[ok=16 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=15]
+JPEG frame received: 1664 bytes
+JPEG decoded OK #17: 64x64 in 1 ms
+PXP rotate180 OK: 64x64 in 1 ms
+IQA OK: sharpness=205.10 contrast=19.70 mean=48.82 quality=32.49 in 2 ms
+FEATURES OK: R=46 G=48 B=53 edges=30.80% blue_dom=7 in 0 ms
+TinyML OK: cloud_estimate=0.765 -> CLOUDY in 4 ms
+CLOUD GATE: estimate >= 0.7031 -> DISCARD
+SVS OK: quality=32.49 event=23.43 cost=20.31 SVS=0.00 -> DISCARD
+ACTION: DISCARDED (0 bytes transmitted, 1664 bytes saved)
+HB: m4[rx=25730 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=17] m7[ok=17 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=16]
+JPEG frame received: 2326 bytes
+JPEG decoded OK #18: 64x64 in 1 ms
+PXP rotate180 OK: 64x64 in 1 ms
+IQA OK: sharpness=1203.66 contrast=64.43 mean=138.03 quality=85.77 in 2 ms
+FEATURES OK: R=137 G=138 B=138 edges=74.60% blue_dom=0 in 1 ms
+TinyML OK: cloud_estimate=0.800 -> CLOUDY in 4 ms
+CLOUD GATE: estimate >= 0.7031 -> DISCARD
+SVS OK: quality=85.77 event=19.92 cost=28.39 SVS=0.00 -> DISCARD
+ACTION: DISCARDED (0 bytes transmitted, 2326 bytes saved)
+HB: m4[rx=28067 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=18] m7[ok=18 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=17]
+JPEG frame received: 1127 bytes
+JPEG decoded OK #19: 64x64 in 0 ms
+PXP rotate180 OK: 64x64 in 2 ms
+IQA OK: sharpness=31.89 contrast=5.44 mean=127.33 quality=6.00 in 2 ms
+FEATURES OK: R=130 G=127 B=134 edges=0.05% blue_dom=4 in 0 ms
+TinyML OK: cloud_estimate=0.835 -> CLOUDY in 3 ms
+CLOUD GATE: estimate >= 0.7031 -> DISCARD
+SVS OK: quality=6.00 event=16.40 cost=13.75 SVS=0.00 -> DISCARD
+ACTION: DISCARDED (0 bytes transmitted, 1127 bytes saved)
+HB: m4[rx=29205 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=19] m7[ok=19 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=18]
+JPEG frame received: 1962 bytes
+JPEG decoded OK #20: 64x64 in 1 ms
+PXP rotate180 OK: 64x64 in 1 ms
+IQA OK: sharpness=383.01 contrast=51.76 mean=105.57 quality=66.66 in 2 ms
+FEATURES OK: R=107 G=105 B=108 edges=64.62% blue_dom=1 in 1 ms
+TinyML OK: cloud_estimate=0.855 -> CLOUDY in 4 ms
+CLOUD GATE: estimate >= 0.7031 -> DISCARD
+SVS OK: quality=66.66 event=14.45 cost=23.95 SVS=0.00 -> DISCARD
+ACTION: DISCARDED (0 bytes transmitted, 1962 bytes saved)
+SUMMARY: 20 frames (discarded=9 compressed=0 transmitted=11) bytes_transmitted=15696 bytes_saved=15031
+HB: m4[rx=31178 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=20] m7[ok=20 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=19]
+JPEG frame received: 1268 bytes
+JPEG decoded OK #21: 64x64 in 1 ms
+PXP rotate180 OK: 64x64 in 1 ms
+IQA OK: sharpness=39.74 contrast=14.80 mean=70.33 quality=10.69 in 2 ms
+FEATURES OK: R=69 G=70 B=72 edges=2.54% blue_dom=3 in 0 ms
+TinyML OK: cloud_estimate=0.898 -> CLOUDY in 4 ms
+CLOUD GATE: estimate >= 0.7031 -> DISCARD
+SVS OK: quality=10.69 event=10.15 cost=15.47 SVS=0.00 -> DISCARD
+ACTION: DISCARDED (0 bytes transmitted, 1268 bytes saved)
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
+HB: m4[rx=32457 or=0 fe=0 badcs=0 badlen=0 resync=0 seq=21] m7[ok=21 skipped=0 torn=0 busy=0 badlen=0] magic=0xa5a5a5a7
+HB2: link[badhdr=0 badver=0 badtype=0 timeout=0 seqgap=0 seqdup=0 seqreset=0 maxgap_us=86 lastseq=20]
