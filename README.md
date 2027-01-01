@@ -6,7 +6,7 @@ Each frame is scored before it is transmitted and gets one of three outcomes: di
 
 ![Pipeline](docs/annita1_pipeline_diagram.svg)
 
-Live replay of a recorded run: `https://AlejandroxConti.github.io/annita1/console/`
+Live replay of a recorded run: `https://AlejandroxConti.github.io/annita1/console/` (cloud filter, 535 validation frames on the board; earlier water/land replay: `https://AlejandroxConti.github.io/annita1/console-water-land/`)
 
 ## Pipeline using (Conti Algorithm SVS)
 
