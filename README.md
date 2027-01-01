@@ -17,10 +17,10 @@ Live replay of a recorded run: `https://AlejandroxConti.github.io/annita1/consol
 5. Science Value Score (SVS): quality, event likelihood and transmission cost combined into a single decision
 
 **Version note.** `firmware/m7-integration` now runs a cloud filter instead of steps 4 and 5: an int8 CNN trained on
-CloudSEN12 estimates the cloud fraction of each 64x64 frame, and a frame is discarded when the model output is `q >= 48`
-(estimate >= 0.6875); below that gate everything is transmitted (rule B). Quality and features are still computed and
-printed, but they no longer decide. `firmware/m7-processing` keeps the water/land classifier and the SVS described above.
-Data, training, quantization, frozen test protocol and results of the cloud filter are in
+CloudSEN12+ (CC0) estimates the cloud fraction of each 64x64 frame, and a frame is discarded when the model output is
+`q >= 52` (estimate >= 0.703125); below that gate everything is transmitted (rule B). Quality and features are still
+computed and printed, but they no longer decide. `firmware/m7-processing` keeps the water/land classifier and the SVS
+described above. Data, training, quantization, test protocol and results of the cloud filter are in
 [`cloud-pipeline/`](cloud-pipeline/README.md).
 
 The build submitted to the PHYTEC/NXP design contest (28 Sep 2026), before the cloud filter and link protocol v2, is tag `contest-submission`.
@@ -119,13 +119,12 @@ The 80-frame and 415-frame rows, the ESP32 JPEG figures and the stage timings co
 
 ## Status
 
-- Cloud filter (`firmware/m7-integration`): int8 model from CloudSEN12 (recipe B, seed 2), threshold `q >= 48` chosen on
-  validation. Single evaluation on the frozen test set (n = 975): AUC 0.9255, recall 0.672, FPR 0.040. On the board, a
-  21-image batch matched the PC prediction in `q` for 19 of 21 images (the other two differ by 2, same decision), and a
-  run of the 535 validation frames processed all of them with every error counter at 0.
-- Cloud filter on the board, test split (a declared second look, after the single PC evaluation): the 975 test images replayed
-  over the link give recall 0.667, FPR 0.040 and AUC 0.9255, against 0.672, 0.040 and 0.9255 on the PC; one decision out of 975 differs.
-- Link protocol v2 (`firmware/link-v2`): the same 535 frames through the new M4 parser give identical `q`, length and
+- Cloud filter (`firmware/m7-integration`): int8 model trained on CloudSEN12+ (recipe B, seed 2), threshold `q >= 52`
+  chosen on validation. Test on PC (n = 975): AUC 0.9200, recall 0.670, FPR 0.054. These 975 images had already been used
+  to evaluate the previous model, so this is not an untouched test set.
+- Cloud filter on the board: a 21-image batch matched the values written before flashing; 535 validation frames were all
+  received with no link errors and no decision different from the PC (recall 0.722, FPR 0.050).
+- Link protocol v2 (`firmware/link-v2`): 535 validation frames (previous cloud model) through the new M4 parser give identical `q`, length and
   action; every error counter stays at 0 (`rx` includes 231 start-up bytes that are not frames). Host fault injection (20 000 trials
   per case) shows no corrupt frame accepted. On the board, a 200-frame campaign that damages 1 frame in 5 on purpose gives exactly the expected counters and no corrupt frame accepted.
 - `firmware/m7-integration` + `firmware/m4-acquisition` run as one loop: the M4 owns LPUART5 and validates frames (header CRC8 + payload CRC16, ping-pong buffers), the M7 copies them from shared memory with a sequence re-check and runs the pipeline. A ~14 minute run processed 333 of 333 frames with all error counters at 0 (that run used protocol v1).
@@ -144,8 +143,10 @@ The original code in this repository is released under the Apache License 2.0 (s
 - `esp32/camera-firmware` is adapted from a vendor LVGL/Arduino_GFX camera example. The original terms of that example
   apply to the parts derived from it; this repository's license does not cover them. `lv_conf.h` is the LVGL configuration
   template, and LVGL is distributed under its own license.
-- The cloud model and the files in `cloud-pipeline/` were trained on CloudSEN12-high (CC BY-NC 4.0, Aybar et al. 2022).
-  The dataset is not redistributed here; check its license before any commercial use of the model.
+- The current cloud model was trained on CloudSEN12+ (CC0 1.0); the sample images in `cloud-pipeline/figures` contain
+  modified Copernicus Sentinel data 2019, 2020.
+- The previous cloud model and its results (`cloud-pipeline/frozen_test`, `cloud-pipeline/frozen_v5`, earlier tags and
+  history) come from CloudSEN12-high (CC BY-NC 4.0, Aybar et al. 2022) and keep that non-commercial restriction.
 
 ## Notes
 
