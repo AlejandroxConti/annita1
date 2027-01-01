@@ -1,0 +1,5 @@
+R: frames recibidos: 535 de 535
+R: placa == REF en 523 de 535 (97.8%); diferencias placa-REF: {-2: 7, -1: 3, 0: 523, 2: 2}
+R: decisiones q>=52 distintas entre placa y REF: 0
+R: EN PLACA, val (535 imagenes), q>=52: recall 0.722 | FPR 0.050 | AUC 0.9234
+R: REF     , val (535 imagenes), q>=52: recall 0.722 | FPR 0.050 | AUC 0.9233
