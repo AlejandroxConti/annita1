@@ -2,7 +2,7 @@
 
 Onboard image triage for small satellites, running on the PHYTEC phyBOARD-RT1170 (NXP i.MX RT1176, Cortex-M7 + Cortex-M4, Zephyr).
 
-Each frame is scored before it is transmitted and gets one of three outcomes: discard, compress further, or transmit. The point is to spend downlink bandwidth only on frames worth sending.
+Each frame is scored before it is transmitted: cloudy frames are discarded and the rest are transmitted. The point is to spend downlink bandwidth only on frames worth sending.
 
 ![Pipeline](docs/annita1_pipeline_diagram.svg)
 
