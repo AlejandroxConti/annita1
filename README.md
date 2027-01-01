@@ -18,11 +18,7 @@ Live replay of a recorded run: `https://AlejandroxConti.github.io/annita1/consol
 Image quality and classical features are computed and printed, but do not decide. The earlier water/land
 pipeline with the Science Value Score (Conti Algorithm SVS) remains in `firmware/m7-processing`.
 
-**Version note.** `firmware/m7-integration` now runs a cloud filter instead of steps 4 and 5: an int8 CNN trained on
-CloudSEN12+ (CC0) estimates the cloud fraction of each 64x64 frame, and a frame is discarded when the model output is
-`q >= 52` (estimate >= 0.703125); below that gate everything is transmitted (rule B). Quality and features are still
-computed and printed, but they no longer decide. `firmware/m7-processing` keeps the water/land classifier and the SVS
-described above. Data, training, quantization, test protocol and results of the cloud filter are in
+Data, training, quantization, test protocol and results of the cloud filter are in
 [`cloud-pipeline/`](cloud-pipeline/README.md).
 
 The build submitted to the PHYTEC/NXP design contest (28 Sep 2026), before the cloud filter and link protocol v2, is tag `contest-submission`.
