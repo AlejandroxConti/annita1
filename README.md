@@ -8,13 +8,15 @@ Each frame is scored before it is transmitted and gets one of three outcomes: di
 
 Live replay of a recorded run: `https://AlejandroxConti.github.io/annita1/console/` (cloud filter, 535 validation frames on the board; earlier water/land replay: `https://AlejandroxConti.github.io/annita1/console-water-land/`)
 
-## Pipeline using (Conti Algorithm SVS)
+## Pipeline (`firmware/m7-integration`)
 
-1. JPEG decode (TJpgDec) and 180 degree rotation on the PXP
-2. Image quality score: Laplacian-variance sharpness and contrast
-3. Classical features: RGB565 histograms, Sobel edge density, blue dominance in a region of interest
-4. Water/land classifier: int8 CNN trained on EuroSAT (Sentinel-2), TFLite Micro with CMSIS-NN
-5. Science Value Score (SVS): quality, event likelihood and transmission cost combined into a single decision
+1. The Cortex-M4 receives each JPEG over UART and checks its CRCs
+2. JPEG decode (TJpgDec) and 180 degree rotation on the PXP
+3. Cloud-fraction estimate: int8 CNN trained on CloudSEN12+, TFLite Micro with CMSIS-NN
+4. Gate: `q >= 52` discards the frame, anything below is transmitted (downlink is simulated)
+
+Image quality and classical features are computed and printed, but do not decide. The earlier water/land
+pipeline with the Science Value Score (Conti Algorithm SVS) remains in `firmware/m7-processing`.
 
 **Version note.** `firmware/m7-integration` now runs a cloud filter instead of steps 4 and 5: an int8 CNN trained on
 CloudSEN12+ (CC0) estimates the cloud fraction of each 64x64 frame, and a frame is discarded when the model output is
